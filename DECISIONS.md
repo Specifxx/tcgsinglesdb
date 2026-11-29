@@ -303,3 +303,12 @@ links, so a crawler could walk every card in a set one by one. Those links now c
 card is noindex (`cardLinkRel` in `lib/cards.ts`); links to released cards stay followed, and the sitemap is unchanged.
 People see and use every link as before. Nothing is blocked or rate-limited (the owner's rule: zero false negatives on
 humans; only self-declared crawlers are ever refused), and no affiliate tag changes.
+
+## 2026-11-29: a labelled estimate on the singles eBay row
+
+The owner asked for a number on every price row that had none. The singles page's eBay row was a search with no price; it
+now shows OUR estimate, the TCGplayer market price of the card's CHEAPEST priced printing (the eBay search names no printing),
+as "≈ $X ungraded (Normal) · Estimate, not eBay's price". The graded PSA 10 row stays without a figure on purpose.
+No market price: the old "Search listings" text. It is never eBay's price, never a sort, best price, deal, JSON-LD or data.
+Amazon rows never carry a number that is not Amazon's own API price (owner's decision card, 2026-11-29; Associates policy 2(b)).
+The graded demand test (2026-11-18, read 2 Dec) compares clicks on `card-ebay`: split that read before and after 29 Nov.
