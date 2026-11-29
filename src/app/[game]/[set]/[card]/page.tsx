@@ -169,7 +169,14 @@ export default async function CardPage({ params }: { params: { game: string; set
               <span>
                 <b>eBay</b>
                 <span className="small" style={{ display: "block" }}>
-                  Search listings for this card
+                  {value != null ? (
+                    // Our labelled estimate (owner, 2026-11-29: no blank price rows): TCGplayer's market price, never eBay's own price.
+                    <span data-estimate title="Our estimate from TCGplayer's market price (recent sales). Not eBay's price; check theirs before you buy.">
+                      <i>≈ {usd(value)}</i> · Estimate, not eBay&apos;s price
+                    </span>
+                  ) : (
+                    "Search listings for this card"
+                  )}
                 </span>
               </span>
               <a className="btn primary" href={ebay} rel={REL_SPONSORED} target="_blank">
