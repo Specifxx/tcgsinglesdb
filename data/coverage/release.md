@@ -1,4 +1,4 @@
-# Card coverage (release, 2026-11-28 05:00 UTC)
+# Card coverage (release, 2026-11-29 03:59 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,19 +6,19 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days | Left out by the US$1 floor |
 |---|---|---:|---:|---:|---:|---:|
-| TCG Singles DB | pokemon | 1251 | 28850 | 0 |  |  |
-| TCG Singles DB | magic | 18846 | 106667 | 0 |  |  |
-| MTG Compare | magic | 18846 | 106678 | 0 |  |  |
-| TCG Singles DB | yugioh | 529 | 46701 | 0 |  |  |
+| TCG Singles DB | pokemon | 1306 | 28850 | 0 |  |  |
+| TCG Singles DB | magic | 34922 | 106667 | 0 |  |  |
+| MTG Compare | magic | 34922 | 106678 | 0 |  |  |
+| TCG Singles DB | yugioh | 671 | 46701 | 0 |  |  |
 | TCG Singles DB | one-piece | 238 | 7555 | 0 |  |  |
 | OP Compare | one-piece | 238 | 7564 | 0 |  |  |
 | TCG Singles DB | lorcana | 0 | 3794 | 0 |  |  |
-| Lorcana Compare | lorcana | 0 | 1663 | 0 |  |  |
+| Lorcana Compare | lorcana | 0 | 1664 | 0 |  |  |
 | TCG Singles DB | riftbound | 5 | 1806 | 0 |  |  |
 | TCG Singles DB | pokemon-japan | 748 | 30591 | 0 |  |  |
 | TCG Singles DB | star-wars-unlimited | 572 | 9787 | 0 |  |  |
 | TCG Singles DB | gundam | 0 | 2033 | 0 |  |  |
-| Gundam Compare | gundam | 0 | 1257 | 0 |  |  |
+| Gundam Compare | gundam | 0 | 1255 | 0 |  |  |
 | TCG Singles DB | flesh-and-blood | 190 | 10420 | 0 |  |  |
 | TCG Singles DB | digimon | 258 | 9590 | 0 |  |  |
 | TCG Singles DB | dragon-ball-fusion-world | 0 | 4375 | 0 |  |  |

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-28T05:00:31.888Z",
+ "generatedAt": "2026-11-29T03:59:14.762Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 1251,
+   "tcg": 1306,
    "ours": 28850
   },
   "magic": {
-   "tcg": 18846,
+   "tcg": 34922,
    "ours": 106667,
    "sister": {
     "site": "MTG Compare",
@@ -15,7 +15,7 @@
    }
   },
   "yugioh": {
-   "tcg": 529,
+   "tcg": 671,
    "ours": 46701
   },
   "one-piece": {
@@ -31,7 +31,7 @@
    "ours": 3794,
    "sister": {
     "site": "Lorcana Compare",
-    "cards": 1663
+    "cards": 1664
    }
   },
   "riftbound": {
@@ -51,7 +51,7 @@
    "ours": 2033,
    "sister": {
     "site": "Gundam Compare",
-    "cards": 1257
+    "cards": 1255
    }
   },
   "flesh-and-blood": {
@@ -151,7 +151,7 @@
   {
    "site": "TCG Singles DB",
    "game": "pokemon",
-   "tcgCards": 1251,
+   "tcgCards": 1306,
    "ourCards": 28850,
    "missing": 0,
    "stale": 0,
@@ -161,7 +161,7 @@
   {
    "site": "TCG Singles DB",
    "game": "magic",
-   "tcgCards": 18846,
+   "tcgCards": 34922,
    "ourCards": 106667,
    "missing": 0,
    "stale": 0,
@@ -171,7 +171,7 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 18846,
+   "tcgCards": 34922,
    "ourCards": 106678,
    "missing": 0,
    "stale": 0,
@@ -181,7 +181,7 @@
   {
    "site": "TCG Singles DB",
    "game": "yugioh",
-   "tcgCards": 529,
+   "tcgCards": 671,
    "ourCards": 46701,
    "missing": 0,
    "stale": 0,
@@ -222,7 +222,7 @@
    "site": "Lorcana Compare",
    "game": "lorcana",
    "tcgCards": 0,
-   "ourCards": 1663,
+   "ourCards": 1664,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -272,7 +272,7 @@
    "site": "Gundam Compare",
    "game": "gundam",
    "tcgCards": 0,
-   "ourCards": 1257,
+   "ourCards": 1255,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
