@@ -1,5 +1,5 @@
 import { impactUrl } from "@/lib/affiliate";
-import { looksLikeBot } from "@/lib/bot-click";
+import { logClickVerdict, untagReason } from "@/lib/bot-click";
 
 export const dynamic = "force-dynamic";
 
@@ -18,6 +18,14 @@ export function GET(req: Request) {
   }
   if (dest.protocol !== "https:" || !/(?:^|\.)tcgplayer\.com$/i.test(dest.hostname)) return new Response(null, { status: 302, headers: { ...HEADERS, Location: "/" } });
   const sid = (q.get("sharedid") ?? "").replace(/[^A-Za-z0-9_.-]/g, "").slice(0, 80);
-  const location = looksLikeBot(req.headers) || !sid ? dest.toString() : impactUrl(dest.toString(), sid);
+  // Untagged (TCGplayer's own page, never Impact) for a HEAD probe, a declared bot, or a request with no User-Agent or Accept-Language (lib/bot-click.ts).
+  const why = untagReason(req);
+  logClickVerdict("out", why, "tcgplayer.com");
+  const location = why || !sid ? dest.toString() : impactUrl(dest.toString(), sid);
   return new Response(null, { status: 302, headers: { ...HEADERS, Location: location } });
+}
+
+// HEAD is answered like GET but always untagged (untagReason), so a link checker never reaches Impact.
+export function HEAD(req: Request) {
+  return GET(req);
 }
