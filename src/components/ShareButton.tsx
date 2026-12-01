@@ -10,7 +10,8 @@ import { SITE } from "@/site.config";
 export type ShareMedium = "card" | "set" | "game";
 
 export function shareUrl(base: string, path: string, medium: ShareMedium): string {
-  const u = new URL(path, base);
+  // base may carry a path (https://tcgprices.app/singles): joined as text, since new URL("/x", base) would drop it.
+  const u = new URL(`${base.replace(/\/+$/, "")}${path === "/" ? "" : path}`);
   u.searchParams.set("utm_source", "share");
   u.searchParams.set("utm_medium", medium);
   return u.toString();

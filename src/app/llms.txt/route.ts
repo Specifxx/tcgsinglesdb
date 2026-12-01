@@ -14,7 +14,7 @@ export function GET() {
     ...shownGames().map((g) => `- [${g.name}](${SITE.url}/${g.slug}): ${meta.games[g.slug]?.cards ?? 0} cards in ${meta.games[g.slug]?.sets ?? 0} sets`),
     "",
     "## How to read a page",
-    "- URL: /<game>/<set>/<card-name>-<collector-number>",
+    "- URL: https://tcgprices.app/singles/<game>/<set>/<card-name>-<collector-number>",
     "- The headline price is TCGplayer's market price for the most valuable printing; the table lists every printing.",
     "- Prices are in US dollars and carry the date they were last updated.",
     `- Data source: TCGplayer market prices via tcgcsv.com. Last update: ${meta.generatedAt || "not yet"}.`,

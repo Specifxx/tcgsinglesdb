@@ -19,8 +19,14 @@ module.exports = {
   async redirects() {
     return [
       { source: "/", destination: "https://tcgprices.app/singles", basePath: false, statusCode: 301 },
-      { source: "/:path((?!singles(?:/|$)).*)", destination: "https://tcgprices.app/singles/:path", basePath: false, statusCode: 301 },
+      // /api/open (the CORS-open card API TCG Prices' collection app reads from the browser) keeps answering on the old host: a
+      // cross-origin fetch fails on a redirect without CORS headers. Its pages are never indexed, so nothing is split.
+      { source: "/:path((?!singles(?:/|$)|api/open(?:/|$)).*)", destination: "https://tcgprices.app/singles/:path", basePath: false, statusCode: 301 },
     ];
+  },
+  async rewrites() {
+    // The open card API at its old address (tcgsinglesdb.com/api/open/...), served by the same routes under /singles.
+    return [{ source: "/api/open/:path*", destination: "https://tcgsinglesdb.com/singles/api/open/:path*", basePath: false }];
   },
   poweredByHeader: false,
   reactStrictMode: true,

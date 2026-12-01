@@ -23,7 +23,7 @@ export interface Game {
 }
 
 export const SITE = {
-  // On tcgprices.app/singles since 2026-12-01 (owner; DECISIONS.md "Singles move onto tcgprices.app"): one brand, one host. The
+  // On tcgprices.app/singles since 2026-12-01 (owner; DECISIONS.md "The site moves onto tcgprices.app/singles"): one brand, one host. The
   // old host 301s every path here (next.config.js). Not read from an env var: a stale NEXT_PUBLIC_SITE_URL would split the canonicals.
   name: "TCG Prices",
   url: "https://tcgprices.app/singles",

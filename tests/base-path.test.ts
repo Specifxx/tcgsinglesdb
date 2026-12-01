@@ -34,6 +34,9 @@ test("every old URL 301s to the same path on tcgprices.app/singles, and nothing 
   assert.ok(re.test("/singlesx"));
   assert.ok(!re.test("/singles"));
   assert.ok(!re.test("/singles/pokemon"));
+  // The open card API keeps its old address (TCG Prices' collection app fetches it cross-origin; a redirect would fail CORS).
+  assert.ok(!re.test("/api/open/search"));
+  assert.ok(re.test("/api/search"));
 });
 
 test("no page or component links a root-relative path without the base path", () => {
