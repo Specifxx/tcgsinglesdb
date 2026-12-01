@@ -12,7 +12,7 @@ const BOT_UA =
 /** A self-declared crawler or script. The ONLY reason a link is sent untagged. Pure and edge-safe. */
 export function looksLikeBot(headers: Headers): boolean {
   const ua = headers.get("user-agent") ?? "";
-  return !ua || BOT_UA.test(ua);
+  return !ua || BOT_UA.test(ua.replace(/cubot/gi, ""));
 }
 
 /** Probably not a click on our page (or a declared bot). Used only to leave a click out of the server-side log, never to untag. */
