@@ -1,4 +1,4 @@
-# Card coverage (release, 2026-11-29 03:59 UTC)
+# Card coverage (release, 2026-12-01 12:20 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,23 +6,23 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days | Left out by the US$1 floor |
 |---|---|---:|---:|---:|---:|---:|
-| TCG Singles DB | pokemon | 1306 | 28850 | 0 |  |  |
-| TCG Singles DB | magic | 34922 | 106667 | 0 |  |  |
-| MTG Compare | magic | 34922 | 106678 | 0 |  |  |
-| TCG Singles DB | yugioh | 671 | 46701 | 0 |  |  |
-| TCG Singles DB | one-piece | 238 | 7555 | 0 |  |  |
-| OP Compare | one-piece | 238 | 7564 | 0 |  |  |
-| TCG Singles DB | lorcana | 0 | 3794 | 0 |  |  |
-| Lorcana Compare | lorcana | 0 | 1664 | 0 |  |  |
-| TCG Singles DB | riftbound | 5 | 1806 | 0 |  |  |
-| TCG Singles DB | pokemon-japan | 748 | 30591 | 0 |  |  |
+| TCG Singles DB | pokemon | 1981 | 28850 | 0 |  |  |
+| TCG Singles DB | magic | 24155 | 106693 | 0 |  |  |
+| MTG Compare | magic | 24155 | 106704 | 0 |  |  |
+| TCG Singles DB | yugioh | 1160 | 46804 | 0 |  |  |
+| TCG Singles DB | one-piece | 1618 | 7557 | 0 |  |  |
+| OP Compare | one-piece | 1618 | 7566 | 0 |  |  |
+| TCG Singles DB | lorcana | 222 | 3795 | 0 |  |  |
+| Lorcana Compare | lorcana | 222 | 1662 | 1 |  | 52 |
+| TCG Singles DB | riftbound | 269 | 1807 | 0 |  |  |
+| TCG Singles DB | pokemon-japan | 511 | 30591 | 0 |  |  |
 | TCG Singles DB | star-wars-unlimited | 572 | 9787 | 0 |  |  |
 | TCG Singles DB | gundam | 0 | 2033 | 0 |  |  |
-| Gundam Compare | gundam | 0 | 1255 | 0 |  |  |
-| TCG Singles DB | flesh-and-blood | 190 | 10420 | 0 |  |  |
+| Gundam Compare | gundam | 0 | 1257 | 0 |  |  |
+| TCG Singles DB | flesh-and-blood | 1499 | 10420 | 0 |  |  |
 | TCG Singles DB | digimon | 258 | 9590 | 0 |  |  |
 | TCG Singles DB | dragon-ball-fusion-world | 0 | 4375 | 0 |  |  |
-| TCG Singles DB | union-arena | 125 | 7230 | 0 |  |  |
+| TCG Singles DB | union-arena | 405 | 7510 | 0 |  |  |
 | TCG Singles DB | weiss-schwarz | 0 | 31866 | 0 |  |  |
 | TCG Singles DB | cardfight-vanguard | 528 | 26901 | 0 |  |  |
 | TCG Singles DB | sorcery | 120 | 3124 | 0 |  |  |
@@ -31,9 +31,9 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 | TCG Singles DB | godzilla | 0 | 942 | 0 |  |  |
 | TCG Singles DB | cyberpunk | 0 | 528 | 0 |  |  |
 | Cyberpunk Compare | cyberpunk | 0 | 546 | 0 |  |  |
-| TCG Singles DB | final-fantasy | 280 | 5746 | 0 |  |  |
-| TCG Singles DB | dragon-ball-super-masters | 1754 | 11946 | 0 |  |  |
-| TCG Singles DB | shadowverse-evolve | 509 | 7960 | 0 |  |  |
+| TCG Singles DB | final-fantasy | 691 | 5747 | 0 |  |  |
+| TCG Singles DB | dragon-ball-super-masters | 1766 | 11958 | 0 |  |  |
+| TCG Singles DB | shadowverse-evolve | 531 | 7960 | 0 |  |  |
 | TCG Singles DB | universus | 106 | 8556 | 0 |  |  |
 | TCG Singles DB | naruto | 0 | 3 | 0 |  |  |
 | TCG Singles DB | elestrals | 51 | 3224 | 0 |  |  |
@@ -42,6 +42,10 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 | TCG Singles DB | wixoss | 0 | 4448 | 0 |  |  |
 | TCG Singles DB | battle-spirits-saga | 0 | 1842 | 0 |  |  |
 | TCG Singles DB | alpha-clash | 0 | 2296 | 0 |  |  |
+
+### Lorcana Compare / lorcana: 1 missing
+
+- Disney Lorcana Promo Cards (2023-07-01): 169 of 222; e.g. 733373
 
 ## Groups skipped on purpose (tokens, art series, supplies)
 

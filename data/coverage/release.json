@@ -1,45 +1,45 @@
 {
- "generatedAt": "2026-11-29T03:59:14.762Z",
+ "generatedAt": "2026-12-01T12:20:14.854Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 1306,
+   "tcg": 1981,
    "ours": 28850
   },
   "magic": {
-   "tcg": 34922,
-   "ours": 106667,
+   "tcg": 24155,
+   "ours": 106693,
    "sister": {
     "site": "MTG Compare",
-    "cards": 106678
+    "cards": 106704
    }
   },
   "yugioh": {
-   "tcg": 671,
-   "ours": 46701
+   "tcg": 1160,
+   "ours": 46804
   },
   "one-piece": {
-   "tcg": 238,
-   "ours": 7555,
+   "tcg": 1618,
+   "ours": 7557,
    "sister": {
     "site": "OP Compare",
-    "cards": 7564
+    "cards": 7566
    }
   },
   "lorcana": {
-   "tcg": 0,
-   "ours": 3794,
+   "tcg": 222,
+   "ours": 3795,
    "sister": {
     "site": "Lorcana Compare",
-    "cards": 1664
+    "cards": 1662
    }
   },
   "riftbound": {
-   "tcg": 5,
-   "ours": 1806
+   "tcg": 269,
+   "ours": 1807
   },
   "pokemon-japan": {
-   "tcg": 748,
+   "tcg": 511,
    "ours": 30591
   },
   "star-wars-unlimited": {
@@ -51,11 +51,11 @@
    "ours": 2033,
    "sister": {
     "site": "Gundam Compare",
-    "cards": 1255
+    "cards": 1257
    }
   },
   "flesh-and-blood": {
-   "tcg": 190,
+   "tcg": 1499,
    "ours": 10420
   },
   "digimon": {
@@ -67,8 +67,8 @@
    "ours": 4375
   },
   "union-arena": {
-   "tcg": 125,
-   "ours": 7230
+   "tcg": 405,
+   "ours": 7510
   },
   "weiss-schwarz": {
    "tcg": 0,
@@ -103,15 +103,15 @@
    }
   },
   "final-fantasy": {
-   "tcg": 280,
-   "ours": 5746
+   "tcg": 691,
+   "ours": 5747
   },
   "dragon-ball-super-masters": {
-   "tcg": 1754,
-   "ours": 11946
+   "tcg": 1766,
+   "ours": 11958
   },
   "shadowverse-evolve": {
-   "tcg": 509,
+   "tcg": 531,
    "ours": 7960
   },
   "universus": {
@@ -151,7 +151,7 @@
   {
    "site": "TCG Singles DB",
    "game": "pokemon",
-   "tcgCards": 1306,
+   "tcgCards": 1981,
    "ourCards": 28850,
    "missing": 0,
    "stale": 0,
@@ -161,8 +161,8 @@
   {
    "site": "TCG Singles DB",
    "game": "magic",
-   "tcgCards": 34922,
-   "ourCards": 106667,
+   "tcgCards": 24155,
+   "ourCards": 106693,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -171,8 +171,8 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 34922,
-   "ourCards": 106678,
+   "tcgCards": 24155,
+   "ourCards": 106704,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -181,8 +181,8 @@
   {
    "site": "TCG Singles DB",
    "game": "yugioh",
-   "tcgCards": 671,
-   "ourCards": 46701,
+   "tcgCards": 1160,
+   "ourCards": 46804,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -191,8 +191,8 @@
   {
    "site": "TCG Singles DB",
    "game": "one-piece",
-   "tcgCards": 238,
-   "ourCards": 7555,
+   "tcgCards": 1618,
+   "ourCards": 7557,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -201,8 +201,8 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 238,
-   "ourCards": 7564,
+   "tcgCards": 1618,
+   "ourCards": 7566,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -211,8 +211,8 @@
   {
    "site": "TCG Singles DB",
    "game": "lorcana",
-   "tcgCards": 0,
-   "ourCards": 3794,
+   "tcgCards": 222,
+   "ourCards": 3795,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -221,18 +221,29 @@
   {
    "site": "Lorcana Compare",
    "game": "lorcana",
-   "tcgCards": 0,
-   "ourCards": 1664,
-   "missing": 0,
+   "tcgCards": 222,
+   "ourCards": 1662,
+   "missing": 1,
    "stale": 0,
-   "byFloor": 0,
-   "groups": []
+   "byFloor": 52,
+   "groups": [
+    {
+     "groupId": 23234,
+     "name": "Disney Lorcana Promo Cards",
+     "released": "2023-07-01",
+     "tcg": 222,
+     "ours": 169,
+     "missing": [
+      733373
+     ]
+    }
+   ]
   },
   {
    "site": "TCG Singles DB",
    "game": "riftbound",
-   "tcgCards": 5,
-   "ourCards": 1806,
+   "tcgCards": 269,
+   "ourCards": 1807,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -241,7 +252,7 @@
   {
    "site": "TCG Singles DB",
    "game": "pokemon-japan",
-   "tcgCards": 748,
+   "tcgCards": 511,
    "ourCards": 30591,
    "missing": 0,
    "stale": 0,
@@ -272,7 +283,7 @@
    "site": "Gundam Compare",
    "game": "gundam",
    "tcgCards": 0,
-   "ourCards": 1255,
+   "ourCards": 1257,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -281,7 +292,7 @@
   {
    "site": "TCG Singles DB",
    "game": "flesh-and-blood",
-   "tcgCards": 190,
+   "tcgCards": 1499,
    "ourCards": 10420,
    "missing": 0,
    "stale": 0,
@@ -311,8 +322,8 @@
   {
    "site": "TCG Singles DB",
    "game": "union-arena",
-   "tcgCards": 125,
-   "ourCards": 7230,
+   "tcgCards": 405,
+   "ourCards": 7510,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -401,8 +412,8 @@
   {
    "site": "TCG Singles DB",
    "game": "final-fantasy",
-   "tcgCards": 280,
-   "ourCards": 5746,
+   "tcgCards": 691,
+   "ourCards": 5747,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -411,8 +422,8 @@
   {
    "site": "TCG Singles DB",
    "game": "dragon-ball-super-masters",
-   "tcgCards": 1754,
-   "ourCards": 11946,
+   "tcgCards": 1766,
+   "ourCards": 11958,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -421,7 +432,7 @@
   {
    "site": "TCG Singles DB",
    "game": "shadowverse-evolve",
-   "tcgCards": 509,
+   "tcgCards": 531,
    "ourCards": 7960,
    "missing": 0,
    "stale": 0,
