@@ -22,7 +22,9 @@ sites put tens of thousands of URLs in front of Google and got the homepage inde
 ## URLs are frozen
 
 `/<game>/<set>/<card>`. Set and card slugs are kept forever once given (`mergeSet`, the import's `slugByGroup`); a card that
-leaves TCGplayer's list 308s to its set. No path change ships without a redirect map and a test. The host never changes.
+leaves TCGplayer's list 308s to its set. No path change ships without a redirect map and a test. The host changed ONCE, by the owner (2026-12-01): the site
+answers on tcgprices.app/singles (basePath `/singles`, proxied by tcgcompare) and every old tcgsinglesdb.com URL 301s to the same
+path there (`tests/base-path.test.ts`). It never changes again.
 
 ## Data: files, never a database
 

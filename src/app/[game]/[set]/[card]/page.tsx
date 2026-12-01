@@ -12,6 +12,7 @@ import { breadcrumbLd, jsonLd, pageMeta } from "@/lib/seo";
 import { readBuylist, readBuylistMeta, readDetails, readHistory, readSearch, readOffers, readStoreHistory, readSet, readSets, readStoreNames, setBySlug, shownGame, shownGames } from "@/lib/store";
 import { SITE, type Game } from "@/site.config";
 import { BUYERS, payShare } from "@/lib/buylist";
+import { bp } from "@/lib/base";
 
 // One card's price page. The price is TCGplayer's market price only (recent sales, US$), never a seller's ask. Rows: "Check on
 // eBay" first (a tagged search; no eBay API call and no eBay price claimed, only our labelled estimate), TCGplayer second. Indexable once the import has released
@@ -131,7 +132,7 @@ export default async function CardPage({ params }: { params: { game: string; set
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbLd(crumbs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(ld) }} />
       <nav className="crumbs" aria-label="Breadcrumb">
-        <a href="/">{SITE.name}</a> <span>›</span> <a href={`/${g.slug}`}>{g.name}</a> <span>›</span> <a href={`/${g.slug}/${set.slug}`}>{set.name}</a> <span>›</span> <span>{c.n}</span>
+        <a href={bp("/")}>{SITE.name}</a> <span>›</span> <a href={bp(`/${g.slug}`)}>{g.name}</a> <span>›</span> <a href={bp(`/${g.slug}/${set.slug}`)}>{set.name}</a> <span>›</span> <span>{c.n}</span>
       </nav>
       <div className="cardgrid">
         <div className="art">
@@ -251,7 +252,7 @@ export default async function CardPage({ params }: { params: { game: string; set
                 ))}
               </ul>
               <p className="small">
-                The store&apos;s own buylist price for a Near Mint copy, as last read; store credit usually pays more, and the store grades what arrives. <a href="/sell">Best cash offers today</a>
+                The store&apos;s own buylist price for a Near Mint copy, as last read; store credit usually pays more, and the store grades what arrives. <a href={bp("/sell")}>Best cash offers today</a>
               </p>
             </section>
           )}
@@ -320,7 +321,7 @@ export default async function CardPage({ params }: { params: { game: string; set
                   {reprints.map((r) => (
                     <tr key={r[6]}>
                       <th scope="row">
-                        <a href={cardPath(g.slug, r[0], r[1])} rel={r[5] ? undefined : "nofollow"}>{setNames.get(r[0]) ?? r[0]}</a>
+                        <a href={bp(cardPath(g.slug, r[0], r[1]))} rel={r[5] ? undefined : "nofollow"}>{setNames.get(r[0]) ?? r[0]}</a>
                         {r[3] ? <span className="small"> #{r[3]}</span> : null}
                       </th>
                       <td className="r">{r[4] > 0 ? <b>{usd(r[4])}</b> : <span className="small">no recent sales</span>}</td>
@@ -334,13 +335,13 @@ export default async function CardPage({ params }: { params: { game: string; set
           {(prev || next) && (
             <nav aria-label="Next and previous card" className="pager">
               {prev && (
-                <a className="btn" href={cardPath(g.slug, set.slug, prev.s)} rel={cardLinkRel(prev)}>
+                <a className="btn" href={bp(cardPath(g.slug, set.slug, prev.s))} rel={cardLinkRel(prev)}>
                   ← {prev.no ? `#${prev.no} ` : ""}
                   {prev.n}
                 </a>
               )}
               {next && (
-                <a className="btn" href={cardPath(g.slug, set.slug, next.s)} rel={cardLinkRel(next)}>
+                <a className="btn" href={bp(cardPath(g.slug, set.slug, next.s))} rel={cardLinkRel(next)}>
                   {next.no ? `#${next.no} ` : ""}
                   {next.n} →
                 </a>
@@ -352,7 +353,7 @@ export default async function CardPage({ params }: { params: { game: string; set
       {others.length > 0 && (
         <section>
           <h2>
-            More <a href={`/${g.slug}/${set.slug}`}>{set.name}</a> card prices
+            More <a href={bp(`/${g.slug}/${set.slug}`)}>{set.name}</a> card prices
           </h2>
           <CardTiles game={g.slug} cards={others.map((o) => ({ set: set.slug, s: o.s, n: o.n, no: o.no, r: o.r, id: o.id, v: cardValue(o.p) ?? 0, rel: cardLinkRel(o) }))} />
         </section>

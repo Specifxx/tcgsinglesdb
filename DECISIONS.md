@@ -312,3 +312,19 @@ as "≈ $X ungraded (Normal) · Estimate, not eBay's price". The graded PSA 10 r
 No market price: the old "Search listings" text. It is never eBay's price, never a sort, best price, deal, JSON-LD or data.
 Amazon rows never carry a number that is not Amazon's own API price (owner's decision card, 2026-11-29; Associates policy 2(b)).
 The graded demand test (2026-11-18, read 2 Dec) compares clicks on `card-ebay`: split that read before and after 29 Nov.
+
+## 2026-12-01: The site moves onto tcgprices.app/singles
+
+Owner, 2026-12-01: "let's merge TCG singles DB and TCG prices.app … we pretty much want the entire TCG Singles DB site to get
+put onto tcgprices.app" (the bottom bar and the scanner included). This repository keeps its data, import, crawl and cache; the
+app now answers under the basePath `/singles` and tcgprices.app proxies every `/singles` path to it (tcgcompare
+`next.config.js`). `SITE.url` is `https://tcgprices.app/singles` (no longer read from an env var, so a stale value cannot split
+the canonicals), `SITE.name` is TCG Prices, and the logo and a "Sealed" link lead to tcgprices.app's home.
+
+- Every old URL, on any host, that is not under `/singles` 301s to the same path on tcgprices.app/singles: tcgsinglesdb.com/
+  pokemon/base-set/charizard → tcgprices.app/singles/pokemon/base-set/charizard. URLs, slugs and the per-game index ramp are
+  unchanged; only the host and prefix moved (`tests/base-path.test.ts`).
+- Next adds the basePath to assets, route handlers and redirects, not to a plain `<a href>`, `<img src>` or `fetch`, which this
+  site uses everywhere: those go through `bp()` (`lib/base.ts`), and the test fails on a bare root-relative path. `/` (TCG Prices'
+  home) and `/collection` (its collection app) are the two deliberate exceptions.
+- tcgprices.app's proxy shipped first, so a redirected visitor never lands on a missing page.

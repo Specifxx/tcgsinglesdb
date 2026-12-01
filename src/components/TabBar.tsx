@@ -1,3 +1,4 @@
+import { bp } from "@/lib/base";
 // The phone tab bar (owner, 2026-11-20: "easier navigation on our mobile web app"): five plain links (Scan in the middle, 2026-11-20), server-rendered, shown
 // only below 720px (globals.css .tabbar). No script. The ad strip (PhoneStrip) sits above it.
 const I = {
@@ -34,7 +35,7 @@ export function TabBar() {
   return (
     <nav className="tabbar" aria-label="Main">
       {TABS.map(([href, label, icon]) => (
-        <a key={href} href={href}>
+        <a key={href} href={bp(href)}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             {I[icon]}
           </svg>

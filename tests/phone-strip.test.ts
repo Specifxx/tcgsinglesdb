@@ -19,7 +19,7 @@ test("links are tagged with the dock placements", () => {
   const card = stripLinks("/pokemon/base/charizard", { pokemon: "Pokemon" }, "Pokemon Charizard Base 4", "https://www.tcgplayer.com/product/42");
   assert.match(card.ebay, /customid=tcgsdb-us-dock-ebay/);
   assert.match(card.ebay, /Charizard/);
-  assert.match(card.tcgplayer, /^\/out\/tcgplayer\?u=https%3A%2F%2Fwww\.tcgplayer\.com%2Fproduct%2F42&sharedid=tcgsdb-us-dock-tcgplayer$/);
+  assert.match(card.tcgplayer, /^\/singles\/out\/tcgplayer\?u=https%3A%2F%2Fwww\.tcgplayer\.com%2Fproduct%2F42&sharedid=tcgsdb-us-dock-tcgplayer$/);
   const game = stripLinks("/pokemon", { pokemon: "Pokemon" });
   assert.equal(game.label, "Pokemon singles");
   assert.equal(stripLinks("/", {}).label, "singles");

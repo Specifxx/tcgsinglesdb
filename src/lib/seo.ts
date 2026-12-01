@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE } from "../site.config";
 
 export function pageMeta(o: { title: string; description: string; path: string; image?: string; noindex?: boolean }): Metadata {
-  const url = `${SITE.url}${o.path}`;
+  const url = `${SITE.url}${o.path === "/" ? "" : o.path}`;
   return {
     title: o.title,
     description: o.description,

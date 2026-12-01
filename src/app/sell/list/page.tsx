@@ -4,6 +4,7 @@ import { shownGames } from "@/lib/store";
 import { FEE_SOURCES, FEES_READ, MAX_LINES } from "@/lib/sell";
 import { shortDate } from "@/lib/format";
 import { SITE } from "@/site.config";
+import { bp } from "@/lib/base";
 
 // The Sell desk (DECISIONS.md 2026-11-24): a seller's card list in, where each card nets the most out. The page is a static
 // shell (CDN-cached a day); the list is priced in the browser through /api/sell/price, which stores nothing.
@@ -19,7 +20,7 @@ export default function SellList() {
   return (
     <div className="page">
       <p className="crumbs">
-        <a href="/">Home</a> / <a href="/sell">Sell your cards</a> / Price a list
+        <a href={bp("/")}>Home</a> / <a href={bp("/sell")}>Sell your cards</a> / Price a list
       </p>
       <h1>Price your card list</h1>
       <p className="lede">

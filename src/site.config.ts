@@ -23,15 +23,17 @@ export interface Game {
 }
 
 export const SITE = {
-  name: "TCG Singles DB",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://tcgsinglesdb.com").replace(/\/$/, ""),
+  // On tcgprices.app/singles since 2026-12-01 (owner; DECISIONS.md "Singles move onto tcgprices.app"): one brand, one host. The
+  // old host 301s every path here (next.config.js). Not read from an env var: a stale NEXT_PUBLIC_SITE_URL would split the canonicals.
+  name: "TCG Prices",
+  url: "https://tcgprices.app/singles",
   tagline: "Single-card prices for every trading card game",
   /** EPN customid and Impact sharedid prefix: tells this site apart in the networks' reports. */
   tag: "tcgsdb",
   /** Rift Compare reads the scanner's photo (one model call; it holds the key, the caps and the counters). */
   scanReadUrl: "https://riftcompare.com/api/scan/read",
   disclaimer:
-    "TCG Singles DB is an independent price guide. It is not affiliated with, endorsed by or sponsored by The Pokémon Company, Nintendo, Konami, Wizards of the Coast, TCGplayer, eBay or any card game publisher. Card names and images belong to their owners.",
+    "TCG Prices is an independent price guide. It is not affiliated with, endorsed by or sponsored by The Pokémon Company, Nintendo, Konami, Wizards of the Coast, TCGplayer, eBay or any card game publisher. Card names and images belong to their owners.",
 } as const;
 
 export const GAMES: Game[] = [

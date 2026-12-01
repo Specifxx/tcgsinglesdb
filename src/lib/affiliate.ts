@@ -5,7 +5,7 @@ import { SITE } from "../site.config";
 
 export const EBAY_CAMPAIGN_ID = "5339155912";
 export const TCGPLAYER_IMPACT_LINK = process.env.NEXT_PUBLIC_TCGPLAYER_IMPACT_LINK || "https://partner.tcgplayer.com/c/7385758/1780961/21018";
-export const OUT_TCGPLAYER_PATH = "/out/tcgplayer";
+export const OUT_TCGPLAYER_PATH = "/singles/out/tcgplayer"; // the basePath (lib/base.ts): a plain <a href>, so it carries it
 export const REL_SPONSORED = "sponsored nofollow noopener";
 export const AFFILIATE_NOTE = "Paid links: we may earn a commission when you buy through eBay or TCGplayer. It never changes a price shown here.";
 
@@ -41,6 +41,6 @@ export function impactUrl(plainTcgplayerUrl: string, sharedId: string): string {
 /** A store's own product page (unpaid): the listing path the crawl kept, tagged so the store sees where the visit came from. */
 export function storeProductUrl(base: string, productPath: string): string {
   const u = new URL(`${base.replace(/\/+$/, "")}/products/${productPath}`);
-  u.searchParams.set("utm_source", "tcgsinglesdb.com");
+  u.searchParams.set("utm_source", "tcgprices.app");
   return u.toString();
 }

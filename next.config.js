@@ -11,6 +11,17 @@ const securityHeaders = [
 
 /** @type {import('next').NextConfig} */
 module.exports = {
+  // The site moved onto tcgprices.app/singles (owner, 2026-12-01; DECISIONS.md). tcgprices.app proxies /singles/* here
+  // (tcgcompare next.config.js), so every page, asset and route answers under /singles. lib/base.ts holds the same value for
+  // the plain links. The old URLs (anything not under /singles, on whatever host) 301 to the same path on tcgprices.app/singles,
+  // so tcgsinglesdb.com/pokemon/base-set/charizard goes to tcgprices.app/singles/pokemon/base-set/charizard (tests/base-path.test.ts).
+  basePath: "/singles",
+  async redirects() {
+    return [
+      { source: "/", destination: "https://tcgprices.app/singles", basePath: false, statusCode: 301 },
+      { source: "/:path((?!singles(?:/|$)).*)", destination: "https://tcgprices.app/singles/:path", basePath: false, statusCode: 301 },
+    ];
+  },
   poweredByHeader: false,
   reactStrictMode: true,
   images: { unoptimized: true },

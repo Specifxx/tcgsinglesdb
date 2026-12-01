@@ -1,5 +1,6 @@
 import { cardImage, cardPath, usd } from "@/lib/format";
 import type { CardLite, Mover } from "@/lib/cards";
+import { bp } from "@/lib/base";
 
 const pct = (m: Mover) => Math.round(((m.v - m.was) / m.was) * 100);
 
@@ -9,7 +10,7 @@ export function CardTiles({ game, cards, eager = 0 }: { game: string; cards: ((C
     <ul className="tiles">
       {cards.map((c, i) => (
         <li key={c.id}>
-          <a className="card tile" href={cardPath(game, c.set, c.s)} rel={c.rel}>
+          <a className="card tile" href={bp(cardPath(game, c.set, c.s))} rel={c.rel}>
             <span className="img">
               <img src={cardImage(c.id)} alt={c.n} width={200} height={280} loading={i < eager ? "eager" : "lazy"} decoding="async" />
             </span>

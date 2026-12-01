@@ -9,6 +9,7 @@ import { useCallback, useRef, useState } from "react";
 import { Viewfinder } from "./Viewfinder";
 import { addToCollection } from "@/lib/scan/collection";
 import { cardImage, cardPath, usd } from "@/lib/format";
+import { bp } from "@/lib/base";
 
 interface ScanCard { id: number; set: string; setName: string; s: string; n: string; no: string; r: string | null; prices: Record<string, number>; printing: string | null }
 interface Scanned {
@@ -68,7 +69,7 @@ export function CardScanner({ games, readUrl }: { games: { slug: string; name: s
           if (read.limited) setRemaining(0);
           return update(key, { state: "error", error: read.error ?? "We couldn't read that photo. Try again." });
         }
-        const m = await fetch("/api/scan/match", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ game, reading: read.reading }) });
+        const m = await fetch(bp("/api/scan/match"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ game, reading: read.reading }) });
         const res = await m.json().catch(() => ({}));
         if (!m.ok) return update(key, { state: "error", error: res.error ?? "Something went wrong. Try again." });
         const cards: ScanCard[] = res.cards ?? [];
@@ -125,7 +126,7 @@ export function CardScanner({ games, readUrl }: { games: { slug: string; name: s
               {it.state === "error" && <p className="sc-status down">{it.error}</p>}
               {it.state === "done" && it.kind === "none" && (
                 <p className="sc-status">
-                  No match. Try again with the card flat and the number at the bottom in view, or <a href="/search">search by name</a>.
+                  No match. Try again with the card flat and the number at the bottom in view, or <a href={bp("/search")}>search by name</a>.
                 </p>
               )}
               {it.state === "done" && !it.chosen && it.kind === "pick" && (
@@ -145,7 +146,7 @@ export function CardScanner({ games, readUrl }: { games: { slug: string; name: s
                       </li>
                     ))}
                   </ul>
-                  <p className="sc-small">Not here? <a href="/search">Search by name</a>.</p>
+                  <p className="sc-small">Not here? <a href={bp("/search")}>Search by name</a>.</p>
                 </>
               )}
               {it.chosen && (
@@ -175,7 +176,7 @@ function Chosen(p: { game: string; c: ScanCard; printing: string | null; added: 
   const price = p.printing && p.c.prices[p.printing] ? p.c.prices[p.printing] : 0;
   return (
     <div className="sc-chosen">
-      <a href={cardPath(p.game, p.c.set, p.c.s)} className="sc-card">
+      <a href={bp(cardPath(p.game, p.c.set, p.c.s))} className="sc-card">
         <img src={cardImage(p.c.id)} alt="" width={100} height={140} />
         <span>
           {p.sure && <span className="sc-badge">Match</span>}

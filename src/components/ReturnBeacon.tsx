@@ -12,7 +12,7 @@ export function ReturnBeacon() {
       const { next, event } = step(
         parseRecord(ls.getItem(RV_KEY)),
         dayOf(new Date()),
-        pageType(window.location.pathname),
+        pageType(window.location.pathname.replace(/^\/singles(?=\/|$)/, "")),
         viaOf(document.referrer, window.location.search, window.location.hostname),
       );
       ls.setItem(RV_KEY, JSON.stringify(next));

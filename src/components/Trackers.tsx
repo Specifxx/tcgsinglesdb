@@ -40,7 +40,7 @@ export function Trackers() {
       const a = (e.target as Element | null)?.closest?.("a");
       if (!a) return;
       const href = a.getAttribute("href") || "";
-      const network = href.startsWith("/out/tcgplayer")
+      const network = href.startsWith("/singles/out/tcgplayer")
         ? "tcgplayer"
         : /(^|\.)ebay\.[a-z.]+\//.test(href.replace(/^https?:\/\//, ""))
           ? "ebay"
@@ -48,7 +48,7 @@ export function Trackers() {
       if (!network) return;
       track("buy_click", {
         network,
-        game: location.pathname.split("/")[1] || "home",
+        game: location.pathname.split("/")[2] || "home",
         ...(a.dataset.kind ? { kind: a.dataset.kind.slice(0, 20) } : {}),
       });
     };

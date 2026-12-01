@@ -4,6 +4,7 @@ import { cardImage, cardPath, shortDate, shortName, usd } from "@/lib/format";
 import { pageMeta } from "@/lib/seo";
 import { readMeta, readStoreNames, readTop, shownGames } from "@/lib/store";
 import { SITE } from "@/site.config";
+import { bp } from "@/lib/base";
 
 export const dynamic = "force-dynamic";
 export const metadata = pageMeta({
@@ -55,7 +56,7 @@ export default function Home() {
             </ul>
             <div className="chips">
               {byCards.slice(0, 7).map((g) => (
-                <a key={g.slug} className="chip" href={`/${g.slug}`}>
+                <a key={g.slug} className="chip" href={bp(`/${g.slug}`)}>
                   {shortName(g.name)}
                 </a>
               ))}
@@ -68,7 +69,7 @@ export default function Home() {
             <div>
               <div className="fan">
                 {fan.map((c, i) => (
-                  <a key={c.id} href={cardPath(lead.slug, c.set, c.s)} title={`${c.n}: ${usd(c.v)}`}>
+                  <a key={c.id} href={bp(cardPath(lead.slug, c.set, c.s))} title={`${c.n}: ${usd(c.v)}`}>
                     <img src={cardImage(c.id, i === 2 ? 1000 : 200)} alt={`${c.n}, ${usd(c.v)}`} width={200} height={280} fetchPriority={i === 2 ? "high" : undefined} decoding="async" />
                   </a>
                 ))}
@@ -88,7 +89,7 @@ export default function Home() {
         </div>
         <div className="games">
           {games.map((g) => (
-            <a key={g.slug} className="card" href={`/${g.slug}`}>
+            <a key={g.slug} className="card" href={bp(`/${g.slug}`)}>
               <b>{g.name}</b>
               <span className="small">
                 {n(meta.games[g.slug]?.cards ?? 0)} cards · {n(meta.games[g.slug]?.sets ?? 0)} sets
@@ -103,9 +104,9 @@ export default function Home() {
           <section key={g.slug}>
             <div className="sect-head">
               <h2>
-                <a href={`/${g.slug}`}>{g.name} card prices</a>
+                <a href={bp(`/${g.slug}`)}>{g.name} card prices</a>
               </h2>
-              <a className="more" href={`/${g.slug}`}>
+              <a className="more" href={bp(`/${g.slug}`)}>
                 Every set →
               </a>
             </div>
