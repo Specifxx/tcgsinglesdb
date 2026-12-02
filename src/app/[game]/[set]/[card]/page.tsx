@@ -13,8 +13,9 @@ import { readBuylist, readBuylistMeta, readDetails, readHistory, readSearch, rea
 import { SITE, type Game } from "@/site.config";
 import { BUYERS, payShare } from "@/lib/buylist";
 
-// One card's price page. The price is TCGplayer's market price only (recent sales, US$), never a seller's ask. Rows: "Check on
-// eBay" first (a tagged search; no eBay API call and no eBay price claimed, only our labelled estimate), TCGplayer second. Indexable once the import has released
+// One card's price page (stores first, then the marketplaces: mobile test report 2026-12-02, BUG-02).
+// The price is TCGplayer's market price only (recent sales, US$), never a seller's ask. Rows: the stores first, then "Check on
+// eBay" (a tagged search; no eBay API call and no eBay price claimed, only our labelled estimate), TCGplayer second. Indexable once the import has released
 // the card to Google (lib/cards.ts); every other card is live and noindex. A card that left TCGplayer's list redirects to its set.
 export const dynamic = "force-dynamic";
 
@@ -168,6 +169,19 @@ export default async function CardPage({ params }: { params: { game: string; set
           )}
 
           <ul className="rows">
+            {storeRows.map(([key, printing, cents, , productPath, seen]) => (
+              <li className="card" key={`${key}|${printing}`}>
+                <span>
+                  <b>{names[key].name}</b>
+                  <span className="small" style={{ display: "block" }}>
+                    {usd(cents)} · Near Mint{rows.length > 1 ? ` · ${printing}` : ""} · in stock, checked {shortDate(seen)}
+                  </span>
+                </span>
+                <a className="btn" href={storeProductUrl(names[key].base, productPath)} rel="nofollow noopener" target="_blank">
+                  View at store ↗
+                </a>
+              </li>
+            ))}
             <li className="card">
               <span>
                 <b>eBay</b>
@@ -211,19 +225,6 @@ export default async function CardPage({ params }: { params: { game: string; set
                 View on TCGplayer ↗
               </a>
             </li>
-            {storeRows.map(([key, printing, cents, , productPath, seen]) => (
-              <li className="card" key={`${key}|${printing}`}>
-                <span>
-                  <b>{names[key].name}</b>
-                  <span className="small" style={{ display: "block" }}>
-                    {usd(cents)} · Near Mint{rows.length > 1 ? ` · ${printing}` : ""} · in stock, checked {shortDate(seen)}
-                  </span>
-                </span>
-                <a className="btn" href={storeProductUrl(names[key].base, productPath)} rel="nofollow noopener" target="_blank">
-                  View at store ↗
-                </a>
-              </li>
-            ))}
           </ul>
           <p className="small">
             {AFFILIATE_NOTE}

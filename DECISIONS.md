@@ -312,3 +312,7 @@ as "≈ $X ungraded (Normal) · Estimate, not eBay's price". The graded PSA 10 r
 No market price: the old "Search listings" text. It is never eBay's price, never a sort, best price, deal, JSON-LD or data.
 Amazon rows never carry a number that is not Amazon's own API price (owner's decision card, 2026-11-29; Associates policy 2(b)).
 The graded demand test (2026-11-18, read 2 Dec) compares clicks on `card-ebay`: split that read before and after 29 Nov.
+
+## 2026-12-02: Card page lists stores before eBay and TCGplayer (mobile test, BUG-02)
+
+DexCompare's phone test read marketplace rows above the cheapest store as a paid-for ranking, and the owner moved the family's marketplaces below the stores. The card page's rows now start with the stores (each "in stock, checked <date>"), then "Check on eBay", graded, and TCGplayer, still labelled and tagged as before. No URL, title or data changes.
