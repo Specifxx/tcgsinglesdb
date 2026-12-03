@@ -328,3 +328,7 @@ the canonicals), `SITE.name` is TCG Prices, and the logo and a "Sealed" link lea
   site uses everywhere: those go through `bp()` (`lib/base.ts`), and the test fails on a bare root-relative path. `/` (TCG Prices'
   home) and `/collection` (its collection app) are the two deliberate exceptions.
 - tcgprices.app's proxy shipped first, so a redirected visitor never lands on a missing page.
+
+## 2026-12-02: Card page lists stores before eBay and TCGplayer (mobile test, BUG-02)
+
+DexCompare's phone test read marketplace rows above the cheapest store as a paid-for ranking, and the owner moved the family's marketplaces below the stores. The card page's rows now start with the stores (each "in stock, checked <date>"), then "Check on eBay", graded, and TCGplayer, still labelled and tagged as before. No URL, title or data changes.
