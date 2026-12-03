@@ -85,8 +85,13 @@ fi
 # owner says a release cannot wait. The last deployment is
 # VERCEL_GIT_PREVIOUS_SHA (Vercel sets it in this step); when it is unset or
 # cannot be read, build (fail open).
-MIN_GAP_HOURS="${MIN_GAP_HOURS:-12}"
+MIN_GAP_HOURS="${MIN_GAP_HOURS:-0}" # no gap since 2026-12-04 (owner: "get rid of the limit"); [deploy] still decides
+# ── PRICE RELEASES IGNORE EVERY LIMIT (owner, 2026-12-04: "The daily price releases must always ignore the limits") ──
+# On 3 Dec urgent code releases kept resetting the gap, so every site's daily data commit was skipped and the live
+# sites served prices 20 to 47 hours old. A data commit (the import's own subject) always builds.
+DATA_RELEASE_RE='^(data: (daily |weekly )?prices|data: prices|Card prices:|DexCompare data:|MTG Compare data:)'
 recent_production_build() {
+  printf '%s' "$subject" | grep -qE -- "$DATA_RELEASE_RE" && return 1
   printf '%s' "$subject" | grep -qiF -- '[urgent]' && return 1
   local prev="${VERCEL_GIT_PREVIOUS_SHA:-}" prev_ts now
   [ -z "$prev" ] && return 1
