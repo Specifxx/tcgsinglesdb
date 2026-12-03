@@ -10,6 +10,7 @@ import { PhoneStrip } from "@/components/PhoneStrip";
 import { christmasOn } from "@/lib/season";
 import { TabBar } from "@/components/TabBar";
 import { shortName } from "@/lib/format";
+import { bp } from "@/lib/base";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -34,21 +35,23 @@ export default function RootLayout({
       <body>
         <header className="hdr">
           <div className="hdr-in">
+            {/* TCG Prices' own logo and home (the singles moved onto tcgprices.app, owner 2026-12-01): a plain link to the host's root. */}
             <a className="logo xmas-cap" href="/" aria-label={SITE.name}>
-              <img src="/logo.svg" alt="" width={30} height={30} />
+              <img src={bp("/logo.svg")} alt="" width={30} height={30} />
               <span className="w">
-                TCG <b>Singles</b> DB
+                TCG <b>Prices</b>
               </span>
             </a>
             <nav className="nav" aria-label="Games">
               {shownGames()
                 .slice(0, 5)
                 .map((g) => (
-                  <a key={g.slug} href={`/${g.slug}`}>
+                  <a key={g.slug} href={bp(`/${g.slug}`)}>
                     {shortName(g.name)}
                   </a>
                 ))}
-              <a href="/#games">All {shownGames().length} games</a>
+              <a href={bp("/#games")}>All {shownGames().length} games</a>
+              <a href="/">Sealed</a>
             </nav>
             <SearchBox />
           </div>
@@ -57,16 +60,16 @@ export default function RootLayout({
         <footer className="ftr">
           <div className="page">
             <a className="logo" href="/">
-              <img src="/logo.svg" alt="" width={24} height={24} />
+              <img src={bp("/logo.svg")} alt="" width={24} height={24} />
               <span>
-                TCG <b>Singles</b> DB
+                TCG <b>Prices</b>
               </span>
             </a>
             <nav aria-label="Site">
-              <a href="/sell">Sell your cards</a>
-              <a href="/about">About</a>
-              <a href="/terms">Terms</a>
-              <a href="/privacy">Privacy</a>
+              <a href={bp("/sell")}>Sell your cards</a>
+              <a href={bp("/about")}>About</a>
+              <a href={bp("/terms")}>Terms</a>
+              <a href={bp("/privacy")}>Privacy</a>
             </nav>
             <p>
               Prices are TCGplayer market prices in US dollars, updated once a

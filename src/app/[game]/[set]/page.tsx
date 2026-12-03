@@ -6,6 +6,7 @@ import { cardPath, shortDate, usd } from "@/lib/format";
 import { breadcrumbLd, jsonLd, pageMeta } from "@/lib/seo";
 import { readSet, readSets, setBySlug, shownGame, shownGames } from "@/lib/store";
 import { SITE} from "@/site.config";
+import { bp } from "@/lib/base";
 
 // One set's price list: every card in collector-number order, PER_PAGE a page (a set of thousands would be a multi-megabyte page).
 // Page 1 is indexable once the set has a released card; ?page=N is noindex and not crawled (robots.txt).
@@ -45,7 +46,7 @@ export default function SetPage({ params, searchParams }: { params: { game: stri
     <div className="page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbLd(crumbs)) }} />
       <nav className="crumbs" aria-label="Breadcrumb">
-        <a href="/">{SITE.name}</a> <span>›</span> <a href={`/${g.slug}`}>{g.name}</a> <span>›</span> <span>{set.name}</span>
+        <a href={bp("/")}>{SITE.name}</a> <span>›</span> <a href={bp(`/${g.slug}`)}>{g.name}</a> <span>›</span> <span>{set.name}</span>
       </nav>
       <h1>{set.name} card prices</h1>
       <ShareButton path={`/${g.slug}/${set.slug}`} title={`${set.name} card prices`} medium="set" text={`Every ${set.name} card price, on ${SITE.name}`} />
@@ -69,7 +70,7 @@ export default function SetPage({ params, searchParams }: { params: { game: stri
               <tr key={c.id}>
                 <td>{c.no}</td>
                 <td>
-                  <a href={cardPath(g.slug, set.slug, c.s)} rel={cardLinkRel(c)} style={{ fontWeight: 600 }}>
+                  <a href={bp(cardPath(g.slug, set.slug, c.s))} rel={cardLinkRel(c)} style={{ fontWeight: 600 }}>
                     {c.n}
                   </a>
                 </td>
@@ -83,7 +84,7 @@ export default function SetPage({ params, searchParams }: { params: { game: stri
       {pages > 1 && (
         <nav className="pager" aria-label="Pages">
           {Array.from({ length: pages }, (_, i) => i + 1).map((n) => (
-            <a key={n} className={`btn${n === page ? " primary" : ""}`} href={n === 1 ? `/${g.slug}/${set.slug}` : `/${g.slug}/${set.slug}?page=${n}`} rel={n === 1 ? undefined : "nofollow"} aria-current={n === page ? "page" : undefined}>
+            <a key={n} className={`btn${n === page ? " primary" : ""}`} href={bp(n === 1 ? `/${g.slug}/${set.slug}` : `/${g.slug}/${set.slug}?page=${n}`)} rel={n === 1 ? undefined : "nofollow"} aria-current={n === page ? "page" : undefined}>
               {n}
             </a>
           ))}

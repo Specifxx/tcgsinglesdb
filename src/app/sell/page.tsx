@@ -3,6 +3,7 @@ import { cardImage, cardPath, shortDate, usd } from "@/lib/format";
 import { pageMeta } from "@/lib/seo";
 import { readBuylistMeta, readBuylistTop } from "@/lib/store";
 import { SITE } from "@/site.config";
+import { bp } from "@/lib/base";
 
 // "Who pays most?" (growth test #1, 2026-11-18): the best cash buylist offers for Magic singles today, from scripts/buylist.ts.
 // Each row reached its card by TCGplayer id only. Links to the buyer are unpaid.
@@ -24,7 +25,7 @@ export default function Sell() {
         {day ? ` Checked ${shortDate(day)}.` : ""} Open a card to see its offer next to its price history.
       </p>
       <p className="card" style={{ padding: "14px 16px", marginTop: 16 }}>
-        <b>Selling more than one card, in any game?</b> <a href="/sell/list">Price your whole list</a>: each card&rsquo;s market price, what it nets after TCGplayer and eBay fees, and the best place to sell it.
+        <b>Selling more than one card, in any game?</b> <a href={bp("/sell/list")}>Price your whole list</a>: each card&rsquo;s market price, what it nets after TCGplayer and eBay fees, and the best place to sell it.
       </p>
       {top.length === 0 ? (
         <p>No buylist prices yet: they appear after the next daily update.</p>
@@ -42,7 +43,7 @@ export default function Sell() {
             {top.map((t) => (
               <tr key={`${t.id}|${t.row[1]}`}>
                 <td>
-                  <a href={cardPath("magic", t.set, t.slug)} style={{ display: "flex", gap: 8, alignItems: "center" }}>
+                  <a href={bp(cardPath("magic", t.set, t.slug))} style={{ display: "flex", gap: 8, alignItems: "center" }}>
                     <img src={cardImage(t.id)} alt="" width={36} height={50} loading="lazy" decoding="async" />
                     <span>
                       {t.n}

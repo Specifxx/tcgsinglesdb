@@ -12,7 +12,7 @@
 //
 // Everything that touches the network is injected (fetch, sleep, clock), so tests/crawl.test.ts runs it offline.
 
-export const USER_AGENT = "tcgsinglesdb.com price comparison (+https://tcgsinglesdb.com/about; compareempire@gmail.com)";
+export const USER_AGENT = "tcgprices.app price comparison (+https://tcgprices.app/singles/about; compareempire@gmail.com)";
 /** The token our robots.txt group would be listed under. */
 export const ROBOTS_TOKEN = "tcgsinglesdb";
 export const DELAY_MS = 1000;

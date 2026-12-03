@@ -1,5 +1,6 @@
 import { impactUrl } from "@/lib/affiliate";
 import { looksLikeBot } from "@/lib/bot-click";
+import { bp } from "@/lib/base";
 
 export const dynamic = "force-dynamic";
 
@@ -14,9 +15,9 @@ export function GET(req: Request) {
   try {
     dest = new URL(q.get("u") ?? "");
   } catch {
-    return new Response(null, { status: 302, headers: { ...HEADERS, Location: "/" } });
+    return new Response(null, { status: 302, headers: { ...HEADERS, Location: bp("/") } });
   }
-  if (dest.protocol !== "https:" || !/(?:^|\.)tcgplayer\.com$/i.test(dest.hostname)) return new Response(null, { status: 302, headers: { ...HEADERS, Location: "/" } });
+  if (dest.protocol !== "https:" || !/(?:^|\.)tcgplayer\.com$/i.test(dest.hostname)) return new Response(null, { status: 302, headers: { ...HEADERS, Location: bp("/") } });
   const sid = (q.get("sharedid") ?? "").replace(/[^A-Za-z0-9_.-]/g, "").slice(0, 80);
   const location = looksLikeBot(req.headers) || !sid ? dest.toString() : impactUrl(dest.toString(), sid);
   return new Response(null, { status: 302, headers: { ...HEADERS, Location: location } });

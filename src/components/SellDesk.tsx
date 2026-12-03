@@ -5,6 +5,7 @@
 import { useMemo, useState } from "react";
 import { track } from "@vercel/analytics";
 import { bestRoute, ebayNet, MAX_LINES, parseList, pickPrinting, ROUTE_NAMES, tcgplayerNet, toCsv, type ListLine, type Route, type SoldRow } from "@/lib/sell";
+import { bp } from "@/lib/base";
 
 interface FoundCard {
   id: number;
@@ -56,7 +57,7 @@ export function SellDesk({ games }: { games: { slug: string; name: string }[] })
     }
     setBusy(true);
     try {
-      const r = await fetch("/api/sell/price", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ game, lines: lines.map((l) => ({ q: l.q, name: l.name, id: l.id })) }) });
+      const r = await fetch(bp("/api/sell/price"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ game, lines: lines.map((l) => ({ q: l.q, name: l.name, id: l.id })) }) });
       const j = (await r.json()) as { results?: Result[]; error?: string };
       if (!r.ok || !j.results) throw new Error(j.error || "Something went wrong. Try again.");
       setRows(
@@ -248,7 +249,7 @@ export function SellDesk({ games }: { games: { slug: string; name: string }[] })
                             ))}
                           </select>
                         ) : c ? (
-                          <a href={`/${game}/${c.set}/${c.s}`} target="_blank" rel="noopener">
+                          <a href={bp(`/${game}/${c.set}/${c.s}`)} target="_blank" rel="noopener">
                             {c.n}
                             {c.no ? ` #${c.no}` : ""}
                             <span className="small" style={{ display: "block" }}>

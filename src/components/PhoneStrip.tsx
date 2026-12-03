@@ -58,7 +58,7 @@ export function PhoneStrip({ games }: { games: Record<string, string> }) {
     let typing = false;
     const read = () => {
       const card = document.querySelector<HTMLElement>("[data-strip-q]");
-      setLinks(stripLinks(location.pathname, games, card?.dataset.stripQ, card?.dataset.stripTcg));
+      setLinks(stripLinks(location.pathname.replace(/^\/singles(?=\/|$)/, ""), games, card?.dataset.stripQ, card?.dataset.stripTcg));
     };
     const update = () => setShown(stripShows({ narrow: narrow.matches, scrolled: window.scrollY, screen: window.innerHeight, blockers: blockers.size, typing }));
     const io = new IntersectionObserver(
