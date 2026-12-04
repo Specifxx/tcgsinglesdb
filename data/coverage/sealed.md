@@ -1,19 +1,19 @@
-# Sealed coverage (2026-12-03 22:23 UTC)
+# Sealed coverage (2026-12-04 11:44 UTC)
 
 Sealed products TCGplayer added lately (a group published in the last 45 or next 120 days, or a product id from 715000, the newest id of 14 days ago) that a site's public data does not name. Report only: the site's own focus rules decide what keeps a page, so each line is a lead, and a product missing for under two days is still the import's to pick up. TCG Prices is checked from US$5 (its focus floor).
 
 | Site | Recent sealed products | Missing | Missing 2+ days | Culled by the site's focus |
 |---|---:|---:|---:|---:|
-| DexCompare | 67 | 20 | 20 | 0 |
-| MTG Compare | 98 | 30 | 29 | 0 |
-| YGO Compare | 14 | 1 | 0 | 0 |
+| DexCompare | 66 | 19 | 19 | 0 |
+| MTG Compare | 98 | 29 | 29 | 0 |
+| YGO Compare | 14 | 0 | 0 | 0 |
 | OP Compare | 43 | 3 | 2 | 0 |
 | Lorcana Compare | 8 | 0 | 0 | 0 |
 | Gundam Compare | 14 | 0 | 0 | 0 |
 | Cyberpunk Compare | 8 | 0 | 0 | 0 |
-| TCG Prices | 283 | 35 | 32 | 2 |
+| TCG Prices | 283 | 35 | 33 | 2 |
 
-## DexCompare: 20 missing
+## DexCompare: 19 missing
 
 - 735047 Flowing Fists Sleeved Booster Pack (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
 - 735052 Flowing Fists Elite Trainer Box Case (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
@@ -27,7 +27,6 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 - 735067 Flowing Fists Booster Bundle Case (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
 - 735070 Flowing Fists Build & Battle Box Display (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
 - 712095 Delta Reign Half Booster Box (ME06: Delta Reign, 2026-11-06) no price; missing since 2026-11-24
-- 715706 Mega Evolution Fun Pack (ME01: Mega Evolution, 2025-09-26) no price; missing since 2026-11-24
 - 735463 Great Encounters Theme Deck - Eternal Time (Great Encounters, 2008-02-13) no price; missing since 2026-11-27
 - 735464 Great Encounters Theme Deck - Infinite Space (Great Encounters, 2008-02-13) no price; missing since 2026-11-27
 - 735467 Great Encounters Theme Deck - Endless Night (Great Encounters, 2008-02-13) no price; missing since 2026-11-27
@@ -36,7 +35,7 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 - 721885 Checklane 2-Pack Blister [Archaludon] (1-tab) (Miscellaneous Cards & Products, 2026-12-03) no price; missing since 2026-11-24
 - 731226 Melmetal ex Box &. Black Kyurem ex Box [Set of 2] (Miscellaneous Cards & Products, 2026-12-03) no price; missing since 2026-11-24
 
-## MTG Compare: 30 missing
+## MTG Compare: 29 missing
 
 - 733556 Nauctis: The Sunken Realm - Collector Booster Display Master Case (Nauctis: The Sunken Realm, 2027-02-05) no price; missing since 2026-11-24
 - 733558 Nauctis: The Sunken Realm - Prerelease Pack Case (Nauctis: The Sunken Realm, 2027-02-05) no price; missing since 2026-11-24
@@ -47,7 +46,6 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 - 733762 Duskmourn: House of Horror - Haunts and Horrors Commander Pack (Jump Scare) (Commander: Duskmourn: House of Horror, 2024-09-27) no price; missing since 2026-11-24
 - 733765 Duskmourn: House of Horror - Haunts and Horrors Commander Pack (Death Toll) (Commander: Duskmourn: House of Horror, 2024-09-27) no price; missing since 2026-11-24
 - 733768 Duskmourn: House of Horror - Haunts and Horrors Commander Pack (Miracle Worker) (Commander: Duskmourn: House of Horror, 2024-09-27) no price; missing since 2026-11-24
-- 735309 Wilds of Eldraine - Sleeved Drafted Booster Pack (Wilds of Eldraine, 2023-09-08) no price; missing since 2026-11-24
 - 732602 Unfinity - Collector Booster Omega Pack (Unfinity, 2022-07-29) no price; missing since 2026-11-24
 - 735802 Magic 2012 (M12) - Intro Pack - Entangling Webs (Magic 2012 (M12), 2011-07-15) no price; missing since 2026-12-01
 - 735354 The Mystery Booster (Un-Known Event Playtest Cards, 2026-12-03) no price; missing since 2026-11-25
@@ -68,10 +66,6 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 - 721783 Ajani Goldmane (M13) Sample Deck (Unique and Miscellaneous Promos, 2026-12-03) no price; missing since 2026-11-24
 - 721784 Chandra Nalaar (M13) Sample Deck (Unique and Miscellaneous Promos, 2026-12-03) no price; missing since 2026-11-24
 - 721785 Garuuk Wildspeaker (M13) Sample Deck (Unique and Miscellaneous Promos, 2026-12-03) no price; missing since 2026-11-24
-
-## YGO Compare: 1 missing
-
-- 736402 Immortal Phoenix  Booster Box  [1st Edition] (Immortal Phoenix, 2027-01-29) no price; missing since 2026-12-03
 
 ## OP Compare: 3 missing
 

@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-03T22:23:12.735Z",
+ "generatedAt": "2026-12-04T11:44:11.436Z",
  "sites": [
   {
    "site": "DexCompare",
-   "checked": 67,
+   "checked": 66,
    "missing": [
     {
      "id": 735047,
@@ -121,16 +121,6 @@
      "group": "ME06: Delta Reign",
      "groupId": 24831,
      "published": "2026-11-06",
-     "usd": null,
-     "category": 3,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 715706,
-     "name": "Mega Evolution Fun Pack",
-     "group": "ME01: Mega Evolution",
-     "groupId": 24380,
-     "published": "2025-09-26",
      "usd": null,
      "category": 3,
      "since": "2026-11-24"
@@ -298,16 +288,6 @@
      "group": "Commander: Duskmourn: House of Horror",
      "groupId": 23551,
      "published": "2024-09-27",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 735309,
-     "name": "Wilds of Eldraine - Sleeved Drafted Booster Pack",
-     "group": "Wilds of Eldraine",
-     "groupId": 23163,
-     "published": "2023-09-08",
      "usd": null,
      "category": 1,
      "since": "2026-11-24"
@@ -518,18 +498,7 @@
   {
    "site": "YGO Compare",
    "checked": 14,
-   "missing": [
-    {
-     "id": 736402,
-     "name": "Immortal Phoenix  Booster Box  [1st Edition]",
-     "group": "Immortal Phoenix",
-     "groupId": 24944,
-     "published": "2027-01-29",
-     "usd": null,
-     "category": 2,
-     "since": "2026-12-03"
-    }
-   ],
+   "missing": [],
    "culled": 0
   },
   {

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-03T22:21:14.926Z",
+ "generatedAt": "2026-12-04T11:42:20.575Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 6893,
+   "tcg": 6525,
    "ours": 28849
   },
   "magic": {
-   "tcg": 34653,
+   "tcg": 33877,
    "ours": 106706,
    "sister": {
     "site": "MTG Compare",
@@ -15,7 +15,7 @@
    }
   },
   "yugioh": {
-   "tcg": 1818,
+   "tcg": 1150,
    "ours": 46804
   },
   "one-piece": {
@@ -35,15 +35,15 @@
    }
   },
   "riftbound": {
-   "tcg": 495,
+   "tcg": 0,
    "ours": 1807
   },
   "pokemon-japan": {
-   "tcg": 554,
+   "tcg": 487,
    "ours": 30591
   },
   "star-wars-unlimited": {
-   "tcg": 667,
+   "tcg": 572,
    "ours": 9788
   },
   "gundam": {
@@ -55,11 +55,11 @@
    }
   },
   "flesh-and-blood": {
-   "tcg": 1479,
+   "tcg": 1289,
    "ours": 10435
   },
   "digimon": {
-   "tcg": 1224,
+   "tcg": 764,
    "ours": 9594
   },
   "dragon-ball-fusion-world": {
@@ -67,7 +67,7 @@
    "ours": 4375
   },
   "union-arena": {
-   "tcg": 772,
+   "tcg": 647,
    "ours": 7510
   },
   "weiss-schwarz": {
@@ -75,11 +75,11 @@
    "ours": 31866
   },
   "cardfight-vanguard": {
-   "tcg": 1727,
+   "tcg": 528,
    "ours": 26902
   },
   "sorcery": {
-   "tcg": 120,
+   "tcg": 0,
    "ours": 3124
   },
   "grand-archive": {
@@ -99,15 +99,15 @@
    "ours": 528,
    "sister": {
     "site": "Cyberpunk Compare",
-    "cards": 546
+    "cards": 545
    }
   },
   "final-fantasy": {
-   "tcg": 436,
+   "tcg": 269,
    "ours": 5747
   },
   "dragon-ball-super-masters": {
-   "tcg": 1985,
+   "tcg": 1788,
    "ours": 11980
   },
   "shadowverse-evolve": {
@@ -127,7 +127,7 @@
    "ours": 3308
   },
   "cookierun-braverse": {
-   "tcg": 162,
+   "tcg": 146,
    "ours": 2433
   },
   "palworld": {
@@ -151,7 +151,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 6893,
+   "tcgCards": 6525,
    "ourCards": 28849,
    "missing": 0,
    "stale": 0,
@@ -161,7 +161,7 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 34653,
+   "tcgCards": 33877,
    "ourCards": 106706,
    "missing": 0,
    "stale": 0,
@@ -171,7 +171,7 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 34653,
+   "tcgCards": 33877,
    "ourCards": 106717,
    "missing": 0,
    "stale": 0,
@@ -181,7 +181,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 1818,
+   "tcgCards": 1150,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -231,7 +231,7 @@
   {
    "site": "TCG Prices",
    "game": "riftbound",
-   "tcgCards": 495,
+   "tcgCards": 0,
    "ourCards": 1807,
    "missing": 0,
    "stale": 0,
@@ -241,7 +241,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon-japan",
-   "tcgCards": 554,
+   "tcgCards": 487,
    "ourCards": 30591,
    "missing": 0,
    "stale": 0,
@@ -251,7 +251,7 @@
   {
    "site": "TCG Prices",
    "game": "star-wars-unlimited",
-   "tcgCards": 667,
+   "tcgCards": 572,
    "ourCards": 9788,
    "missing": 0,
    "stale": 0,
@@ -281,7 +281,7 @@
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 1479,
+   "tcgCards": 1289,
    "ourCards": 10435,
    "missing": 0,
    "stale": 0,
@@ -291,7 +291,7 @@
   {
    "site": "TCG Prices",
    "game": "digimon",
-   "tcgCards": 1224,
+   "tcgCards": 764,
    "ourCards": 9594,
    "missing": 0,
    "stale": 0,
@@ -311,7 +311,7 @@
   {
    "site": "TCG Prices",
    "game": "union-arena",
-   "tcgCards": 772,
+   "tcgCards": 647,
    "ourCards": 7510,
    "missing": 0,
    "stale": 0,
@@ -331,7 +331,7 @@
   {
    "site": "TCG Prices",
    "game": "cardfight-vanguard",
-   "tcgCards": 1727,
+   "tcgCards": 528,
    "ourCards": 26902,
    "missing": 0,
    "stale": 0,
@@ -341,7 +341,7 @@
   {
    "site": "TCG Prices",
    "game": "sorcery",
-   "tcgCards": 120,
+   "tcgCards": 0,
    "ourCards": 3124,
    "missing": 0,
    "stale": 0,
@@ -392,7 +392,7 @@
    "site": "Cyberpunk Compare",
    "game": "cyberpunk",
    "tcgCards": 0,
-   "ourCards": 546,
+   "ourCards": 545,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -401,7 +401,7 @@
   {
    "site": "TCG Prices",
    "game": "final-fantasy",
-   "tcgCards": 436,
+   "tcgCards": 269,
    "ourCards": 5747,
    "missing": 0,
    "stale": 0,
@@ -411,7 +411,7 @@
   {
    "site": "TCG Prices",
    "game": "dragon-ball-super-masters",
-   "tcgCards": 1985,
+   "tcgCards": 1788,
    "ourCards": 11980,
    "missing": 0,
    "stale": 0,
@@ -461,7 +461,7 @@
   {
    "site": "TCG Prices",
    "game": "cookierun-braverse",
-   "tcgCards": 162,
+   "tcgCards": 146,
    "ourCards": 2433,
    "missing": 0,
    "stale": 0,
