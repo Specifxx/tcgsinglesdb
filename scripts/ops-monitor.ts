@@ -85,11 +85,26 @@ async function live(pathname: string, must: RegExp): Promise<void> {
   }
 }
 
+// The old host (tcgsinglesdb.com) answers every old URL with a PERMANENT redirect to the same path on tcgprices.app/singles
+// (DECISIONS.md 2026-12-01): a 302/307 would not pass rankings on, so anything but 301/308 to the right place is red.
+async function oldHost(pathname: string, want: string): Promise<void> {
+  try {
+    const res = await fetch(`https://tcgsinglesdb.com${pathname}`, { redirect: "manual", headers: { "User-Agent": "TCGSinglesDB-ops/1.0" }, signal: AbortSignal.timeout(20_000) });
+    const loc = res.headers.get("location") ?? "";
+    if ((res.status === 301 || res.status === 308) && loc === want) ok.push(`old host ${pathname}: ${res.status} to ${loc}`);
+    else problems.push(`old host ${pathname}: HTTP ${res.status} to ${loc || "nowhere"} (want 301 to ${want})`);
+  } catch (e) {
+    problems.push(`old host ${pathname}: ${(e as Error).message}`);
+  }
+}
+
 (async () => {
   // OPS_LIVE=0 until the domain is connected (the data checks still run).
   if (process.env.OPS_LIVE !== "0") {
     await live("/", /card worth/i);
     await live("/sitemap.xml", /<sitemapindex/);
+    await oldHost("/pokemon", "https://tcgprices.app/singles/pokemon");
+    await oldHost("/", "https://tcgprices.app/singles");
     for (const g of LIVE_GAMES.filter((x) => (meta.games[x.slug]?.cards ?? 0) >= 50)) await live(`/${g.slug}`, /card prices/i);
   }
   const text = ["### Ops monitor", "", ...ok.map((s) => `- OK ${s}`), ...problems.map((s) => `- RED ${s}`), ""].join("\n");
