@@ -332,3 +332,7 @@ the canonicals), `SITE.name` is TCG Prices, and the logo and a "Sealed" link lea
 ## 2026-12-02: Card page lists stores before eBay and TCGplayer (mobile test, BUG-02)
 
 DexCompare's phone test read marketplace rows above the cheapest store as a paid-for ranking, and the owner moved the family's marketplaces below the stores. The card page's rows now start with the stores (each "in stock, checked <date>"), then "Check on eBay", graded, and TCGplayer, still labelled and tagged as before. No URL, title or data changes.
+
+## 2026-12-05: the singles eBay estimate sits just under the cheapest printing
+
+Bill: the estimated eBay price is too high; make it just under the current lowest price. The labelled ungraded estimate on the eBay row is now 2.5% under the cheapest priced printing's TCGplayer market price, rounded down to the cent, and never at or above it. It replaces the 2026-11-29 figure. Still labelled "Estimate, not eBay's price"; the graded row stays without a figure.
