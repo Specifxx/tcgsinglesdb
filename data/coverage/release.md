@@ -1,4 +1,4 @@
-# Card coverage (release, 2026-12-04 11:42 UTC)
+# Card coverage (release, 2026-12-05 04:46 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,26 +6,26 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days | Left out by the US$1 floor |
 |---|---|---:|---:|---:|---:|---:|
-| TCG Prices | pokemon | 6525 | 28849 | 0 |  |  |
-| TCG Prices | magic | 33877 | 106706 | 0 |  |  |
-| MTG Compare | magic | 33877 | 106717 | 0 |  |  |
-| TCG Prices | yugioh | 1150 | 46804 | 0 |  |  |
-| TCG Prices | one-piece | 5717 | 7561 | 0 |  |  |
-| OP Compare | one-piece | 5717 | 7570 | 0 |  |  |
-| TCG Prices | lorcana | 479 | 3799 | 0 |  |  |
-| Lorcana Compare | lorcana | 479 | 1656 | 0 |  | 216 |
+| TCG Prices | pokemon | 6668 | 28849 | 0 |  |  |
+| TCG Prices | magic | 25454 | 106707 | 0 |  |  |
+| MTG Compare | magic | 25454 | 106718 | 0 |  |  |
+| TCG Prices | yugioh | 477 | 46804 | 0 |  |  |
+| TCG Prices | one-piece | 269 | 7561 | 0 |  |  |
+| OP Compare | one-piece | 269 | 7570 | 0 |  |  |
+| TCG Prices | lorcana | 226 | 3799 | 0 |  |  |
+| Lorcana Compare | lorcana | 226 | 1655 | 1 |  | 56 |
 | TCG Prices | riftbound | 0 | 1807 | 0 |  |  |
-| TCG Prices | pokemon-japan | 487 | 30591 | 0 |  |  |
+| TCG Prices | pokemon-japan | 1065 | 30591 | 0 |  |  |
 | TCG Prices | star-wars-unlimited | 572 | 9788 | 0 |  |  |
 | TCG Prices | gundam | 0 | 2033 | 0 |  |  |
-| Gundam Compare | gundam | 0 | 1259 | 0 |  |  |
-| TCG Prices | flesh-and-blood | 1289 | 10435 | 0 |  |  |
-| TCG Prices | digimon | 764 | 9594 | 0 |  |  |
+| Gundam Compare | gundam | 0 | 1258 | 0 |  |  |
+| TCG Prices | flesh-and-blood | 1319 | 10435 | 0 |  |  |
+| TCG Prices | digimon | 260 | 9596 | 0 |  |  |
 | TCG Prices | dragon-ball-fusion-world | 0 | 4375 | 0 |  |  |
-| TCG Prices | union-arena | 647 | 7510 | 0 |  |  |
-| TCG Prices | weiss-schwarz | 0 | 31866 | 0 |  |  |
-| TCG Prices | cardfight-vanguard | 528 | 26902 | 0 |  |  |
-| TCG Prices | sorcery | 0 | 3124 | 0 |  |  |
+| TCG Prices | union-arena | 655 | 7518 | 0 |  |  |
+| TCG Prices | weiss-schwarz | 23088 | 32181 | 0 |  |  |
+| TCG Prices | cardfight-vanguard | 852 | 26902 | 0 |  |  |
+| TCG Prices | sorcery | 120 | 3124 | 0 |  |  |
 | TCG Prices | grand-archive | 64 | 5484 | 0 |  |  |
 | TCG Prices | hololive | 476 | 2285 | 0 |  |  |
 | TCG Prices | godzilla | 93 | 1035 | 0 |  |  |
@@ -37,11 +37,15 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 | TCG Prices | universus | 106 | 8556 | 0 |  |  |
 | TCG Prices | naruto | 0 | 3 | 0 |  |  |
 | TCG Prices | elestrals | 135 | 3308 | 0 |  |  |
-| TCG Prices | cookierun-braverse | 146 | 2433 | 0 |  |  |
+| TCG Prices | cookierun-braverse | 0 | 2433 | 0 |  |  |
 | TCG Prices | palworld | 0 | 647 | 0 |  |  |
 | TCG Prices | wixoss | 0 | 4448 | 0 |  |  |
 | TCG Prices | battle-spirits-saga | 0 | 1842 | 0 |  |  |
 | TCG Prices | alpha-clash | 0 | 2296 | 0 |  |  |
+
+### Lorcana Compare / lorcana: 1 missing
+
+- Disney Lorcana Promo Cards (2023-07-01): 169 of 226; e.g. 661795
 
 ## Groups skipped on purpose (tokens, art series, supplies)
 
