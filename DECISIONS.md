@@ -336,3 +336,9 @@ DexCompare's phone test read marketplace rows above the cheapest store as a paid
 ## 2026-12-05: the singles eBay estimate sits just under the cheapest printing
 
 Bill: the estimated eBay price is too high; make it just under the current lowest price. The labelled ungraded estimate on the eBay row is now 2.5% under the cheapest priced printing's TCGplayer market price, rounded down to the cent, and never at or above it. It replaces the 2026-11-29 figure. Still labelled "Estimate, not eBay's price"; the graded row stays without a figure.
+
+## 2026-12-05: Paid rows blend in as ordinary price rows
+
+2026-12-05, owner (Bill): paid rows blend in as ordinary price rows at the top; only the Best price tag and a small Ad tag remain; no coloured or larger pinned rows.
+
+The eBay row on a card page wears the store rows' plain button (no filled, glowing primary button). The eBay and TCGplayer rows stay first, above the store rows.

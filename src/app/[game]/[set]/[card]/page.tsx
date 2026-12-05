@@ -187,7 +187,7 @@ export default async function CardPage({ params }: { params: { game: string; set
                   )}
                 </span>
               </span>
-              <a className="btn primary" href={ebay} rel={REL_SPONSORED} target="_blank">
+              <a className="btn" href={ebay} rel={REL_SPONSORED} target="_blank">
                 Check on eBay ↗
               </a>
             </li>
