@@ -170,19 +170,6 @@ export default async function CardPage({ params }: { params: { game: string; set
           )}
 
           <ul className="rows">
-            {storeRows.map(([key, printing, cents, , productPath, seen]) => (
-              <li className="card" key={`${key}|${printing}`}>
-                <span>
-                  <b>{names[key].name}</b>
-                  <span className="small" style={{ display: "block" }}>
-                    {usd(cents)} · Near Mint{rows.length > 1 ? ` · ${printing}` : ""} · in stock, checked {shortDate(seen)}
-                  </span>
-                </span>
-                <a className="btn" href={storeProductUrl(names[key].base, productPath)} rel="nofollow noopener" target="_blank">
-                  View at store ↗
-                </a>
-              </li>
-            ))}
             <li className="card">
               <span>
                 <b>eBay</b>
@@ -226,6 +213,19 @@ export default async function CardPage({ params }: { params: { game: string; set
                 View on TCGplayer ↗
               </a>
             </li>
+            {storeRows.map(([key, printing, cents, , productPath, seen]) => (
+              <li className="card" key={`${key}|${printing}`}>
+                <span>
+                  <b>{names[key].name}</b>
+                  <span className="small" style={{ display: "block" }}>
+                    {usd(cents)} · Near Mint{rows.length > 1 ? ` · ${printing}` : ""} · in stock, checked {shortDate(seen)}
+                  </span>
+                </span>
+                <a className="btn" href={storeProductUrl(names[key].base, productPath)} rel="nofollow noopener" target="_blank">
+                  View at store ↗
+                </a>
+              </li>
+            ))}
           </ul>
           <p className="small">
             {AFFILIATE_NOTE}
