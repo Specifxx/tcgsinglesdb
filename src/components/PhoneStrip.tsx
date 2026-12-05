@@ -109,7 +109,7 @@ export function PhoneStrip({ games }: { games: Record<string, string> }) {
     <div ref={ref} className="strip" data-shown={shown ? "" : undefined} role="region" aria-label="Ads" aria-hidden={shown ? undefined : true}>
       <span className="strip-ad">Ad</span>
       <span className="strip-t">Buy {links.label}</span>
-      <a className="btn primary strip-b" href={links.ebay} rel={REL_SPONSORED} target="_blank" data-kind="dock">
+      <a className="btn strip-b" href={links.ebay} rel={REL_SPONSORED} target="_blank" data-kind="dock">
         eBay ↗
       </a>
       <a className="btn strip-b" href={links.tcgplayer} rel={REL_SPONSORED} target="_blank" data-kind="dock">
