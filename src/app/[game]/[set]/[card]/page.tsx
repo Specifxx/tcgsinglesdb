@@ -55,7 +55,9 @@ export default async function CardPage({ params }: { params: { game: string; set
   const value = cardValue(c.p);
   // The eBay row's labelled estimate: the cheapest priced printing, named when the card has more than one.
   const priced = Object.entries(c.p).filter((e): e is [string, number] => typeof e[1] === "number" && e[1] > 0).sort((a, b) => a[1] - b[1]);
-  const ebayEst: [string, number, boolean] | null = priced.length ? [priced[0][0], priced[0][1], priced.length > 1] : null;
+  // 2.5% under the cheapest priced printing (owner, 2026-12-05: "just a little less than the current lowest price"), rounded down to the cent.
+  const belowLowest = (cents: number) => Math.min(cents - 1, Math.floor(cents * 0.975));
+  const ebayEst: [string, number, boolean] | null = priced.length && belowLowest(priced[0][1]) > 0 ? [priced[0][0], belowLowest(priced[0][1]), priced.length > 1] : null;
   const rows = printings(c);
   const [pts, lows, details] = await Promise.all([readHistory(g.slug, set.slug, c.id), readStoreHistory(g.slug, set.slug, c.id), readDetails(g.slug, set.slug, c.id)]);
   const through = day ? dayIndex(day) : 0;
@@ -175,9 +177,9 @@ export default async function CardPage({ params }: { params: { game: string; set
                 <b>eBay</b>
                 <span className="small" style={{ display: "block" }}>
                   {ebayEst ? (
-                    // Our labelled estimate (owner, 2026-11-29: no blank price rows): the CHEAPEST printing's TCGplayer market price
+                    // Our labelled estimate (owner, 2026-12-05): 2.5% under the CHEAPEST printing's TCGplayer market price
                     // (the eBay search names no printing, so most of its listings are the cheap one), never eBay's own price.
-                    <span data-estimate title="Our estimate from TCGplayer's market price (recent sales, ungraded). Not eBay's price; check theirs before you buy.">
+                    <span data-estimate title="Our estimate: 2.5% under the cheapest printing's TCGplayer market price (recent sales, ungraded). Not eBay's price; check theirs before you buy.">
                       <i>≈ {usd(ebayEst[1])}</i> ungraded{ebayEst[2] ? ` (${ebayEst[0]})` : ""} · Estimate, not eBay&apos;s price
                     </span>
                   ) : (
