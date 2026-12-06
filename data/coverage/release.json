@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-05T04:46:13.016Z",
+ "generatedAt": "2026-12-06T04:20:35.728Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 6668,
+   "tcg": 5399,
    "ours": 28849
   },
   "magic": {
-   "tcg": 25454,
+   "tcg": 25320,
    "ours": 106707,
    "sister": {
     "site": "MTG Compare",
@@ -15,11 +15,11 @@
    }
   },
   "yugioh": {
-   "tcg": 477,
+   "tcg": 605,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 269,
+   "tcg": 163,
    "ours": 7561,
    "sister": {
     "site": "OP Compare",
@@ -27,11 +27,11 @@
    }
   },
   "lorcana": {
-   "tcg": 226,
+   "tcg": 0,
    "ours": 3799,
    "sister": {
     "site": "Lorcana Compare",
-    "cards": 1655
+    "cards": 1657
    }
   },
   "riftbound": {
@@ -39,8 +39,8 @@
    "ours": 1807
   },
   "pokemon-japan": {
-   "tcg": 1065,
-   "ours": 30591
+   "tcg": 1070,
+   "ours": 30596
   },
   "star-wars-unlimited": {
    "tcg": 572,
@@ -51,11 +51,11 @@
    "ours": 2033,
    "sister": {
     "site": "Gundam Compare",
-    "cards": 1258
+    "cards": 1256
    }
   },
   "flesh-and-blood": {
-   "tcg": 1319,
+   "tcg": 30,
    "ours": 10435
   },
   "digimon": {
@@ -87,7 +87,7 @@
    "ours": 5484
   },
   "hololive": {
-   "tcg": 476,
+   "tcg": 246,
    "ours": 2285
   },
   "godzilla": {
@@ -103,7 +103,7 @@
    }
   },
   "final-fantasy": {
-   "tcg": 269,
+   "tcg": 113,
    "ours": 5747
   },
   "dragon-ball-super-masters": {
@@ -111,7 +111,7 @@
    "ours": 11980
   },
   "shadowverse-evolve": {
-   "tcg": 807,
+   "tcg": 533,
    "ours": 7985
   },
   "universus": {
@@ -151,7 +151,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 6668,
+   "tcgCards": 5399,
    "ourCards": 28849,
    "missing": 0,
    "stale": 0,
@@ -161,7 +161,7 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 25454,
+   "tcgCards": 25320,
    "ourCards": 106707,
    "missing": 0,
    "stale": 0,
@@ -171,7 +171,7 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 25454,
+   "tcgCards": 25320,
    "ourCards": 106718,
    "missing": 0,
    "stale": 0,
@@ -181,7 +181,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 477,
+   "tcgCards": 605,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -191,7 +191,7 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 269,
+   "tcgCards": 163,
    "ourCards": 7561,
    "missing": 0,
    "stale": 0,
@@ -201,7 +201,7 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 269,
+   "tcgCards": 163,
    "ourCards": 7570,
    "missing": 0,
    "stale": 0,
@@ -211,7 +211,7 @@
   {
    "site": "TCG Prices",
    "game": "lorcana",
-   "tcgCards": 226,
+   "tcgCards": 0,
    "ourCards": 3799,
    "missing": 0,
    "stale": 0,
@@ -221,23 +221,12 @@
   {
    "site": "Lorcana Compare",
    "game": "lorcana",
-   "tcgCards": 226,
-   "ourCards": 1655,
-   "missing": 1,
+   "tcgCards": 0,
+   "ourCards": 1657,
+   "missing": 0,
    "stale": 0,
-   "byFloor": 56,
-   "groups": [
-    {
-     "groupId": 23234,
-     "name": "Disney Lorcana Promo Cards",
-     "released": "2023-07-01",
-     "tcg": 226,
-     "ours": 169,
-     "missing": [
-      661795
-     ]
-    }
-   ]
+   "byFloor": 0,
+   "groups": []
   },
   {
    "site": "TCG Prices",
@@ -252,8 +241,8 @@
   {
    "site": "TCG Prices",
    "game": "pokemon-japan",
-   "tcgCards": 1065,
-   "ourCards": 30591,
+   "tcgCards": 1070,
+   "ourCards": 30596,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -283,7 +272,7 @@
    "site": "Gundam Compare",
    "game": "gundam",
    "tcgCards": 0,
-   "ourCards": 1258,
+   "ourCards": 1256,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -292,7 +281,7 @@
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 1319,
+   "tcgCards": 30,
    "ourCards": 10435,
    "missing": 0,
    "stale": 0,
@@ -372,7 +361,7 @@
   {
    "site": "TCG Prices",
    "game": "hololive",
-   "tcgCards": 476,
+   "tcgCards": 246,
    "ourCards": 2285,
    "missing": 0,
    "stale": 0,
@@ -412,7 +401,7 @@
   {
    "site": "TCG Prices",
    "game": "final-fantasy",
-   "tcgCards": 269,
+   "tcgCards": 113,
    "ourCards": 5747,
    "missing": 0,
    "stale": 0,
@@ -432,7 +421,7 @@
   {
    "site": "TCG Prices",
    "game": "shadowverse-evolve",
-   "tcgCards": 807,
+   "tcgCards": 533,
    "ourCards": 7985,
    "missing": 0,
    "stale": 0,
