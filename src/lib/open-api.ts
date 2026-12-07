@@ -59,3 +59,20 @@ export function parseIds(raw: string | null): number[] {
   }
   return [...ids].sort((a, b) => a - b).slice(0, 200);
 }
+
+/** A card's best printing price in US cents (0 when it has none). */
+export const bestCents = (c: Pick<OpenCard, "p">) => Math.max(0, ...Object.values(c.p));
+
+/**
+ * The most valuable cards of a set, for TCG Prices' sealed pages ("the cards worth pulling", 2026-12-07): open cards with a
+ * price, most valuable first, at most `n`. Ties keep the set's own order.
+ */
+export function topOfSet(cards: readonly CardRow[], n = 8): OpenCard[] {
+  return cards
+    .map(openCard)
+    .map((c, i) => ({ c, i, v: bestCents(c) }))
+    .filter((x) => x.v > 0)
+    .sort((a, b) => b.v - a.v || a.i - b.i)
+    .slice(0, n)
+    .map((x) => x.c);
+}

@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { openCard, openHeaders, parseIds, pickHistory } from "../src/lib/open-api";
+import { openCard, openHeaders, parseIds, pickHistory, topOfSet } from "../src/lib/open-api";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const walk = (d: string): string[] => (existsSync(d) ? readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)])) : []);
@@ -35,7 +35,7 @@ test("headers: CORS-open GET, CDN-cached at least six hours, never indexed", () 
 
 test("every open route is GET-only, reads no request headers or cookies, and answers through openJson", () => {
   const routes = walk(join(ROOT, "src/app/api/open")).filter((f) => f.endsWith("route.ts"));
-  assert.equal(routes.length, 4);
+  assert.equal(routes.length, 5);
   for (const f of routes) {
     const t = readFileSync(f, "utf8");
     assert.match(t, /export (async )?function GET/, f);
@@ -43,4 +43,10 @@ test("every open route is GET-only, reads no request headers or cookies, and ans
     assert.doesNotMatch(t, /req\.headers|cookies\(|headers\(\)/, f);
     assert.match(t, /openJson\(/, f);
   }
+});
+
+test("a set's top cards: priced only, most valuable printing first, capped", () => {
+  const row = (id: number, p: Record<string, number>) => ({ id, s: `c-${id}`, n: `C${id}`, no: `${id}`, r: null, p } as never);
+  const top = topOfSet([row(1, { Normal: 100 }), row(2, {}), row(3, { Normal: 50, Holofoil: 900 }), row(4, { Normal: 100 })], 2);
+  assert.deepEqual(top.map((c) => c.id), [3, 1]);
 });
