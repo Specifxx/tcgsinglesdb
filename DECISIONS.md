@@ -342,3 +342,14 @@ Bill: the estimated eBay price is too high; make it just under the current lowes
 2026-12-05, owner (Bill): paid rows blend in as ordinary price rows at the top; only the Best price tag and a small Ad tag remain; no coloured or larger pinned rows.
 
 The eBay row on a card page wears the store rows' plain button (no filled, glowing primary button). The eBay and TCGplayer rows stay first, above the store rows.
+
+## 2026-12-08: 8 Dec Pokémon read FAILED; 9 Dec tripwire holds every game's Google release to 15 Jan 2027
+
+The 8 Dec read (Bill's 19 Nov yes: Pokémon to 1,000 a day if its released cards reach 150+ Google clicks a week) read Search
+Console for 30 Nov-6 Dec: 0 clicks on Pokémon singles pages on either host (tcgprices.app/singles, where the site moved on 26 Nov,
+and tcgsinglesdb.com, 0 clicks and 14 impressions on its home page only). Verdict FAIL: Pokémon stays on the ordinary ramp.
+The 9 Dec tripwire (pause any game with under 30% of its released cards indexed) trips for every game: Google indexed 237 of
+~39k known pages on 29 Nov while about 71k cards are released, and tcgprices.app as a whole had 12 impressions that week. The
+repository variable cannot be set from an agent session, so the hold is in code: `INDEX_HOLD_UNTIL` (lib/cards.ts) stops new
+releases for any game that already has released cards; released cards stay released and pages stay live. It ends on the same day
+as MTG Compare's hold, after the December core update settles. Then re-read indexing per game before releasing more.
