@@ -44,3 +44,10 @@ test("insights say only what the numbers show", () => {
   assert.ok(t.some((x) => x.includes("20% under")));
   assert.ok(!t.some((x) => /\b(buy|sell) now\b|will rise|invest/i.test(x)));
 });
+
+test("9 Dec tripwire: card releases to Google are held until 15 Jan 2027", async () => {
+  const { indexHeld, INDEX_HOLD_UNTIL } = await import("../src/lib/cards");
+  assert.equal(INDEX_HOLD_UNTIL, "2027-01-15");
+  assert.equal(indexHeld("2026-12-08"), true);
+  assert.equal(indexHeld("2027-01-15"), false);
+});
