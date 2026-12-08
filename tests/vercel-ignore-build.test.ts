@@ -77,11 +77,10 @@ test("previews are off unless the subject carries [preview]", () => {
   assert.equal(gate(repo(true, "Show the owner [preview]"), "preview", null).status, BUILD);
 });
 
-test("the daily import's commit is the one release", () => {
+test("the daily import's commit never deploys: the project is paused and tcgprices serves /singles (owner, 2026-12-08)", () => {
   const wf = src(".github/workflows/card-prices.yml");
   assert.match(wf, /git commit -q -m "Card prices: [^"]*\$MARK"/);
-  assert.match(wf, /MARK=""; \[ "\$BRANCH" = "main" \] && MARK=" \[deploy\]"/);
-  // [urgent] only through the owner-approved dispatch input, never on the schedule.
-  assert.match(wf, /\[ "\$\{\{ inputs\.urgent \}\}" = "true" \] && MARK=" \[deploy\] \[urgent\]"/);
+  assert.match(wf, /^\s*MARK=""\s*$/m);
+  assert.doesNotMatch(wf, /MARK="[^"]*\[deploy\]/);
   assert.equal((wf.match(/cron:/g) ?? []).length, 1, "one scheduled import a day");
 });
