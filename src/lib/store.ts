@@ -53,7 +53,10 @@ async function rawFile<T extends object>(rel: string): Promise<T> {
   const sha = process.env.VERCEL_GIT_COMMIT_SHA || "main";
   const key = `${sha}/${rel}`;
   if (!rawMemo.has(key)) {
-    const p = fetch(`${HISTORY_RAW}/${sha}/data/${rel}`, { cache: "no-store", signal: AbortSignal.timeout(4000) })
+    // The URL is pinned to one commit, so the file never changes under it: let Next's Data Cache keep it. Without this
+    // every cold function instance re-downloads and re-parses the set's details and history files (up to ~1.3 MB each)
+    // on the first card view it serves, which is Fluid CPU on the bill (8 Dec cost review).
+    const p = fetch(`${HISTORY_RAW}/${sha}/data/${rel}`, { cache: "force-cache", signal: AbortSignal.timeout(4000) })
       .then((r) => (r.ok ? (r.json() as Promise<T>) : ({} as T)))
       .catch(() => ({}) as T);
     if (rawMemo.size > 200) rawMemo.clear();
