@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-07T05:08:07.507Z",
+ "generatedAt": "2026-12-08T08:41:11.476Z",
  "sites": [
   {
    "site": "DexCompare",
-   "checked": 69,
+   "checked": 51,
    "missing": [
     {
      "id": 735047,
@@ -176,41 +176,21 @@
      "since": "2026-11-27"
     },
     {
-     "id": 721885,
-     "name": "Checklane 2-Pack Blister [Archaludon] (1-tab)",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 3,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 731226,
-     "name": "Melmetal ex Box &. Black Kyurem ex Box [Set of 2]",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 3,
-     "since": "2026-11-24"
-    },
-    {
      "id": 736405,
      "name": "Pokemon Day 2027 Collection Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-06",
+     "published": "2026-12-07",
      "usd": null,
      "category": 3,
      "since": "2026-12-05"
     }
    ],
-   "culled": 1
+   "culled": 0
   },
   {
    "site": "MTG Compare",
-   "checked": 98,
+   "checked": 56,
    "missing": [
     {
      "id": 733556,
@@ -243,66 +223,6 @@
      "since": "2026-11-24"
     },
     {
-     "id": 733603,
-     "name": "Nauctis: The Sunken Realm - Secret Lair Bundle Case",
-     "group": "Nauctis: The Sunken Realm",
-     "groupId": 24947,
-     "published": "2027-02-05",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 735310,
-     "name": "Magic: The Gathering Foundations - Prerelease Pack Case",
-     "group": "Foundations",
-     "groupId": 23556,
-     "published": "2024-11-15",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 733762,
-     "name": "Duskmourn: House of Horror - Haunts and Horrors Commander Pack (Jump Scare)",
-     "group": "Commander: Duskmourn: House of Horror",
-     "groupId": 23551,
-     "published": "2024-09-27",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 733765,
-     "name": "Duskmourn: House of Horror - Haunts and Horrors Commander Pack (Death Toll)",
-     "group": "Commander: Duskmourn: House of Horror",
-     "groupId": 23551,
-     "published": "2024-09-27",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 733768,
-     "name": "Duskmourn: House of Horror - Haunts and Horrors Commander Pack (Miracle Worker)",
-     "group": "Commander: Duskmourn: House of Horror",
-     "groupId": 23551,
-     "published": "2024-09-27",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 732602,
-     "name": "Unfinity - Collector Booster Omega Pack",
-     "group": "Unfinity",
-     "groupId": 2958,
-     "published": "2022-07-29",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
      "id": 735802,
      "name": "Magic 2012 (M12) - Intro Pack - Entangling Webs",
      "group": "Magic 2012 (M12)",
@@ -317,193 +237,23 @@
      "name": "The Mystery Booster",
      "group": "Un-Known Event Playtest Cards",
      "groupId": 23025,
-     "published": "2026-12-06",
+     "published": "2026-12-07",
      "usd": null,
      "category": 1,
      "since": "2026-11-25"
-    },
-    {
-     "id": 721855,
-     "name": "Secret Lair: Corn Maze Superdrop: A-Maize-Ing Everything Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 721856,
-     "name": "Secret Lair: Corn Maze Superdrop: Full Moon Foil Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 721857,
-     "name": "Secret Lair: Corn Maze Superdrop: Pumpkin Spiced Non-Foil Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 723365,
-     "name": "Secret Lair Chaos Vault: Reality Fracture Secret Lair Bundle - Bundle Everything Edition",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-12-02"
-    },
-    {
-     "id": 731787,
-     "name": "Secret Lair Drop: Secret Lair x Star Trek Set Phasers to Superdrop: The Final Frontier Everything Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 731788,
-     "name": "Secret Lair Drop: Secret Lair x Star Trek Set Phasers to Superdrop: Warp Core Foil Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 731789,
-     "name": "Secret Lair Drop: Secret Lair x Star Trek Set Phasers to Superdrop: Captain's Log Non-Foil Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 731790,
-     "name": "Secret Lair Drop: Secret Lair x Star Trek Set Phasers to Superdrop: Rival Powers Non-Federation Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 731791,
-     "name": "Secret Lair Drop: Secret Lair x Star Trek Set Phasers to Superdrop: United Federation Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 733451,
-     "name": "Secret Lair Drop: Rise of the Polygons: Extra Life 2026 Full Party Everything Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-12-01"
-    },
-    {
-     "id": 735061,
-     "name": "Secret Lair Drop: Secret Lair x Dune: Desert Power Everything Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-12-01"
-    },
-    {
-     "id": 717415,
-     "name": "Booster Three Pack With Exclusive Promo Card",
-     "group": "Unique and Miscellaneous Promos",
-     "groupId": 1163,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 721781,
-     "name": "Liliana Vess (M12) Sample Deck",
-     "group": "Unique and Miscellaneous Promos",
-     "groupId": 1163,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 721782,
-     "name": "Jace Beleren (M13) Sample Deck",
-     "group": "Unique and Miscellaneous Promos",
-     "groupId": 1163,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 721783,
-     "name": "Ajani Goldmane (M13) Sample Deck",
-     "group": "Unique and Miscellaneous Promos",
-     "groupId": 1163,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 721784,
-     "name": "Chandra Nalaar (M13) Sample Deck",
-     "group": "Unique and Miscellaneous Promos",
-     "groupId": 1163,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 721785,
-     "name": "Garuuk Wildspeaker (M13) Sample Deck",
-     "group": "Unique and Miscellaneous Promos",
-     "groupId": 1163,
-     "published": "2026-12-06",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
     }
    ],
    "culled": 0
   },
   {
    "site": "YGO Compare",
-   "checked": 17,
+   "checked": 9,
    "missing": [],
    "culled": 0
   },
   {
    "site": "OP Compare",
-   "checked": 49,
+   "checked": 26,
    "missing": [
     {
      "id": 735457,
@@ -516,22 +266,12 @@
      "since": "2026-11-27"
     },
     {
-     "id": 715980,
-     "name": "The World's Strongest Warriors Sleeved Booster Pack Art Bundle [Set of 4]",
-     "group": "OP17: The World's Strongest Warriors",
-     "groupId": 24736,
-     "published": "2026-08-28",
-     "usd": 51.24,
-     "category": 68,
-     "since": "2026-12-03"
-    },
-    {
      "id": 735458,
      "name": "The Dominance of God Sleeved Booster Pack Art Bundle [Set of 4]",
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 42.19,
+     "usd": 41.48,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -550,13 +290,13 @@
   },
   {
    "site": "Lorcana Compare",
-   "checked": 8,
+   "checked": 7,
    "missing": [],
    "culled": 0
   },
   {
    "site": "Gundam Compare",
-   "checked": 14,
+   "checked": 8,
    "missing": [],
    "culled": 0
   },
@@ -568,198 +308,8 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 273,
+   "checked": 204,
    "missing": [
-    {
-     "id": 725378,
-     "name": "One Piece Mini Case Set Vol. 3 Display Case",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 1277.99,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 715726,
-     "name": "Secret Lair: The Most Powerful Superdrop in the Universe: The Most Powerful Everything Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": 790.35,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 722934,
-     "name": "Secret Lair Drop: Festival in a Box Atlanta 2026 Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": 617.35,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 727130,
-     "name": "Gift Collection -ONE PIECE Heroines- Set Display",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 467.82,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 733412,
-     "name": "One Piece Card Game Illustration Box Vol. 9 Case",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 350,
-     "category": 68,
-     "since": "2026-12-06"
-    },
-    {
-     "id": 733413,
-     "name": "One Piece Card Game Illustration Box Vol. 10 Case",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 350,
-     "category": 68,
-     "since": "2026-12-06"
-    },
-    {
-     "id": 723367,
-     "name": "Secret Lair Chaos Vault: Reality Fracture Secret Lair Bundle Bundle - Foil Edition",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": 314.66,
-     "category": 1,
-     "since": "2026-11-25"
-    },
-    {
-     "id": 735298,
-     "name": "Valentine’s Day Box Case",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-06",
-     "usd": 299.99,
-     "category": 3,
-     "since": "2026-12-03"
-    },
-    {
-     "id": 733766,
-     "name": "Duskmourn: House of Horror - Haunts and Horrors Commander Pack (Endless Punishment)",
-     "group": "Commander: Duskmourn: House of Horror",
-     "groupId": 23551,
-     "published": "2024-09-27",
-     "usd": 289.99,
-     "category": 1,
-     "since": "2026-12-02"
-    },
-    {
-     "id": 715728,
-     "name": "Secret Lair: The Most Powerful Superdrop in the Universe: For the Honor of Grayskull Foil Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": 282.56,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 725379,
-     "name": "One Piece Mini Case Set Vol. 3 Display",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 272.12,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 723366,
-     "name": "Secret Lair Chaos Vault: Reality Fracture Secret Lair Bundle Bundle - Non-Foil Edition",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": 269.99,
-     "category": 1,
-     "since": "2026-11-30"
-    },
-    {
-     "id": 715729,
-     "name": "Secret Lair: The Most Powerful Superdrop in the Universe: I Have the Power Non-Foil Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-06",
-     "usd": 262.97,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 718644,
-     "name": "League Battle Deck Case [Mega Greninja ex]",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-06",
-     "usd": 188,
-     "category": 3,
-     "since": "2026-12-05"
-    },
-    {
-     "id": 723301,
-     "name": "Ascended Heroes Elite Trainer Box and Pokeball (Sam's Club)",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-06",
-     "usd": 145.82,
-     "category": 3,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 735151,
-     "name": "Costco Pokemon Perfect Order 2-Pack Elite Trainer Box and Booster Bundle",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-06",
-     "usd": 80.28,
-     "category": 3,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 733414,
-     "name": "One Piece Card Game Illustration Box Vol. 10",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 75.96,
-     "category": 68,
-     "since": "2026-11-25"
-    },
-    {
-     "id": 733447,
-     "name": "The Lord of the Rings: The Hobbit Middle-Earth Booster Kit",
-     "group": "Unique and Miscellaneous Promos",
-     "groupId": 1163,
-     "published": "2026-12-06",
-     "usd": 74.08,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 721004,
-     "name": "Disney Lorcana: Wonder Bundle",
-     "group": "Disney Lorcana Promo Cards",
-     "groupId": 23234,
-     "published": "2023-07-01",
-     "usd": 65.09,
-     "category": 71,
-     "since": "2026-11-24"
-    },
     {
      "id": 735069,
      "name": "Flowing Fists Build & Battle Box",
@@ -771,32 +321,12 @@
      "since": "2026-12-01"
     },
     {
-     "id": 717026,
-     "name": "Premium Card Collection -Flame-Flame Fruit Coliseum Edition-",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 58.35,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 733411,
-     "name": "One Piece Card Game Illustration Box Vol. 9",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 48.51,
-     "category": 68,
-     "since": "2026-11-25"
-    },
-    {
      "id": 733557,
      "name": "Nauctis: The Sunken Realm - Prerelease Pack",
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 48.15,
+     "usd": 47.39,
      "category": 1,
      "since": "2026-11-24"
     },
@@ -808,76 +338,6 @@
      "published": "2027-02-06",
      "usd": 35.24,
      "category": 3,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 722702,
-     "name": "Beginners Deck Party [ST-31] - [ST-36] Winner Pack",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 29.97,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 725386,
-     "name": "One Piece Mini Case Set Vol. 3 Boa Hancock (Ryuda Artwork)",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 28.24,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 725382,
-     "name": "One Piece Mini Case Set Vol. 3 -Boa Hancock- (Sunohara Artwork)",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 27.9,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 725381,
-     "name": "One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Sunohara Artwork)",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 24.61,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 725385,
-     "name": "One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Ryuda Artwork)",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 23.78,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 725380,
-     "name": "One Piece Mini Case Set Vol. 3 -Shanks- (Sunohara Artwork)",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 22.96,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 725384,
-     "name": "One Piece Mini Case Set Vol. 3 -Shanks- (Ryuda Artwork)",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 22.15,
-     "category": 68,
      "since": "2026-11-24"
     },
     {
@@ -896,72 +356,12 @@
      "group": "Chromatic Ascension",
      "groupId": 24807,
      "published": "2026-11-27",
-     "usd": 15.4,
+     "usd": 14.52,
      "category": 27,
-     "since": "2026-11-25"
-    },
-    {
-     "id": 717406,
-     "name": "Judge Pack Vol. 8",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 15,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 722629,
-     "name": "Winner Pack 2026 Vol. 4",
-     "group": "One Piece Promotion Cards",
-     "groupId": 17675,
-     "published": "2022-09-30",
-     "usd": 12.64,
-     "category": 68,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 722615,
-     "name": "The Lost Caverns of Ixalan - Sleeved Draft Booster Pack",
-     "group": "The Lost Caverns of Ixalan",
-     "groupId": 23312,
-     "published": "2023-11-17",
-     "usd": 12.05,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 724682,
-     "name": "Union Arena Event Pack PRECIOUS BOOSTER PACK GODDESS OF VICTORY: NIKKE",
-     "group": "Union Arena Promotion Cards",
-     "groupId": 23739,
-     "published": "2024-08-01",
-     "usd": 10.95,
-     "category": 81,
-     "since": "2026-12-03"
-    },
-    {
-     "id": 735309,
-     "name": "Wilds of Eldraine - Sleeved Drafted Booster Pack",
-     "group": "Wilds of Eldraine",
-     "groupId": 23163,
-     "published": "2023-09-08",
-     "usd": 7.58,
-     "category": 1,
-     "since": "2026-12-05"
-    },
-    {
-     "id": 717866,
-     "name": "1st Anniversary Resource Pack",
-     "group": "Gundam Promotional Cards",
-     "groupId": 24340,
-     "published": "2025-03-01",
-     "usd": 5.11,
-     "category": 86,
      "since": "2026-11-25"
     }
    ],
-   "culled": 2
+   "culled": 0
   }
  ],
  "errors": []
