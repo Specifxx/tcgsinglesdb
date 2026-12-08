@@ -68,7 +68,7 @@ matched to Magic cards ONLY by id, Card Kingdom's `scryfall_id` → Scryfall's b
 ## Money
 
 "Check on eBay" first (a tagged search, campaign 5339155912, customid prefix `tcgsdb`; no eBay price claimed: at most our labelled estimate, the cheapest printing's TCGplayer market price, owner 2026-11-29), TCGplayer second,
-always through `/out/tcgplayer` (a bot is sent on untagged). This site has NO eBay keyset and must never be given one or pointed
+straight to the Impact deep link (owner, 2026-12-08: conversion for real people first; `/out/tcgplayer` stays for cached pages). This site has NO eBay keyset and must never be given one or pointed
 at a sister's. No banner ads, no pop-ups, no interstitials.
 
 ## Names and art

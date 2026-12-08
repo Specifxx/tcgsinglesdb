@@ -1,5 +1,5 @@
 // Paid links. eBay: one EPN campaign for every Compare Empire site (5339155912), told apart by the customid prefix (SITE.tag).
-// TCGplayer: the Impact deep link, always through our own /out/tcgplayer so a crawler never reaches Impact as our click.
+// TCGplayer: the Impact deep link, straight from the page (2026-12-08; /out/tcgplayer stays only for cached pages).
 // No eBay API anywhere on this site: the eBay row is a tagged search and claims no price.
 import { SITE } from "../site.config";
 
@@ -30,9 +30,10 @@ export function ebayCardSearchUrl(query: string, placement: Placement): string {
   return u.toString();
 }
 
-/** Our own redirect to a tcgplayer.com page (the route adds the Impact wrapper for a person, not for a bot). */
+/** A tcgplayer.com page through the Impact deep link, straight (owner, 2026-12-08: conversion for real people first; the old
+ *  hop through /singles/out/tcgplayer, which stays for cached pages, cost every buyer a redirect). */
 export function tcgplayerOutUrl(tcgplayerUrl: string, placement: Placement): string {
-  return `${OUT_TCGPLAYER_PATH}?u=${encodeURIComponent(tcgplayerUrl)}&sharedid=${encodeURIComponent(subId(placement))}`;
+  return impactUrl(tcgplayerUrl, subId(placement));
 }
 export function impactUrl(plainTcgplayerUrl: string, sharedId: string): string {
   return `${TCGPLAYER_IMPACT_LINK}?u=${encodeURIComponent(plainTcgplayerUrl)}&sharedid=${encodeURIComponent(sharedId)}`;
