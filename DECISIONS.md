@@ -353,3 +353,20 @@ The 9 Dec tripwire (pause any game with under 30% of its released cards indexed)
 repository variable cannot be set from an agent session, so the hold is in code: `INDEX_HOLD_UNTIL` (lib/cards.ts) stops new
 releases for any game that already has released cards; released cards stay released and pages stay live. It ends on the same day
 as MTG Compare's hold, after the December core update settles. Then re-read indexing per game before releasing more.
+
+## 2026-12-08: TCGplayer links go straight to Impact again (owner: conversion for real people first)
+
+Owner (2026-12-08): "focus on increasing conversion for real human traffic", "lets not worry about bots for now". Every TCGplayer
+link on a page now points at the Impact deep link itself (`partner.tcgplayer.com/c/...?u=<tcgplayer url>&sharedid=<sub id>`), the
+same tag and shared id as before, instead of our own `/out/tcgplayer` first. A buyer now makes one redirect fewer (two before:
+our function, then Impact). `/out/tcgplayer` stays deployed, unchanged, for links already on cached pages and shared posts.
+
+Why the hop went: it was not stopping the flood. Impact counted 45,000 to 88,000 TCGplayer clicks a day from 1 to 7 December
+(about 100 to 2,500 a day before 25 November) while our route was in place, because the bot rules untag only a declared crawler
+or a script's TLS (2026-11-22, "Bot rules never untag a real person"). So the hop cost every person a redirect and bought little.
+It was not the cause of the earnings drop either: Impact orders held at 7.5 a day on 1-6 December against 7.6 a day on 15-24
+November (with the hop) and 4.8 a day on 1-14 November (without it); the drop is the end of TCGplayer's Black Friday sale
+(25-30 November: 75 orders, US$23,600 of sales).
+
+Risk accepted by the owner: declared crawlers that follow links now reach Impact as our clicks. If Impact or TCGplayer raise
+click quality, put the hop back (one line in `affiliate.ts`) and add a Vercel Firewall rate limit on `/out/*`.
