@@ -9,7 +9,7 @@ import {
   type SetFile,
   type SetsFile,
 } from "../src/lib/cards";
-import { INDEXNOW_KEY, pickNew } from "../src/lib/indexnow";
+import { INDEXNOW_HOST_KEY, INDEXNOW_KEY_LOCATION, pickNew } from "../src/lib/indexnow";
 import { LIVE_GAMES, SITE } from "../src/site.config";
 
 const DATA = process.env.DATA_DIR || path.join(process.cwd(), "data");
@@ -58,8 +58,8 @@ async function main() {
     headers: { "Content-Type": "application/json; charset=utf-8" },
     body: JSON.stringify({
       host: new URL(SITE.url).host,
-      key: INDEXNOW_KEY,
-      keyLocation: `${SITE.url}/indexnow-key.txt`,
+      key: INDEXNOW_HOST_KEY,
+      keyLocation: INDEXNOW_KEY_LOCATION,
       urlList: urls,
     }),
   });

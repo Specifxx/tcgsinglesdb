@@ -386,3 +386,11 @@ on ~330k card pages proxied through tcgprices.app/singles.
   `[deploy]` marker; tcgprices copies `data/` at each of its own builds (`scripts/fetch-singles.sh` there).
 - The app code under `src/app` is no longer deployed anywhere; change the singles pages in tcgcompare. Unpausing is one click in
   Vercel if the owner ever wants it back.
+
+## 2026-12-08: IndexNow pings are signed with TCG Prices' key
+
+Review of the shutdown (Fable, same day). This app's `/indexnow-key.txt` went with its Vercel project: tcgprices.app/singles/indexnow-key.txt
+is a 404, so the daily ping (`scripts/indexnow.ts`, key location under `SITE.url`) could no longer be verified. The URLs are on
+tcgprices.app, so the ping now carries TCG Prices' own public key and its root key file (`INDEXNOW_HOST_KEY`,
+`INDEXNOW_KEY_LOCATION` in `src/lib/indexnow.ts`; the key is in Specifxx/tcgcompare `src/lib/indexnow-key.ts`). If that key
+ever changes there, change it here too.
