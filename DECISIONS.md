@@ -370,3 +370,19 @@ November (with the hop) and 4.8 a day on 1-14 November (without it); the drop is
 
 Risk accepted by the owner: declared crawlers that follow links now reach Impact as our clicks. If Impact or TCGplayer raise
 click quality, put the hop back (one line in `affiliate.ts`) and add a Vercel Firewall rate limit on `/out/*`.
+
+## 2026-12-08 — TCG Singles DB shut down; this repository is the singles data feed only
+
+**Owner:** "can we kill tcgsinglesdb entirely - like pause the project and give the domain to tcgprices? Do it immediately as it
+is costing us money." This project was the top line of the Vercel bill on 5-6 Dec (US$2.92 and US$3.37 a day), almost all crawlers
+on ~330k card pages proxied through tcgprices.app/singles.
+
+- The last routes this app served (the scanner, the sell desk, the open card API, the TCGplayer redirect, the singles sitemaps)
+  moved into tcgprices (Specifxx/tcgcompare, `src/app/singles`), and tcgprices proxies nothing here any more.
+- The `tcgsinglesdb` Vercel project is **paused**, not deleted. The tcgsinglesdb.com domain stays registered and is attached to
+  the tcgprices project, which 301s every old URL to the same path under tcgprices.app/singles and still answers the open card
+  API at tcgsinglesdb.com/api/open.
+- What still runs here: the daily import (`card-prices.yml`), the store crawl and the ops monitor. The data commit carries no
+  `[deploy]` marker; tcgprices copies `data/` at each of its own builds (`scripts/fetch-singles.sh` there).
+- The app code under `src/app` is no longer deployed anywhere; change the singles pages in tcgcompare. Unpausing is one click in
+  Vercel if the owner ever wants it back.

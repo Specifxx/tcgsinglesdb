@@ -60,8 +60,9 @@ jobs:
           git config user.name "tcgsinglesdb-data[bot]"
           git config user.email "tcgsinglesdb-data@users.noreply.github.com"
           [ -f data/meta.json ] || { echo "No data."; exit 1; }
-          MARK=""; [ "$BRANCH" = "main" ] && MARK=" [deploy]"
-          [ -n "$MARK" ] && [ "${{ inputs.urgent }}" = "true" ] && MARK=" [deploy] [urgent]"
+          # No deploy marker since 2026-12-08: this repository's Vercel project is paused (owner: "kill tcgsinglesdb entirely") and
+          # tcgprices.app serves every /singles page and route, copying these files at each of its own builds.
+          MARK=""
           STAMP="$(date -u +%Y-%m-%dT%H:%MZ)"
           rm -rf "$RUNNER_TEMP/data" && cp -r data "$RUNNER_TEMP/data"
           for attempt in 1 2 3 4 5; do
