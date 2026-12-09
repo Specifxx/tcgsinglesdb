@@ -1,17 +1,17 @@
-# Sealed coverage (2026-12-08 08:41 UTC)
+# Sealed coverage (2026-12-09 08:02 UTC)
 
-Sealed products TCGplayer added lately (a group published in the last 45 or next 120 days, or a product id from 735340, the newest id of 14 days ago) that a site's public data does not name. Report only: the site's own focus rules decide what keeps a page, so each line is a lead, and a product missing for under two days is still the import's to pick up. TCG Prices is checked from US$5 (its focus floor).
+Sealed products TCGplayer added lately (a group published in the last 45 or next 120 days, or a product id from 735367, the newest id of 14 days ago) that a site's public data does not name. Report only: the site's own focus rules decide what keeps a page, so each line is a lead, and a product missing for under two days is still the import's to pick up. TCG Prices is checked from US$5 (its focus floor).
 
 | Site | Recent sealed products | Missing | Missing 2+ days | Culled by the site's focus |
 |---|---:|---:|---:|---:|
 | DexCompare | 51 | 18 | 18 | 0 |
-| MTG Compare | 56 | 5 | 5 | 0 |
+| MTG Compare | 55 | 4 | 4 | 0 |
 | YGO Compare | 9 | 0 | 0 | 0 |
-| OP Compare | 26 | 3 | 3 | 0 |
+| OP Compare | 27 | 3 | 3 | 0 |
 | Lorcana Compare | 7 | 0 | 0 | 0 |
 | Gundam Compare | 8 | 0 | 0 | 0 |
 | Cyberpunk Compare | 8 | 0 | 0 | 0 |
-| TCG Prices | 204 | 5 | 5 | 0 |
+| TCG Prices | 206 | 5 | 5 | 0 |
 
 ## DexCompare: 18 missing
 
@@ -32,26 +32,25 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 - 735467 Great Encounters Theme Deck - Endless Night (Great Encounters, 2008-02-13) no price; missing since 2026-11-27
 - 735465 Secret Wonders Theme Deck - Powerhouse (Secret Wonders, 2007-11-07) no price; missing since 2026-11-27
 - 735466 Secret Wonders Theme Deck - Lavaflow (Secret Wonders, 2007-11-07) no price; missing since 2026-11-27
-- 736405 Pokemon Day 2027 Collection Case (Miscellaneous Cards & Products, 2026-12-07) no price; missing since 2026-12-05
+- 736405 Pokemon Day 2027 Collection Case (Miscellaneous Cards & Products, 2026-12-08) no price; missing since 2026-12-05
 
-## MTG Compare: 5 missing
+## MTG Compare: 4 missing
 
 - 733556 Nauctis: The Sunken Realm - Collector Booster Display Master Case (Nauctis: The Sunken Realm, 2027-02-05) no price; missing since 2026-11-24
 - 733558 Nauctis: The Sunken Realm - Prerelease Pack Case (Nauctis: The Sunken Realm, 2027-02-05) no price; missing since 2026-11-24
 - 733576 Nauctis: The Sunken Realm - Bundle Case (Nauctis: The Sunken Realm, 2027-02-05) no price; missing since 2026-11-24
 - 735802 Magic 2012 (M12) - Intro Pack - Entangling Webs (Magic 2012 (M12), 2011-07-15) no price; missing since 2026-12-01
-- 735354 The Mystery Booster (Un-Known Event Playtest Cards, 2026-12-07) no price; missing since 2026-11-25
 
 ## OP Compare: 3 missing
 
 - 735457 Extra Booster: One Piece Heroines Edition Vol.2 - Sleeved Booster Pack [Set of 4] (EB05: Extra Booster One Piece Heroines Edition Vol. 2, 2026-10-30) US$59.99; missing since 2026-11-27
-- 735458 The Dominance of God Sleeved Booster Pack Art Bundle [Set of 4] (OP18: The Dominance of God, 2026-11-20) US$41.48; missing since 2026-11-27
+- 735458 The Dominance of God Sleeved Booster Pack Art Bundle [Set of 4] (OP18: The Dominance of God, 2026-11-20) US$40.06; missing since 2026-11-27
 - 736732 Come In, World Sleeved Booster Pack Art Bundle [Set of 4] (OP19: Come In, World, 2027-03-05) no price; missing since 2026-12-05
 
 ## TCG Prices: 5 missing
 
 - 735069 Flowing Fists Build & Battle Box (ME07: Flowing Fists, 2027-02-06) US$58.68; missing since 2026-12-01
-- 733557 Nauctis: The Sunken Realm - Prerelease Pack (Nauctis: The Sunken Realm, 2027-02-05) US$47.39; missing since 2026-11-24
+- 733557 Nauctis: The Sunken Realm - Prerelease Pack (Nauctis: The Sunken Realm, 2027-02-05) US$46.83; missing since 2026-11-24
 - 735058 Flowing Fists 3-Pack Blister [Wimpod] (ME07: Flowing Fists, 2027-02-06) US$35.24; missing since 2026-11-24
 - 735060 Flowing Fists Single Pack Blister [Tynamo] (ME07: Flowing Fists, 2027-02-06) US$19.60; missing since 2026-11-24
-- 710674 Chromatic Ascension Booster Pack (Chromatic Ascension, 2026-11-27) US$14.52; missing since 2026-11-25
+- 710674 Chromatic Ascension Booster Pack (Chromatic Ascension, 2026-11-27) US$13.46; missing since 2026-11-25

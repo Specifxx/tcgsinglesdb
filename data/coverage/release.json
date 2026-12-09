@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-08T08:39:41.107Z",
+ "generatedAt": "2026-12-09T08:00:23.348Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 987,
+   "tcg": 1665,
    "ours": 28849
   },
   "magic": {
-   "tcg": 25678,
-   "ours": 106709,
+   "tcg": 31131,
+   "ours": 106713,
    "sister": {
     "site": "MTG Compare",
-    "cards": 106720
+    "cards": 106724
    }
   },
   "yugioh": {
-   "tcg": 763,
+   "tcg": 1248,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 172,
-   "ours": 7565,
+   "tcg": 352,
+   "ours": 7566,
    "sister": {
     "site": "OP Compare",
-    "cards": 7574
+    "cards": 7575
    }
   },
   "lorcana": {
-   "tcg": 232,
-   "ours": 3799,
+   "tcg": 459,
+   "ours": 3800,
    "sister": {
     "site": "Lorcana Compare",
     "cards": 1657
@@ -39,8 +39,8 @@
    "ours": 1808
   },
   "pokemon-japan": {
-   "tcg": 628,
-   "ours": 30596
+   "tcg": 1392,
+   "ours": 30670
   },
   "star-wars-unlimited": {
    "tcg": 572,
@@ -51,23 +51,23 @@
    "ours": 2033,
    "sister": {
     "site": "Gundam Compare",
-    "cards": 1254
+    "cards": 1255
    }
   },
   "flesh-and-blood": {
-   "tcg": 0,
-   "ours": 10435
+   "tcg": 97,
+   "ours": 10467
   },
   "digimon": {
-   "tcg": 240,
-   "ours": 9608
+   "tcg": 279,
+   "ours": 9647
   },
   "dragon-ball-fusion-world": {
    "tcg": 0,
    "ours": 4375
   },
   "union-arena": {
-   "tcg": 780,
+   "tcg": 1383,
    "ours": 7518
   },
   "weiss-schwarz": {
@@ -83,12 +83,12 @@
    "ours": 3124
   },
   "grand-archive": {
-   "tcg": 64,
-   "ours": 5484
+   "tcg": 646,
+   "ours": 6066
   },
   "hololive": {
-   "tcg": 246,
-   "ours": 2285
+   "tcg": 409,
+   "ours": 2286
   },
   "godzilla": {
    "tcg": 93,
@@ -107,7 +107,7 @@
    "ours": 5747
   },
   "dragon-ball-super-masters": {
-   "tcg": 1789,
+   "tcg": 1867,
    "ours": 11981
   },
   "shadowverse-evolve": {
@@ -151,7 +151,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 987,
+   "tcgCards": 1665,
    "ourCards": 28849,
    "missing": 0,
    "stale": 0,
@@ -161,8 +161,8 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 25678,
-   "ourCards": 106709,
+   "tcgCards": 31131,
+   "ourCards": 106713,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -171,8 +171,8 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 25678,
-   "ourCards": 106720,
+   "tcgCards": 31131,
+   "ourCards": 106724,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -181,7 +181,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 763,
+   "tcgCards": 1248,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -191,8 +191,8 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 172,
-   "ourCards": 7565,
+   "tcgCards": 352,
+   "ourCards": 7566,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -201,8 +201,8 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 172,
-   "ourCards": 7574,
+   "tcgCards": 352,
+   "ourCards": 7575,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -211,8 +211,8 @@
   {
    "site": "TCG Prices",
    "game": "lorcana",
-   "tcgCards": 232,
-   "ourCards": 3799,
+   "tcgCards": 459,
+   "ourCards": 3800,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -221,11 +221,11 @@
   {
    "site": "Lorcana Compare",
    "game": "lorcana",
-   "tcgCards": 232,
+   "tcgCards": 459,
    "ourCards": 1657,
    "missing": 0,
    "stale": 0,
-   "byFloor": 177,
+   "byFloor": 234,
    "groups": []
   },
   {
@@ -241,8 +241,8 @@
   {
    "site": "TCG Prices",
    "game": "pokemon-japan",
-   "tcgCards": 628,
-   "ourCards": 30596,
+   "tcgCards": 1392,
+   "ourCards": 30670,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -272,7 +272,7 @@
    "site": "Gundam Compare",
    "game": "gundam",
    "tcgCards": 0,
-   "ourCards": 1254,
+   "ourCards": 1255,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -281,8 +281,8 @@
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 0,
-   "ourCards": 10435,
+   "tcgCards": 97,
+   "ourCards": 10467,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -291,8 +291,8 @@
   {
    "site": "TCG Prices",
    "game": "digimon",
-   "tcgCards": 240,
-   "ourCards": 9608,
+   "tcgCards": 279,
+   "ourCards": 9647,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -311,7 +311,7 @@
   {
    "site": "TCG Prices",
    "game": "union-arena",
-   "tcgCards": 780,
+   "tcgCards": 1383,
    "ourCards": 7518,
    "missing": 0,
    "stale": 0,
@@ -351,8 +351,8 @@
   {
    "site": "TCG Prices",
    "game": "grand-archive",
-   "tcgCards": 64,
-   "ourCards": 5484,
+   "tcgCards": 646,
+   "ourCards": 6066,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -361,8 +361,8 @@
   {
    "site": "TCG Prices",
    "game": "hololive",
-   "tcgCards": 246,
-   "ourCards": 2285,
+   "tcgCards": 409,
+   "ourCards": 2286,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -411,7 +411,7 @@
   {
    "site": "TCG Prices",
    "game": "dragon-ball-super-masters",
-   "tcgCards": 1789,
+   "tcgCards": 1867,
    "ourCards": 11981,
    "missing": 0,
    "stale": 0,

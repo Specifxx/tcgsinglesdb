@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T08:41:11.476Z",
+ "generatedAt": "2026-12-09T08:02:04.429Z",
  "sites": [
   {
    "site": "DexCompare",
@@ -180,7 +180,7 @@
      "name": "Pokemon Day 2027 Collection Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-07",
+     "published": "2026-12-08",
      "usd": null,
      "category": 3,
      "since": "2026-12-05"
@@ -190,7 +190,7 @@
   },
   {
    "site": "MTG Compare",
-   "checked": 56,
+   "checked": 55,
    "missing": [
     {
      "id": 733556,
@@ -231,16 +231,6 @@
      "usd": null,
      "category": 1,
      "since": "2026-12-01"
-    },
-    {
-     "id": 735354,
-     "name": "The Mystery Booster",
-     "group": "Un-Known Event Playtest Cards",
-     "groupId": 23025,
-     "published": "2026-12-07",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-25"
     }
    ],
    "culled": 0
@@ -253,7 +243,7 @@
   },
   {
    "site": "OP Compare",
-   "checked": 26,
+   "checked": 27,
    "missing": [
     {
      "id": 735457,
@@ -271,7 +261,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 41.48,
+     "usd": 40.06,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -308,7 +298,7 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 204,
+   "checked": 206,
    "missing": [
     {
      "id": 735069,
@@ -326,7 +316,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 47.39,
+     "usd": 46.83,
      "category": 1,
      "since": "2026-11-24"
     },
@@ -356,7 +346,7 @@
      "group": "Chromatic Ascension",
      "groupId": 24807,
      "published": "2026-11-27",
-     "usd": 14.52,
+     "usd": 13.46,
      "category": 27,
      "since": "2026-11-25"
     }
