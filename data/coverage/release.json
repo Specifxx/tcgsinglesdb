@@ -1,46 +1,46 @@
 {
- "generatedAt": "2026-12-09T08:00:23.348Z",
+ "generatedAt": "2026-12-10T11:36:47.614Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 1665,
+   "tcg": 2424,
    "ours": 28849
   },
   "magic": {
-   "tcg": 31131,
-   "ours": 106713,
+   "tcg": 31345,
+   "ours": 106714,
    "sister": {
     "site": "MTG Compare",
-    "cards": 106724
+    "cards": 106725
    }
   },
   "yugioh": {
-   "tcg": 1248,
+   "tcg": 548,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 352,
-   "ours": 7566,
+   "tcg": 353,
+   "ours": 7567,
    "sister": {
     "site": "OP Compare",
-    "cards": 7575
+    "cards": 7576
    }
   },
   "lorcana": {
-   "tcg": 459,
-   "ours": 3800,
+   "tcg": 228,
+   "ours": 3801,
    "sister": {
     "site": "Lorcana Compare",
-    "cards": 1657
+    "cards": 1661
    }
   },
   "riftbound": {
-   "tcg": 15,
-   "ours": 1808
+   "tcg": 6,
+   "ours": 1814
   },
   "pokemon-japan": {
-   "tcg": 1392,
-   "ours": 30670
+   "tcg": 1155,
+   "ours": 30676
   },
   "star-wars-unlimited": {
    "tcg": 572,
@@ -51,7 +51,7 @@
    "ours": 2033,
    "sister": {
     "site": "Gundam Compare",
-    "cards": 1255
+    "cards": 1257
    }
   },
   "flesh-and-blood": {
@@ -67,11 +67,11 @@
    "ours": 4375
   },
   "union-arena": {
-   "tcg": 1383,
-   "ours": 7518
+   "tcg": 4538,
+   "ours": 7523
   },
   "weiss-schwarz": {
-   "tcg": 349,
+   "tcg": 455,
    "ours": 32181
   },
   "cardfight-vanguard": {
@@ -95,7 +95,7 @@
    "ours": 1035
   },
   "cyberpunk": {
-   "tcg": 8,
+   "tcg": 0,
    "ours": 528,
    "sister": {
     "site": "Cyberpunk Compare",
@@ -115,7 +115,7 @@
    "ours": 7985
   },
   "universus": {
-   "tcg": 3455,
+   "tcg": 106,
    "ours": 8556
   },
   "naruto": {
@@ -131,8 +131,8 @@
    "ours": 2287
   },
   "palworld": {
-   "tcg": 0,
-   "ours": 647
+   "tcg": 56,
+   "ours": 648
   },
   "wixoss": {
    "tcg": 0,
@@ -151,7 +151,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 1665,
+   "tcgCards": 2424,
    "ourCards": 28849,
    "missing": 0,
    "stale": 0,
@@ -161,8 +161,8 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 31131,
-   "ourCards": 106713,
+   "tcgCards": 31345,
+   "ourCards": 106714,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -171,8 +171,8 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 31131,
-   "ourCards": 106724,
+   "tcgCards": 31345,
+   "ourCards": 106725,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -181,7 +181,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 1248,
+   "tcgCards": 548,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -191,8 +191,8 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 352,
-   "ourCards": 7566,
+   "tcgCards": 353,
+   "ourCards": 7567,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -201,8 +201,8 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 352,
-   "ourCards": 7575,
+   "tcgCards": 353,
+   "ourCards": 7576,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -211,8 +211,8 @@
   {
    "site": "TCG Prices",
    "game": "lorcana",
-   "tcgCards": 459,
-   "ourCards": 3800,
+   "tcgCards": 228,
+   "ourCards": 3801,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -221,18 +221,18 @@
   {
    "site": "Lorcana Compare",
    "game": "lorcana",
-   "tcgCards": 459,
-   "ourCards": 1657,
+   "tcgCards": 228,
+   "ourCards": 1661,
    "missing": 0,
    "stale": 0,
-   "byFloor": 234,
+   "byFloor": 53,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "riftbound",
-   "tcgCards": 15,
-   "ourCards": 1808,
+   "tcgCards": 6,
+   "ourCards": 1814,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -241,8 +241,8 @@
   {
    "site": "TCG Prices",
    "game": "pokemon-japan",
-   "tcgCards": 1392,
-   "ourCards": 30670,
+   "tcgCards": 1155,
+   "ourCards": 30676,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -272,7 +272,7 @@
    "site": "Gundam Compare",
    "game": "gundam",
    "tcgCards": 0,
-   "ourCards": 1255,
+   "ourCards": 1257,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -311,8 +311,8 @@
   {
    "site": "TCG Prices",
    "game": "union-arena",
-   "tcgCards": 1383,
-   "ourCards": 7518,
+   "tcgCards": 4538,
+   "ourCards": 7523,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -321,7 +321,7 @@
   {
    "site": "TCG Prices",
    "game": "weiss-schwarz",
-   "tcgCards": 349,
+   "tcgCards": 455,
    "ourCards": 32181,
    "missing": 0,
    "stale": 0,
@@ -381,7 +381,7 @@
   {
    "site": "TCG Prices",
    "game": "cyberpunk",
-   "tcgCards": 8,
+   "tcgCards": 0,
    "ourCards": 528,
    "missing": 0,
    "stale": 0,
@@ -391,7 +391,7 @@
   {
    "site": "Cyberpunk Compare",
    "game": "cyberpunk",
-   "tcgCards": 8,
+   "tcgCards": 0,
    "ourCards": 545,
    "missing": 0,
    "stale": 0,
@@ -431,7 +431,7 @@
   {
    "site": "TCG Prices",
    "game": "universus",
-   "tcgCards": 3455,
+   "tcgCards": 106,
    "ourCards": 8556,
    "missing": 0,
    "stale": 0,
@@ -471,8 +471,8 @@
   {
    "site": "TCG Prices",
    "game": "palworld",
-   "tcgCards": 0,
-   "ourCards": 647,
+   "tcgCards": 56,
+   "ourCards": 648,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,

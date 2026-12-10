@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-09T08:02:04.429Z",
+ "generatedAt": "2026-12-10T11:38:31.910Z",
  "sites": [
   {
    "site": "DexCompare",
-   "checked": 51,
+   "checked": 63,
    "missing": [
     {
      "id": 735047,
@@ -180,18 +180,198 @@
      "name": "Pokemon Day 2027 Collection Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-08",
+     "published": "2026-12-09",
      "usd": null,
      "category": 3,
      "since": "2026-12-05"
+    },
+    {
+     "id": 737995,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Galarian Slowbro V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 737996,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Vaporeon V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 737997,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Jolteon V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 737998,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Lucario V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 737999,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Mew V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 738000,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Flareon V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 738007,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Galarian Slowbro V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 738008,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Flareon V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 738009,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Lucario V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 738010,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Jolteon V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 738011,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Vaporeon V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 738012,
+     "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Mew V Tin",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-09",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-10"
     }
    ],
    "culled": 0
   },
   {
    "site": "MTG Compare",
-   "checked": 55,
+   "checked": 82,
    "missing": [
+    {
+     "id": 723300,
+     "name": "Marvel: Darkhold Destiny Commander Deck Case (Collector's Edition)",
+     "group": "Commander: Marvel: Darkhold Destiny",
+     "groupId": 24910,
+     "published": "2027-04-09",
+     "usd": null,
+     "category": 1,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 723267,
+     "name": "Marvel: Darkhold Destiny - Collector Booster Display Case",
+     "group": "Marvel: Darkhold Destiny",
+     "groupId": 24909,
+     "published": "2027-04-09",
+     "usd": null,
+     "category": 1,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 723268,
+     "name": "Marvel: Darkhold Destiny - Collector Booster Display Master Case",
+     "group": "Marvel: Darkhold Destiny",
+     "groupId": 24909,
+     "published": "2027-04-09",
+     "usd": null,
+     "category": 1,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 723272,
+     "name": "Marvel: Darkhold Destiny - Arcanum Bundle Case",
+     "group": "Marvel: Darkhold Destiny",
+     "groupId": 24909,
+     "published": "2027-04-09",
+     "usd": null,
+     "category": 1,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 723282,
+     "name": "Marvel: Darkhold Destiny - Scene Box Case",
+     "group": "Marvel: Darkhold Destiny",
+     "groupId": 24909,
+     "published": "2027-04-09",
+     "usd": null,
+     "category": 1,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 723287,
+     "name": "Marvel: Darkhold Destiny - Prerelease Pack Case",
+     "group": "Marvel: Darkhold Destiny",
+     "groupId": 24909,
+     "published": "2027-04-09",
+     "usd": null,
+     "category": 1,
+     "since": "2026-12-10"
+    },
     {
      "id": 733556,
      "name": "Nauctis: The Sunken Realm - Collector Booster Display Master Case",
@@ -261,7 +441,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 40.06,
+     "usd": 38.7,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -298,8 +478,28 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 206,
+   "checked": 229,
    "missing": [
+    {
+     "id": 723286,
+     "name": "Marvel: Darkhold Destiny - Prerelease Pack",
+     "group": "Marvel: Darkhold Destiny",
+     "groupId": 24909,
+     "published": "2027-04-09",
+     "usd": 61.7,
+     "category": 1,
+     "since": "2026-12-10"
+    },
+    {
+     "id": 723265,
+     "name": "Marvel: Darkhold Destiny - Collector Booster",
+     "group": "Marvel: Darkhold Destiny",
+     "groupId": 24909,
+     "published": "2027-04-09",
+     "usd": 60,
+     "category": 1,
+     "since": "2026-12-10"
+    },
     {
      "id": 735069,
      "name": "Flowing Fists Build & Battle Box",
@@ -316,7 +516,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 46.83,
+     "usd": 45.26,
      "category": 1,
      "since": "2026-11-24"
     },
@@ -326,7 +526,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 35.24,
+     "usd": 34.8,
      "category": 3,
      "since": "2026-11-24"
     },
@@ -346,7 +546,7 @@
      "group": "Chromatic Ascension",
      "groupId": 24807,
      "published": "2026-11-27",
-     "usd": 13.46,
+     "usd": 6.33,
      "category": 27,
      "since": "2026-11-25"
     }
