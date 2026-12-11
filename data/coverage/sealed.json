@@ -1,10 +1,20 @@
 {
- "generatedAt": "2026-12-10T11:38:31.910Z",
+ "generatedAt": "2026-12-11T12:23:43.175Z",
  "sites": [
   {
    "site": "DexCompare",
-   "checked": 63,
+   "checked": 62,
    "missing": [
+    {
+     "id": 712105,
+     "name": "Delta Reign Pokemon Center Elite Trainer Box Case (Exclusive)",
+     "group": "ME06: Delta Reign",
+     "groupId": 24831,
+     "published": "2026-11-06",
+     "usd": 400,
+     "category": 3,
+     "since": "2026-12-11"
+    },
     {
      "id": 735047,
      "name": "Flowing Fists Sleeved Booster Pack",
@@ -126,61 +136,41 @@
      "since": "2026-11-24"
     },
     {
-     "id": 735463,
-     "name": "Great Encounters Theme Deck - Eternal Time",
-     "group": "Great Encounters",
-     "groupId": 1405,
-     "published": "2008-02-13",
+     "id": 737873,
+     "name": "Shrouded Fable Mini Tin Display Case",
+     "group": "SV: Shrouded Fable",
+     "groupId": 23529,
+     "published": "2024-08-02",
      "usd": null,
      "category": 3,
-     "since": "2026-11-27"
+     "since": "2026-12-11"
     },
     {
-     "id": 735464,
-     "name": "Great Encounters Theme Deck - Infinite Space",
-     "group": "Great Encounters",
-     "groupId": 1405,
-     "published": "2008-02-13",
+     "id": 737883,
+     "name": "Blooming Waters Premium Collection Case",
+     "group": "SV: Scarlet & Violet 151",
+     "groupId": 23237,
+     "published": "2023-09-22",
      "usd": null,
      "category": 3,
-     "since": "2026-11-27"
+     "since": "2026-12-11"
     },
     {
-     "id": 735467,
-     "name": "Great Encounters Theme Deck - Endless Night",
-     "group": "Great Encounters",
-     "groupId": 1405,
-     "published": "2008-02-13",
+     "id": 737917,
+     "name": "Celebrations Pikachu V-Union Collection Case",
+     "group": "Celebrations",
+     "groupId": 2867,
+     "published": "2021-10-08",
      "usd": null,
      "category": 3,
-     "since": "2026-11-27"
-    },
-    {
-     "id": 735465,
-     "name": "Secret Wonders Theme Deck - Powerhouse",
-     "group": "Secret Wonders",
-     "groupId": 1380,
-     "published": "2007-11-07",
-     "usd": null,
-     "category": 3,
-     "since": "2026-11-27"
-    },
-    {
-     "id": 735466,
-     "name": "Secret Wonders Theme Deck - Lavaflow",
-     "group": "Secret Wonders",
-     "groupId": 1380,
-     "published": "2007-11-07",
-     "usd": null,
-     "category": 3,
-     "since": "2026-11-27"
+     "since": "2026-12-11"
     },
     {
      "id": 736405,
      "name": "Pokemon Day 2027 Collection Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-05"
@@ -190,7 +180,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Galarian Slowbro V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -200,7 +190,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Vaporeon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -210,7 +200,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Jolteon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -220,7 +210,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Lucario V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -230,7 +220,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Mew V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -240,7 +230,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Flareon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -250,7 +240,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Galarian Slowbro V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -260,7 +250,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Flareon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -270,7 +260,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Lucario V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -280,7 +270,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Jolteon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -290,7 +280,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Vaporeon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -300,7 +290,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Mew V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-09",
+     "published": "2026-12-10",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -441,7 +431,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 38.7,
+     "usd": 37.36,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -478,7 +468,7 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 229,
+   "checked": 234,
    "missing": [
     {
      "id": 723286,
@@ -506,7 +496,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 58.68,
+     "usd": 58.49,
      "category": 3,
      "since": "2026-12-01"
     },
@@ -516,7 +506,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 45.26,
+     "usd": 44.46,
      "category": 1,
      "since": "2026-11-24"
     },
@@ -546,7 +536,7 @@
      "group": "Chromatic Ascension",
      "groupId": 24807,
      "published": "2026-11-27",
-     "usd": 6.33,
+     "usd": 5.86,
      "category": 27,
      "since": "2026-11-25"
     }
