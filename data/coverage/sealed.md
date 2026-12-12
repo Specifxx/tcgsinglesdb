@@ -1,21 +1,20 @@
-# Sealed coverage (2026-12-11 12:23 UTC)
+# Sealed coverage (2026-12-12 12:32 UTC)
 
-Sealed products TCGplayer added lately (a group published in the last 45 or next 120 days, or a product id from 735468, the newest id of 14 days ago) that a site's public data does not name. Report only: the site's own focus rules decide what keeps a page, so each line is a lead, and a product missing for under two days is still the import's to pick up. TCG Prices is checked from US$5 (its focus floor).
+Sealed products TCGplayer added lately (a group published in the last 45 or next 120 days, or a product id from 735499, the newest id of 14 days ago) that a site's public data does not name. Report only: the site's own focus rules decide what keeps a page, so each line is a lead, and a product missing for under two days is still the import's to pick up. TCG Prices is checked from US$5 (its focus floor).
 
 | Site | Recent sealed products | Missing | Missing 2+ days | Culled by the site's focus |
 |---|---:|---:|---:|---:|
-| DexCompare | 62 | 29 | 13 | 0 |
-| MTG Compare | 82 | 10 | 4 | 0 |
+| DexCompare | 62 | 29 | 25 | 0 |
+| MTG Compare | 82 | 10 | 10 | 0 |
 | YGO Compare | 9 | 0 | 0 | 0 |
 | OP Compare | 27 | 3 | 3 | 0 |
 | Lorcana Compare | 7 | 0 | 0 | 0 |
 | Gundam Compare | 8 | 0 | 0 | 0 |
 | Cyberpunk Compare | 8 | 0 | 0 | 0 |
-| TCG Prices | 234 | 7 | 5 | 0 |
+| TCG Prices | 237 | 7 | 7 | 0 |
 
 ## DexCompare: 29 missing
 
-- 712105 Delta Reign Pokemon Center Elite Trainer Box Case (Exclusive) (ME06: Delta Reign, 2026-11-06) US$400.00; missing since 2026-12-11
 - 735047 Flowing Fists Sleeved Booster Pack (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
 - 735052 Flowing Fists Elite Trainer Box Case (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
 - 735053 Flowing Fists Half Booster Box (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
@@ -28,22 +27,23 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 - 735067 Flowing Fists Booster Bundle Case (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
 - 735070 Flowing Fists Build & Battle Box Display (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
 - 712095 Delta Reign Half Booster Box (ME06: Delta Reign, 2026-11-06) no price; missing since 2026-11-24
+- 712105 Delta Reign Pokemon Center Elite Trainer Box Case (Exclusive) (ME06: Delta Reign, 2026-11-06) no price; missing since 2026-12-11
 - 737873 Shrouded Fable Mini Tin Display Case (SV: Shrouded Fable, 2024-08-02) no price; missing since 2026-12-11
 - 737883 Blooming Waters Premium Collection Case (SV: Scarlet & Violet 151, 2023-09-22) no price; missing since 2026-12-11
 - 737917 Celebrations Pikachu V-Union Collection Case (Celebrations, 2021-10-08) no price; missing since 2026-12-11
-- 736405 Pokemon Day 2027 Collection Case (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-05
-- 737995 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Galarian Slowbro V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 737996 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Vaporeon V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 737997 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Jolteon V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 737998 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Lucario V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 737999 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Mew V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 738000 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Flareon V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 738007 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Galarian Slowbro V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 738008 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Flareon V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 738009 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Lucario V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 738010 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Jolteon V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 738011 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Vaporeon V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
-- 738012 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Mew V Tin (Miscellaneous Cards & Products, 2026-12-10) no price; missing since 2026-12-10
+- 736405 Pokemon Day 2027 Collection Case (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-05
+- 737995 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Galarian Slowbro V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 737996 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Vaporeon V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 737997 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Jolteon V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 737998 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Lucario V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 737999 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Mew V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 738000 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Flareon V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 738007 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Galarian Slowbro V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 738008 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Flareon V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 738009 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Lucario V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 738010 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Jolteon V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 738011 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Vaporeon V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
+- 738012 Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Mew V Tin (Miscellaneous Cards & Products, 2026-12-11) no price; missing since 2026-12-10
 
 ## MTG Compare: 10 missing
 
@@ -61,7 +61,7 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 ## OP Compare: 3 missing
 
 - 735457 Extra Booster: One Piece Heroines Edition Vol.2 - Sleeved Booster Pack [Set of 4] (EB05: Extra Booster One Piece Heroines Edition Vol. 2, 2026-10-30) US$59.99; missing since 2026-11-27
-- 735458 The Dominance of God Sleeved Booster Pack Art Bundle [Set of 4] (OP18: The Dominance of God, 2026-11-20) US$37.36; missing since 2026-11-27
+- 735458 The Dominance of God Sleeved Booster Pack Art Bundle [Set of 4] (OP18: The Dominance of God, 2026-11-20) US$37.03; missing since 2026-11-27
 - 736732 Come In, World Sleeved Booster Pack Art Bundle [Set of 4] (OP19: Come In, World, 2027-03-05) no price; missing since 2026-12-05
 
 ## TCG Prices: 7 missing
@@ -69,7 +69,7 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 - 723286 Marvel: Darkhold Destiny - Prerelease Pack (Marvel: Darkhold Destiny, 2027-04-09) US$61.70; missing since 2026-12-10
 - 723265 Marvel: Darkhold Destiny - Collector Booster (Marvel: Darkhold Destiny, 2027-04-09) US$60.00; missing since 2026-12-10
 - 735069 Flowing Fists Build & Battle Box (ME07: Flowing Fists, 2027-02-06) US$58.49; missing since 2026-12-01
-- 733557 Nauctis: The Sunken Realm - Prerelease Pack (Nauctis: The Sunken Realm, 2027-02-05) US$44.46; missing since 2026-11-24
-- 735058 Flowing Fists 3-Pack Blister [Wimpod] (ME07: Flowing Fists, 2027-02-06) US$34.80; missing since 2026-11-24
-- 735060 Flowing Fists Single Pack Blister [Tynamo] (ME07: Flowing Fists, 2027-02-06) US$19.60; missing since 2026-11-24
-- 710674 Chromatic Ascension Booster Pack (Chromatic Ascension, 2026-11-27) US$5.86; missing since 2026-11-25
+- 733557 Nauctis: The Sunken Realm - Prerelease Pack (Nauctis: The Sunken Realm, 2027-02-05) US$43.65; missing since 2026-11-24
+- 735058 Flowing Fists 3-Pack Blister [Wimpod] (ME07: Flowing Fists, 2027-02-06) US$34.54; missing since 2026-11-24
+- 735060 Flowing Fists Single Pack Blister [Tynamo] (ME07: Flowing Fists, 2027-02-06) US$19.49; missing since 2026-11-24
+- 710674 Chromatic Ascension Booster Pack (Chromatic Ascension, 2026-11-27) US$5.79; missing since 2026-11-25
