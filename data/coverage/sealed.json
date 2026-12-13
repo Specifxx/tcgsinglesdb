@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T12:32:31.536Z",
+ "generatedAt": "2026-12-13T10:21:39.643Z",
  "sites": [
   {
    "site": "DexCompare",
@@ -170,7 +170,7 @@
      "name": "Pokemon Day 2027 Collection Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-05"
@@ -180,7 +180,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Galarian Slowbro V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -190,7 +190,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Vaporeon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -200,7 +200,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Jolteon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -210,7 +210,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Lucario V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -220,7 +220,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Mew V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -230,7 +230,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Flareon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -240,7 +240,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Galarian Slowbro V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -250,7 +250,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Flareon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -260,7 +260,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Lucario V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -270,7 +270,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Jolteon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -280,7 +280,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Vaporeon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -290,7 +290,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Mew V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-11",
+     "published": "2026-12-12",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -383,16 +383,6 @@
      "since": "2026-11-24"
     },
     {
-     "id": 733576,
-     "name": "Nauctis: The Sunken Realm - Bundle Case",
-     "group": "Nauctis: The Sunken Realm",
-     "groupId": 24947,
-     "published": "2027-02-05",
-     "usd": null,
-     "category": 1,
-     "since": "2026-11-24"
-    },
-    {
      "id": 735802,
      "name": "Magic 2012 (M12) - Intro Pack - Entangling Webs",
      "group": "Magic 2012 (M12)",
@@ -431,7 +421,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 37.03,
+     "usd": 36.43,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -468,7 +458,7 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 237,
+   "checked": 239,
    "missing": [
     {
      "id": 723286,
@@ -476,7 +466,7 @@
      "group": "Marvel: Darkhold Destiny",
      "groupId": 24909,
      "published": "2027-04-09",
-     "usd": 61.7,
+     "usd": 61.25,
      "category": 1,
      "since": "2026-12-10"
     },
@@ -506,7 +496,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 43.65,
+     "usd": 42.86,
      "category": 1,
      "since": "2026-11-24"
     },
@@ -536,7 +526,7 @@
      "group": "Chromatic Ascension",
      "groupId": 24807,
      "published": "2026-11-27",
-     "usd": 5.79,
+     "usd": 5.74,
      "category": 27,
      "since": "2026-11-25"
     }
