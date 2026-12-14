@@ -46,7 +46,7 @@ export const GAMES: Game[] = [
   // 30th Celebration and its Classic Collection first (Christmas 2026 "pokemon card value" searches; owner's yes 2026-12-14).
   { slug: "pokemon", name: "Pokémon", short: "Pokemon", category: 3, live: true, prioritySets: [24722, 24837] },
   { slug: "magic", index: false, name: "Magic: The Gathering", short: "MTG", category: 1, live: true },
-  { slug: "yugioh", name: "Yu-Gi-Oh!", short: "Yugioh", category: 2, live: true },
+  { slug: "yugioh", scan: true, name: "Yu-Gi-Oh!", short: "Yugioh", category: 2, live: true },
   { slug: "one-piece", scan: true, index: false, name: "One Piece Card Game", short: "One Piece", category: 68, live: true },
   { slug: "lorcana", index: false, name: "Disney Lorcana", short: "Lorcana", category: 71, live: true },
   { slug: "riftbound", index: false, name: "Riftbound", short: "Riftbound", category: 89, live: true },

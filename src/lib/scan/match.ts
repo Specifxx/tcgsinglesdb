@@ -38,6 +38,12 @@ export type ScanResult =
   | { kind: "none"; ids: []; why: string };
 
 export const MAX_PICK = 12;
+/**
+ * A name read with no legible number (a card held far off, glare over the corner, an old promo whose code sits small) is
+ * shown as a larger picture grid: on the 25 Nov eval 9 in 10 Pokémon misses were the right card at place 13 to 36 of its
+ * name's printings (DECISIONS.md 2026-12-14 "Scanner: a name-only read shows 36 pictures").
+ */
+export const MAX_NAME_PICK = 36;
 
 export function normName(s: string | null | undefined): string {
   return (s ?? "")
@@ -164,7 +170,9 @@ export function matchScan(r: ScanReading, catalog: ScanRow[], opts: { foreignOk?
   if (!r.isTradingCard) return none("no card in the photo");
   if (!opts.foreignOk && r.language && !/^en/i.test(r.language)) return none("only English cards for now");
   const read = normName(r.name);
-  const key = numberKey(r.collectorNumber);
+  // A promo code the model filed as the set code ("SL9", "SM84", "BW87") when it read no number: tried as the number.
+  const promoCode = !r.collectorNumber && r.setCode && /^[A-Z]{1,4}\s?\d{1,3}$/i.test(r.setCode.trim()) ? r.setCode : null;
+  const key = numberKey(r.collectorNumber ?? promoCode);
 
   let sameNumber: ScanRow[] = [];
   if (key) {
@@ -192,7 +200,7 @@ export function matchScan(r: ScanReading, catalog: ScanRow[], opts: { foreignOk?
   }
   // The number was missing or matches nothing: go by the name, set code and value first, and never call that certain.
   if (!byName.length) return none("nothing in the catalogue matches what was read");
-  return { kind: "pick", ids: order(byName, r).slice(0, MAX_PICK).map((x) => x.id), why: `matched by name only (${byName.length} printings)` };
+  return { kind: "pick", ids: order(byName, r).slice(0, key ? MAX_PICK : MAX_NAME_PICK).map((x) => x.id), why: `matched by name only (${byName.length} printings)` };
 }
 
 /**

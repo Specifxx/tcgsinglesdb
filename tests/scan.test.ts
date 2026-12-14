@@ -130,3 +130,16 @@ test("the scanner page reads no cookie or header, is noindex and never stores a 
   const route = readFileSync("src/app/api/scan/match/route.ts", "utf8");
   assert.ok(!/writeFile|image/i.test(route.split("\n").filter((l) => !l.trim().startsWith("//")).join("\n")));
 });
+
+test("Pokémon: a promo code read as the set code is tried as the number; a name-only read offers up to 36 pictures", async () => {
+  const { MAX_NAME_PICK, MAX_PICK } = await import("../src/lib/scan/match");
+  const cat = scanCatalog("pokemon");
+  const raikou = matchScan(R({ name: "Raikou", setCode: "SL9" }), cat);
+  assert.ok(raikou.ids.length >= 1 && raikou.ids.length <= MAX_PICK, raikou.why);
+  assert.equal(cat.find((c) => c.id === raikou.ids[0])!.no, "SL9");
+  const pikachu = matchScan(R({ name: "Pikachu" }), cat);
+  assert.equal(pikachu.kind, "pick"); // never the match without a number
+  assert.equal(pikachu.ids.length, MAX_NAME_PICK);
+  const withNumber = matchScan(R({ name: "Pikachu", collectorNumber: "999/999" }), cat);
+  assert.ok(withNumber.ids.length <= MAX_PICK);
+});
