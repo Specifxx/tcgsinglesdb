@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-07T04:42:41.789Z",
+ "generatedAt": "2026-12-14T11:02:25.655Z",
  "mode": "full",
  "counts": {
   "pokemon": {
-   "tcg": 28849,
-   "ours": 28849
+   "tcg": 28847,
+   "ours": 28847
   },
   "magic": {
-   "tcg": 106707,
-   "ours": 106707,
+   "tcg": 106724,
+   "ours": 106724,
    "sister": {
     "site": "MTG Compare",
-    "cards": 106718
+    "cards": 106735
    }
   },
   "yugioh": {
@@ -19,28 +19,28 @@
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 7561,
-   "ours": 7561,
+   "tcg": 7601,
+   "ours": 7601,
    "sister": {
     "site": "OP Compare",
-    "cards": 7570
+    "cards": 7610
    }
   },
   "lorcana": {
-   "tcg": 3799,
-   "ours": 3799,
+   "tcg": 3801,
+   "ours": 3801,
    "sister": {
     "site": "Lorcana Compare",
-    "cards": 1655
+    "cards": 1656
    }
   },
   "riftbound": {
-   "tcg": 1807,
-   "ours": 1807
+   "tcg": 1814,
+   "ours": 1814
   },
   "pokemon-japan": {
-   "tcg": 30596,
-   "ours": 30596
+   "tcg": 30676,
+   "ours": 30676
   },
   "star-wars-unlimited": {
    "tcg": 9788,
@@ -51,44 +51,44 @@
    "ours": 2033,
    "sister": {
     "site": "Gundam Compare",
-    "cards": 1254
+    "cards": 1250
    }
   },
   "flesh-and-blood": {
-   "tcg": 10435,
-   "ours": 10435
+   "tcg": 10467,
+   "ours": 10467
   },
   "digimon": {
-   "tcg": 9596,
-   "ours": 9596
+   "tcg": 9647,
+   "ours": 9647
   },
   "dragon-ball-fusion-world": {
-   "tcg": 4375,
-   "ours": 4375
+   "tcg": 4537,
+   "ours": 4537
   },
   "union-arena": {
-   "tcg": 7518,
-   "ours": 7518
+   "tcg": 7591,
+   "ours": 7591
   },
   "weiss-schwarz": {
-   "tcg": 32181,
-   "ours": 32181
+   "tcg": 32509,
+   "ours": 32509
   },
   "cardfight-vanguard": {
-   "tcg": 26902,
-   "ours": 26902
+   "tcg": 27320,
+   "ours": 27320
   },
   "sorcery": {
    "tcg": 3124,
    "ours": 3124
   },
   "grand-archive": {
-   "tcg": 5484,
-   "ours": 5484
+   "tcg": 6066,
+   "ours": 6066
   },
   "hololive": {
-   "tcg": 2285,
-   "ours": 2285
+   "tcg": 2286,
+   "ours": 2286
   },
   "godzilla": {
    "tcg": 1035,
@@ -107,16 +107,16 @@
    "ours": 5747
   },
   "dragon-ball-super-masters": {
-   "tcg": 11980,
-   "ours": 11980
+   "tcg": 11981,
+   "ours": 11981
   },
   "shadowverse-evolve": {
    "tcg": 7985,
    "ours": 7985
   },
   "universus": {
-   "tcg": 8556,
-   "ours": 8556
+   "tcg": 8557,
+   "ours": 8557
   },
   "naruto": {
    "tcg": 3,
@@ -127,12 +127,12 @@
    "ours": 3308
   },
   "cookierun-braverse": {
-   "tcg": 2433,
-   "ours": 2433
+   "tcg": 2287,
+   "ours": 2287
   },
   "palworld": {
-   "tcg": 647,
-   "ours": 647
+   "tcg": 744,
+   "ours": 744
   },
   "wixoss": {
    "tcg": 4448,
@@ -151,8 +151,8 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 28849,
-   "ourCards": 28849,
+   "tcgCards": 28847,
+   "ourCards": 28847,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -161,8 +161,8 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 106707,
-   "ourCards": 106707,
+   "tcgCards": 106724,
+   "ourCards": 106724,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -171,8 +171,8 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 106707,
-   "ourCards": 106718,
+   "tcgCards": 106724,
+   "ourCards": 106735,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -191,8 +191,8 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 7561,
-   "ourCards": 7561,
+   "tcgCards": 7601,
+   "ourCards": 7601,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -201,8 +201,8 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 7561,
-   "ourCards": 7570,
+   "tcgCards": 7601,
+   "ourCards": 7610,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -211,8 +211,8 @@
   {
    "site": "TCG Prices",
    "game": "lorcana",
-   "tcgCards": 3799,
-   "ourCards": 3799,
+   "tcgCards": 3801,
+   "ourCards": 3801,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -221,40 +221,18 @@
   {
    "site": "Lorcana Compare",
    "game": "lorcana",
-   "tcgCards": 3799,
-   "ourCards": 1655,
-   "missing": 3,
+   "tcgCards": 3801,
+   "ourCards": 1656,
+   "missing": 0,
    "stale": 0,
-   "byFloor": 2348,
-   "groups": [
-    {
-     "groupId": 24666,
-     "name": "Attack of the Vine!",
-     "released": "2026-07-17",
-     "tcg": 261,
-     "ours": 84,
-     "missing": [
-      702655,
-      704655
-     ]
-    },
-    {
-     "groupId": 23234,
-     "name": "Disney Lorcana Promo Cards",
-     "released": "2023-07-01",
-     "tcg": 226,
-     "ours": 170,
-     "missing": [
-      733373
-     ]
-    }
-   ]
+   "byFloor": 2352,
+   "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "riftbound",
-   "tcgCards": 1807,
-   "ourCards": 1807,
+   "tcgCards": 1814,
+   "ourCards": 1814,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -263,8 +241,8 @@
   {
    "site": "TCG Prices",
    "game": "pokemon-japan",
-   "tcgCards": 30596,
-   "ourCards": 30596,
+   "tcgCards": 30676,
+   "ourCards": 30676,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -294,17 +272,17 @@
    "site": "Gundam Compare",
    "game": "gundam",
    "tcgCards": 2033,
-   "ourCards": 1254,
+   "ourCards": 1250,
    "missing": 0,
    "stale": 0,
-   "byFloor": 1051,
+   "byFloor": 1052,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 10435,
-   "ourCards": 10435,
+   "tcgCards": 10467,
+   "ourCards": 10467,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -313,8 +291,8 @@
   {
    "site": "TCG Prices",
    "game": "digimon",
-   "tcgCards": 9596,
-   "ourCards": 9596,
+   "tcgCards": 9647,
+   "ourCards": 9647,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -323,8 +301,8 @@
   {
    "site": "TCG Prices",
    "game": "dragon-ball-fusion-world",
-   "tcgCards": 4375,
-   "ourCards": 4375,
+   "tcgCards": 4537,
+   "ourCards": 4537,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -333,8 +311,8 @@
   {
    "site": "TCG Prices",
    "game": "union-arena",
-   "tcgCards": 7518,
-   "ourCards": 7518,
+   "tcgCards": 7591,
+   "ourCards": 7591,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -343,8 +321,8 @@
   {
    "site": "TCG Prices",
    "game": "weiss-schwarz",
-   "tcgCards": 32181,
-   "ourCards": 32181,
+   "tcgCards": 32509,
+   "ourCards": 32509,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -353,8 +331,8 @@
   {
    "site": "TCG Prices",
    "game": "cardfight-vanguard",
-   "tcgCards": 26902,
-   "ourCards": 26902,
+   "tcgCards": 27320,
+   "ourCards": 27320,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -373,8 +351,8 @@
   {
    "site": "TCG Prices",
    "game": "grand-archive",
-   "tcgCards": 5484,
-   "ourCards": 5484,
+   "tcgCards": 6066,
+   "ourCards": 6066,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -383,8 +361,8 @@
   {
    "site": "TCG Prices",
    "game": "hololive",
-   "tcgCards": 2285,
-   "ourCards": 2285,
+   "tcgCards": 2286,
+   "ourCards": 2286,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -433,8 +411,8 @@
   {
    "site": "TCG Prices",
    "game": "dragon-ball-super-masters",
-   "tcgCards": 11980,
-   "ourCards": 11980,
+   "tcgCards": 11981,
+   "ourCards": 11981,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -453,8 +431,8 @@
   {
    "site": "TCG Prices",
    "game": "universus",
-   "tcgCards": 8556,
-   "ourCards": 8556,
+   "tcgCards": 8557,
+   "ourCards": 8557,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -483,8 +461,8 @@
   {
    "site": "TCG Prices",
    "game": "cookierun-braverse",
-   "tcgCards": 2433,
-   "ourCards": 2433,
+   "tcgCards": 2287,
+   "ourCards": 2287,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -493,8 +471,8 @@
   {
    "site": "TCG Prices",
    "game": "palworld",
-   "tcgCards": 647,
-   "ourCards": 647,
+   "tcgCards": 744,
+   "ourCards": 744,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -532,6 +510,86 @@
   }
  ],
  "external": [
+  {
+   "source": "pokemontcg.io",
+   "game": "pokemon",
+   "set": "Sun & Moon",
+   "code": "SUM",
+   "released": "2017-02-03",
+   "expected": 173,
+   "ours": 0,
+   "note": "no TCGplayer group matched by code or name (Sun & Moon)"
+  },
+  {
+   "source": "pokemontcg.io",
+   "game": "pokemon",
+   "set": "McDonald's Collection 2021",
+   "code": "mcd21",
+   "released": "2021-02-09",
+   "expected": 25,
+   "ours": 0,
+   "note": "no TCGplayer group matched by code or name (Other)"
+  },
+  {
+   "source": "pokemontcg.io",
+   "game": "pokemon",
+   "set": "Best of Game",
+   "code": "BP",
+   "released": "2002-12-01",
+   "expected": 9,
+   "ours": 0,
+   "note": "no TCGplayer group matched by code or name (Other)"
+  },
+  {
+   "source": "pokemontcg.io",
+   "game": "pokemon",
+   "set": "Pokémon Futsal Collection",
+   "code": "FUT20",
+   "released": "2020-09-11",
+   "expected": 5,
+   "ours": 0,
+   "note": "no TCGplayer group matched by code or name (Other)"
+  },
+  {
+   "source": "pokemontcg.io",
+   "game": "pokemon",
+   "set": "EX Trainer Kit Latias",
+   "code": "tk1a",
+   "released": "2004-06-01",
+   "expected": 10,
+   "ours": 0,
+   "note": "no TCGplayer group matched by code or name (EX)"
+  },
+  {
+   "source": "pokemontcg.io",
+   "game": "pokemon",
+   "set": "EX Trainer Kit Latios",
+   "code": "tk1b",
+   "released": "2004-06-01",
+   "expected": 10,
+   "ours": 0,
+   "note": "no TCGplayer group matched by code or name (EX)"
+  },
+  {
+   "source": "pokemontcg.io",
+   "game": "pokemon",
+   "set": "EX Trainer Kit 2 Plusle",
+   "code": "tk2a",
+   "released": "2006-03-01",
+   "expected": 12,
+   "ours": 0,
+   "note": "no TCGplayer group matched by code or name (EX)"
+  },
+  {
+   "source": "pokemontcg.io",
+   "game": "pokemon",
+   "set": "EX Trainer Kit 2 Minun",
+   "code": "tk2b",
+   "released": "2006-03-01",
+   "expected": 12,
+   "ours": 0,
+   "note": "no TCGplayer group matched by code or name (EX)"
+  },
   {
    "source": "Scryfall",
    "game": "magic",
@@ -575,22 +633,22 @@
   {
    "source": "Scryfall",
    "game": "magic",
-   "set": "MagicFest 2026",
-   "code": "PF26",
-   "released": "2026-01-01",
-   "expected": 19,
-   "ours": 14,
-   "note": "0 with a TCGplayer id we lack; 5 not sold on TCGplayer"
-  },
-  {
-   "source": "Scryfall",
-   "game": "magic",
    "set": "Wizards Play Network 2026",
    "code": "PW26",
    "released": "2026-01-01",
    "expected": 25,
    "ours": 19,
    "note": "0 with a TCGplayer id we lack; 6 not sold on TCGplayer"
+  },
+  {
+   "source": "Scryfall",
+   "game": "magic",
+   "set": "MagicFest 2026",
+   "code": "PF26",
+   "released": "2026-01-01",
+   "expected": 19,
+   "ours": 14,
+   "note": "0 with a TCGplayer id we lack; 5 not sold on TCGplayer"
   },
   {
    "source": "Scryfall",
@@ -689,8 +747,8 @@
    "code": "UNK",
    "released": "2023-02-15",
    "expected": 558,
-   "ours": 444,
-   "note": "4 with a TCGplayer id we lack (20260531 A Container of Booster Packs [not in TCGplayer's catalogue]; 20230727 My Deck is About a Seven [not in TCGplayer's catalogue]; 20261128 The Mystery Booster [not in TCGplayer's catalogue]; 20230707 Try-My-Deck Elemental [not in TCGplayer's catalogue]); 110 not sold on TCGplayer"
+   "ours": 445,
+   "note": "4 with a TCGplayer id we lack (20260531 A Container of Booster Packs [not in TCGplayer's catalogue]; 20230727 My Deck is About a Seven [not in TCGplayer's catalogue]; 20261128 The Mystery Booster [not in TCGplayer's catalogue]; 20230707 Try-My-Deck Elemental [not in TCGplayer's catalogue]); 109 not sold on TCGplayer"
   },
   {
    "source": "Scryfall",
@@ -721,26 +779,6 @@
    "expected": 48,
    "ours": 0,
    "note": "48 with a TCGplayer id we lack (23 Ancestral Hot Dog Minotaur [not in TCGplayer's catalogue]; 7 Carnival Elephant Meteor [not in TCGplayer's catalogue]; 15 Contortionist Otter Storm [not in TCGplayer's catalogue]; 28 Cool Fluffy Loxodon [not in TCGplayer's catalogue]; 22 Cursed Firebreathing Yogurt [not in TCGplayer's catalogue]; 14 Deep-Fried Plague Myr [not in TCGplayer's catalogue]); 0 not sold on TCGplayer"
-  },
-  {
-   "source": "Scryfall",
-   "game": "magic",
-   "set": "2021 Heroes of the Realm",
-   "code": "PH21",
-   "released": "2022-08-01",
-   "expected": 4,
-   "ours": 0,
-   "note": "0 with a TCGplayer id we lack; 4 not sold on TCGplayer"
-  },
-  {
-   "source": "Scryfall",
-   "game": "magic",
-   "set": "Store Championships",
-   "code": "SCH",
-   "released": "2022-07-09",
-   "expected": 56,
-   "ours": 53,
-   "note": "0 with a TCGplayer id we lack; 3 not sold on TCGplayer"
   },
   {
    "source": "Scryfall",
@@ -825,16 +863,6 @@
   {
    "source": "Scryfall",
    "game": "magic",
-   "set": "Friday Night Magic 2017",
-   "code": "F17",
-   "released": "2017-01-01",
-   "expected": 12,
-   "ours": 9,
-   "note": "3 with a TCGplayer id we lack (11 Dinosaur // Treasure [not in TCGplayer's catalogue]; 12 Pirate // Treasure [not in TCGplayer's catalogue]; 10 Vampire // Treasure [not in TCGplayer's catalogue]); 0 not sold on TCGplayer"
-  },
-  {
-   "source": "Scryfall",
-   "game": "magic",
    "set": "Eldritch Moon Promos",
    "code": "PEMN",
    "released": "2016-07-22",
@@ -885,16 +913,6 @@
   {
    "source": "Scryfall",
    "game": "magic",
-   "set": "Magic Premiere Shop 2008",
-   "code": "PMPS08",
-   "released": "2008-01-01",
-   "expected": 6,
-   "ours": 5,
-   "note": "0 with a TCGplayer id we lack; 1 not sold on TCGplayer"
-  },
-  {
-   "source": "Scryfall",
-   "game": "magic",
    "set": "Tenth Edition",
    "code": "10E",
    "released": "2007-07-13",
@@ -925,16 +943,6 @@
   {
    "source": "Scryfall",
    "game": "magic",
-   "set": "DCI Promos",
-   "code": "DCI",
-   "released": "2006-01-01",
-   "expected": 80,
-   "ours": 79,
-   "note": "0 with a TCGplayer id we lack; 1 not sold on TCGplayer"
-  },
-  {
-   "source": "Scryfall",
-   "game": "magic",
    "set": "Hachette UK",
    "code": "PHUK",
    "released": "2006-01-01",
@@ -945,11 +953,11 @@
   {
    "source": "Scryfall",
    "game": "magic",
-   "set": "Ninth Edition",
-   "code": "9ED",
-   "released": "2005-07-29",
-   "expected": 710,
-   "ours": 709,
+   "set": "DCI Promos",
+   "code": "DCI",
+   "released": "2006-01-01",
+   "expected": 80,
+   "ours": 79,
    "note": "0 with a TCGplayer id we lack; 1 not sold on TCGplayer"
   },
   {
@@ -995,22 +1003,22 @@
   {
    "source": "Scryfall",
    "game": "magic",
-   "set": "Torment Promos",
-   "code": "PTOR",
-   "released": "2002-02-04",
-   "expected": 3,
-   "ours": 1,
-   "note": "0 with a TCGplayer id we lack; 2 not sold on TCGplayer"
-  },
-  {
-   "source": "Scryfall",
-   "game": "magic",
    "set": "Magic Player Rewards 2002",
    "code": "PR2",
    "released": "2002-01-01",
    "expected": 6,
    "ours": 0,
    "note": "6 with a TCGplayer id we lack (7 Dragon [not in TCGplayer's catalogue]; 5 Elephant [not in TCGplayer's catalogue]; 8 Soldier [not in TCGplayer's catalogue]; 3 Squirrel [not in TCGplayer's catalogue]; 6 Wurm [not in TCGplayer's catalogue]; 4 Zombie [not in TCGplayer's catalogue]); 0 not sold on TCGplayer"
+  },
+  {
+   "source": "Scryfall",
+   "game": "magic",
+   "set": "Seventh Edition",
+   "code": "7ED",
+   "released": "2001-04-11",
+   "expected": 708,
+   "ours": 700,
+   "note": "0 with a TCGplayer id we lack; 8 not sold on TCGplayer"
   },
   {
    "source": "Scryfall",
@@ -1345,6 +1353,16 @@
   {
    "source": "YGOPRODeck",
    "game": "yugioh",
+   "set": "Immortal Phoenix",
+   "code": "IMPH",
+   "released": "2027-01-28",
+   "expected": 8,
+   "ours": 0,
+   "note": "8 codes we lack, 0 of them on TCGplayer (IMPH-EN034 Diabellze, Heiress of the Winter Raven's Forest; IMPH-EN001 Helpoemer, Chanter of the Sun God; IMPH-EN048 King of Beasts, Risen from the Valley of Flames; IMPH-EN031 Lava Golem, Steelcage of the Sun God; IMPH-EN002 Makyura, Destructor of the Sun God; IMPH-EN081 Nahar-Dex, Driver of the Seven Swords)"
+  },
+  {
+   "source": "YGOPRODeck",
+   "game": "yugioh",
    "set": "Yu-Gi-Oh! World Championship Qualifier National Championships 2011 prize cards",
    "code": "WQ11",
    "released": "2011-05-01",
@@ -1601,19 +1619,26 @@
   }
  ],
  "errors": [
-  "Pokémon independent list: https://api.pokemontcg.io/v2/sets?pageSize=250: HTTP 502",
-  "Scryfall PS18: https://api.scryfall.com/cards/search?q=e%3Aps18&unique=prints&include_extras=true&include_variations=true: HTTP 429",
-  "Scryfall PM19: https://api.scryfall.com/cards/search?q=e%3Apm19&unique=prints&include_extras=true&include_variations=true: HTTP 429",
-  "Scryfall PCNS: https://api.scryfall.com/cards/search?q=e%3Apcns&unique=prints&include_extras=true&include_variations=true: HTTP 429",
-  "Scryfall PJOU: https://api.scryfall.com/cards/search?q=e%3Apjou&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall MB2: https://api.scryfall.com/cards/search?q=e%3Amb2&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PCBB: https://api.scryfall.com/cards/search?q=e%3Apcbb&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PH21: https://api.scryfall.com/cards/search?q=e%3Aph21&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall SCH: https://api.scryfall.com/cards/search?q=e%3Asch&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PPP1: https://api.scryfall.com/cards/search?q=e%3Appp1&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PMH1: https://api.scryfall.com/cards/search?q=e%3Apmh1&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall F17: https://api.scryfall.com/cards/search?q=e%3Af17&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall OPCA: https://api.scryfall.com/cards/search?q=e%3Aopca&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PTHS: https://api.scryfall.com/cards/search?q=e%3Apths&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PM14: https://api.scryfall.com/cards/search?q=e%3Apm14&unique=prints&include_extras=true&include_variations=true: HTTP 429",
   "Scryfall OARC: https://api.scryfall.com/cards/search?q=e%3Aoarc&unique=prints&include_extras=true&include_variations=true: HTTP 429",
   "Scryfall PROE: https://api.scryfall.com/cards/search?q=e%3Aproe&unique=prints&include_extras=true&include_variations=true: HTTP 429",
-  "Scryfall PFUT: https://api.scryfall.com/cards/search?q=e%3Apfut&unique=prints&include_extras=true&include_variations=true: HTTP 429",
-  "Scryfall PPLC: https://api.scryfall.com/cards/search?q=e%3Applc&unique=prints&include_extras=true&include_variations=true: HTTP 429",
-  "Scryfall PMRD: https://api.scryfall.com/cards/search?q=e%3Apmrd&unique=prints&include_extras=true&include_variations=true: HTTP 429",
-  "Scryfall P5DN: https://api.scryfall.com/cards/search?q=e%3Ap5dn&unique=prints&include_extras=true&include_variations=true: HTTP 429",
-  "Scryfall 7ED: https://api.scryfall.com/cards/search?format=json&include_extras=true&include_multilingual=false&include_variations=true&order=name&page=4&q=e%3A7ed&unique=prints: HTTP 429",
-  "Scryfall PPLS: https://api.scryfall.com/cards/search?q=e%3Appls&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PMOR: https://api.scryfall.com/cards/search?q=e%3Apmor&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PMPS08: https://api.scryfall.com/cards/search?q=e%3Apmps08&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall 9ED: https://api.scryfall.com/cards/search?q=e%3A9ed&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PSOK: https://api.scryfall.com/cards/search?q=e%3Apsok&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PJUD: https://api.scryfall.com/cards/search?q=e%3Apjud&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PTOR: https://api.scryfall.com/cards/search?q=e%3Aptor&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PWOR: https://api.scryfall.com/cards/search?q=e%3Apwor&unique=prints&include_extras=true&include_variations=true: HTTP 429",
+  "Scryfall PUDS: https://api.scryfall.com/cards/search?q=e%3Apuds&unique=prints&include_extras=true&include_variations=true: HTTP 429",
   "OPTCG API https://optcgapi.com/api/allPromoCards/: https://optcgapi.com/api/allPromoCards/: HTTP 404"
  ]
 }

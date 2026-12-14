@@ -408,3 +408,11 @@ the card number is in view" on a name-only pick. Replay on the stored readings: 
 Real eval re-run the same day (TCGEmpire claude/project-thread-0oe73e, fresh sample): Yu-Gi-Oh! PASSES (found 97.3%, wrong
 0.14%) and is switched on (`scan: true`); One Piece still passes (96.0%, wrong 0%); Pokémon still fails (found 93.0%, wrong
 1.2%; US$1+ cards alone 98.5% / 0.6%, look-alike printings 84.9%), so it stays off. `scan-eval/verdict.json` is this run's.
+## 2026-12-14: 30th Celebration goes to the front of Pokémon's release queue
+
+The owner said yes (14 Dec) to the untapped-demand research: Christmas-week Google searches for Pokémon card values roughly
+double, and ME: 30th Celebration is the set people are buying now (12 of its 161 cards released to Google). A game may name
+TCGplayer group ids in `prioritySets` (`site.config.ts`); `releaseForIndexing` puts those cards first in the queue. Nothing else
+changes: the US$1 gate, the day's allowance and the 9 Dec hold (`INDEX_HOLD_UNTIL`, 15 Jan 2027) still apply, so no card is released
+during the hold or the December core update; on the first day releases resume, these go first. The set page itself (served by
+TCG Prices) got the chase cards and the cheapest box/ETB/bundle the same day (tcgcompare). Remove the entry once its cards are out.
