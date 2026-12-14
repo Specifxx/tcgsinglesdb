@@ -394,3 +394,14 @@ is a 404, so the daily ping (`scripts/indexnow.ts`, key location under `SITE.url
 tcgprices.app, so the ping now carries TCG Prices' own public key and its root key file (`INDEXNOW_HOST_KEY`,
 `INDEXNOW_KEY_LOCATION` in `src/lib/indexnow.ts`; the key is in Specifxx/tcgcompare `src/lib/indexnow-key.ts`). If that key
 ever changes there, change it here too.
+
+## 2026-12-14 — Scanner: a name-only read shows 36 pictures
+
+Christmas week is when "pokemon card scanner" searches peak (Google Trends US, 2.5x year on year), and Pokémon is the one big
+game whose scanner is still off: the 25 Nov eval found 90.0% (bar 95%), wrong 0%. Replaying that eval's stored readings
+through the matcher showed 9 in 10 misses were reads with a name and no legible number ("far and small" photos), where the
+right card was at place 13 to 36 among its name's printings and the pick list stopped at 12. Two changes, both refuse nothing
+new and never turn a pick into a match: a name-only read offers up to `MAX_NAME_PICK` (36) pictures, and a promo code the
+model filed as the set code with no number ("SL9", "SM84") is tried as the number. The pick screen adds "or scan closer so
+the card number is in view" on a name-only pick. Replay on the stored readings: Pokémon 89.7% → 97.3%, One Piece 97.4% →
+97.8%, Yu-Gi-Oh! 95.7% → 98.5%, wrong 0% on all three. Pokémon stays `scan: false` until the real eval re-runs and passes.

@@ -133,6 +133,7 @@ export function CardScanner({ games, readUrl }: { games: { slug: string; name: s
                 <>
                   <p className="sc-status">
                     <b>Which one is it?</b> {it.cards.length} printings look alike. Tap yours.
+                    {it.why?.startsWith("matched by name only") && " Or scan closer so the card number is in view."}
                   </p>
                   <ul className="sc-pick">
                     {it.cards.map((c) => (
