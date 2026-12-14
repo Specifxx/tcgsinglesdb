@@ -153,15 +153,16 @@ export function mergeSet(previous: readonly CardRow[], today: readonly CardCandi
 
 /**
  * Today's release to Google for ONE game, in place: a released card stays released while it is worth MIN_INDEX_CENTS; then the most
- * valuable unreleased cards at or over the gate, up to `growth` (enough to reach INDEX_START while fewer are released).
+ * valuable unreleased cards at or over the gate, up to `growth` (enough to reach INDEX_START while fewer are released). Cards in
+ * `first` (the game's prioritySets, by card id) go to the front of that queue; the gate and the allowance are the same.
  */
-export function releaseForIndexing(all: CardRow[], growth: number): number {
+export function releaseForIndexing(all: CardRow[], growth: number, first: ReadonlySet<number> = new Set()): number {
   for (const c of all) if (c.ix && (cardValue(c.p) ?? 0) < MIN_INDEX_CENTS) c.ix = 0;
   const released = all.filter((c) => c.ix).length;
   const room = growth <= 0 ? 0 : released < INDEX_START ? Math.max(INDEX_START - released, growth) : growth;
   const next = all
     .filter((c) => !c.ix && (cardValue(c.p) ?? 0) >= MIN_INDEX_CENTS)
-    .sort((a, b) => (cardValue(b.p) ?? 0) - (cardValue(a.p) ?? 0) || a.id - b.id)
+    .sort((a, b) => Number(first.has(b.id)) - Number(first.has(a.id)) || (cardValue(b.p) ?? 0) - (cardValue(a.p) ?? 0) || a.id - b.id)
     .slice(0, room);
   for (const c of next) c.ix = 1;
   return next.length;

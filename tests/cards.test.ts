@@ -111,6 +111,22 @@ test("Google is rationed: the first run releases INDEX_START, then `growth` a da
   assert.equal(top.ix, 0);
 });
 
+test("a priority set goes to the front of the queue, inside the same gate and allowance", () => {
+  const all = Array.from({ length: 1200 }, (_, i) => row(i + 1, 1000 + i)); // released up to INDEX_START already below
+  for (const c of all.slice(200)) c.ix = 1; // 1,000 released: the dearest
+  const first = new Set([1, 2, 3, 150]); // cheap cards in the hot set
+  all[2].p = { Normal: 50 }; // card 3 is under US$1: never released, priority or not
+  assert.equal(releaseForIndexing(all, 2, first), 2);
+  assert.deepEqual(all.filter((c) => c.ix && c.id <= 200).map((c) => c.id).sort((a, b) => a - b), [2, 150], "priority cards first, dearest first");
+  assert.equal(releaseForIndexing(all, 0, first), 0, "a hold or a pause still releases nothing");
+  assert.equal(all.find((c) => c.id === 1)!.ix, 0);
+});
+
+test("Pokémon's release queue starts with 30th Celebration (owner, 2026-12-14)", async () => {
+  const { GAMES } = await import("../src/site.config");
+  assert.deepEqual(GAMES.find((g) => g.slug === "pokemon")!.prioritySets, [24722, 24837]);
+});
+
 const SETS = new Map([
   ["base-set", { name: "Base Set", abbr: "BS" }],
   ["sv-scarlet-violet-151", { name: "SV: Scarlet & Violet 151", abbr: "MEW" }],
