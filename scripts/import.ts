@@ -131,7 +131,9 @@ async function importGame(game: Game, day: string, growth: number): Promise<Meta
   // A game a sister site serves in search releases nothing, and takes back any card it released before it was turned off.
   if (game.index === false) for (const c of flat) c.ix = 0;
   const held = indexHeld(day) && flat.some(cardIndexable);
-  const releasedToday = releaseForIndexing(flat, game.index === false || growth === 0 || held ? 0 : (game.growth ?? growth));
+  const prio = new Set(game.prioritySets ?? []);
+  const first = new Set(all.filter((x) => prio.has(x.set.groupId)).flatMap((x) => x.cards.map((c) => c.id)));
+  const releasedToday = releaseForIndexing(flat, game.index === false || growth === 0 || held ? 0 : (game.growth ?? growth), first);
   for (const x of all) x.set.indexed = x.cards.filter(cardIndexable).length;
 
   // History: add today's points per set, and gather them for the movers.

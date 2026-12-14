@@ -394,3 +394,12 @@ is a 404, so the daily ping (`scripts/indexnow.ts`, key location under `SITE.url
 tcgprices.app, so the ping now carries TCG Prices' own public key and its root key file (`INDEXNOW_HOST_KEY`,
 `INDEXNOW_KEY_LOCATION` in `src/lib/indexnow.ts`; the key is in Specifxx/tcgcompare `src/lib/indexnow-key.ts`). If that key
 ever changes there, change it here too.
+
+## 2026-12-14: 30th Celebration goes to the front of Pokémon's release queue
+
+The owner said yes (14 Dec) to the untapped-demand research: Christmas-week Google searches for Pokémon card values roughly
+double, and ME: 30th Celebration is the set people are buying now (12 of its 161 cards released to Google). A game may name
+TCGplayer group ids in `prioritySets` (`site.config.ts`); `releaseForIndexing` puts those cards first in the queue. Nothing else
+changes: the US$1 gate, the day's allowance and the 9 Dec hold (`INDEX_HOLD_UNTIL`, 15 Jan 2027) still apply, so no card is released
+during the hold or the December core update; on the first day releases resume, these go first. The set page itself (served by
+TCG Prices) got the chase cards and the cheapest box/ETB/bundle the same day (tcgcompare). Remove the entry once its cards are out.

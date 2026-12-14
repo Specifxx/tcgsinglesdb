@@ -18,6 +18,10 @@ export interface Game {
   /** The card scanner (/scan) reads this game. Set only once the game's accuracy eval passed (scan-eval/<game>.json,
    *  tests/scan.test.ts; DECISIONS.md 2026-11-20 "Card scanner"). */
   scan?: boolean;
+  /** TCGplayer group ids whose cards go to the FRONT of this game's release queue (still US$1 and up, still inside the day's
+   *  allowance and the hold): a set people are searching right now is released before the back catalogue (owner's yes
+   *  2026-12-14, untapped-demand research item 8). Remove an entry once its cards are released. */
+  prioritySets?: number[];
   /** Why a game is not live yet (shown nowhere; for the next reader). */
   note?: string;
 }
@@ -39,7 +43,8 @@ export const SITE = {
 export const GAMES: Game[] = [
   // Every game live at once (owner, 2026-11-18: "get all these singles in"). Google still sees cards only as the per-game
   // index ramp releases them (1,000 a game, then CARD_INDEX_GROWTH a day). Category ids are TCG Prices' (tcgcompare site.config).
-  { slug: "pokemon", name: "Pokémon", short: "Pokemon", category: 3, live: true },
+  // 30th Celebration and its Classic Collection first (Christmas 2026 "pokemon card value" searches; owner's yes 2026-12-14).
+  { slug: "pokemon", name: "Pokémon", short: "Pokemon", category: 3, live: true, prioritySets: [24722, 24837] },
   { slug: "magic", index: false, name: "Magic: The Gathering", short: "MTG", category: 1, live: true },
   { slug: "yugioh", name: "Yu-Gi-Oh!", short: "Yugioh", category: 2, live: true },
   { slug: "one-piece", scan: true, index: false, name: "One Piece Card Game", short: "One Piece", category: 68, live: true },
