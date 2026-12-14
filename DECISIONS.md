@@ -405,3 +405,6 @@ new and never turn a pick into a match: a name-only read offers up to `MAX_NAME_
 model filed as the set code with no number ("SL9", "SM84") is tried as the number. The pick screen adds "or scan closer so
 the card number is in view" on a name-only pick. Replay on the stored readings: Pokémon 89.7% → 97.3%, One Piece 97.4% →
 97.8%, Yu-Gi-Oh! 95.7% → 98.5%, wrong 0% on all three. Pokémon stays `scan: false` until the real eval re-runs and passes.
+Real eval re-run the same day (TCGEmpire claude/project-thread-0oe73e, fresh sample): Yu-Gi-Oh! PASSES (found 97.3%, wrong
+0.14%) and is switched on (`scan: true`); One Piece still passes (96.0%, wrong 0%); Pokémon still fails (found 93.0%, wrong
+1.2%; US$1+ cards alone 98.5% / 0.6%, look-alike printings 84.9%), so it stays off. `scan-eval/verdict.json` is this run's.
