@@ -4,7 +4,8 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { CardTiles } from "@/components/CardTiles";
 import { PriceHistory } from "@/components/PriceHistory";
 import { historyLines } from "@/lib/history-chart";
-import { AFFILIATE_NOTE, GRADED_TEST_GAMES, REL_SPONSORED, ebayCardSearchUrl, storeProductUrl, tcgplayerOutUrl } from "@/lib/affiliate";
+import { AFFILIATE_NOTE, GRADED_TEST_GAMES, REL_SPONSORED, ebayCardSearchUrl, fetchSearchUrl, storeProductUrl, tcgplayerOutUrl } from "@/lib/affiliate";
+import { FetchSearchRow } from "@/components/FetchSearchRow";
 import { cardIndexable, cardLinkRel, cardStats, cardTitle, cardValue, dayIndex, dayOfIndex, reprintsOf, setRank, tcgplayerCardUrl, type CardRow, type CardSet } from "@/lib/cards";
 import { cardInsights } from "@/lib/insights";
 import { cardImage, cardPath, shortDate, usd } from "@/lib/format";
@@ -215,6 +216,8 @@ export default async function CardPage({ params }: { params: { game: string; set
                 View on TCGplayer ↗
               </a>
             </li>
+            {/* Fetch TCG, Australian and New Zealand visitors only (the browser decides): a tagged search of Fetch's catalogue, no price. */}
+            {g.fetchTcg && <FetchSearchRow href={fetchSearchUrl(g.fetchTcg, c.n, g.slug)} />}
             {storeRows.map(([key, printing, cents, , productPath, seen]) => (
               <li className="card" key={`${key}|${printing}`}>
                 <span>

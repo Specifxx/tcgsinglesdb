@@ -416,3 +416,13 @@ TCGplayer group ids in `prioritySets` (`site.config.ts`); `releaseForIndexing` p
 changes: the US$1 gate, the day's allowance and the 9 Dec hold (`INDEX_HOLD_UNTIL`, 15 Jan 2027) still apply, so no card is released
 during the hold or the December core update; on the first day releases resume, these go first. The set page itself (served by
 TCG Prices) got the chase cards and the cheapest box/ETB/bundle the same day (tcgcompare). Remove the entry once its cards are out.
+
+## 2026-12-17 — A Fetch TCG row on card pages for Australian and New Zealand visitors (owner: Fetch in more places)
+
+Fetch TCG's referral programme pays (code BCOMPARE: 50% of Fetch's fees on each new customer for 6 months; A$30.87 from 24
+referrals by 16 Dec), and the owner asked for Fetch on more sites without work for him. This site has no Fetch feed key, so the
+row claims no price: it is a search of Fetch's own catalogue for the card's name in that game
+(`fetchtcg.com/marketplace/games/<id>?q=<name>&invitedBy=BCOMPARE`, `fetchSearchUrl`). `Game.fetchTcg` holds Fetch's id for each
+game Fetch lists (Fetch's game menu, read 17 Dec 2026); a game without one gets no row. The card page is one page for everyone,
+so `FetchSearchRow` is drawn only by a browser in an Australian or New Zealand time zone, under TCGplayer, labelled Ad. Clicks are
+buy_click network `fetchtcg`.

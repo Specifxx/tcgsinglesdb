@@ -45,3 +45,20 @@ export function storeProductUrl(base: string, productPath: string): string {
   u.searchParams.set("utm_source", "tcgprices.app");
   return u.toString();
 }
+
+// Fetch TCG's referral programme (owner, 2026-12-14; Dhanish Semar's written terms): one code for every site of ours, BCOMPARE, on
+// the end of any Fetch page. 50% of Fetch's fees on each new customer who signs up through it, for 6 months. Fetch sells in
+// Australia and New Zealand only, so the card page's Fetch row is drawn for visitors there alone (components/FetchSearchRow.tsx).
+// No price is claimed: it is a search of Fetch's own catalogue for the card's name in that game (owner, 2026-12-17).
+export const FETCH_INVITE_CODE = "BCOMPARE";
+
+/** Fetch TCG's catalogue of one game, searched for a card name, with our referral code and this site's tag. */
+export function fetchSearchUrl(fetchGameId: string, cardName: string, gameSlug: string): string {
+  const u = new URL(`https://www.fetchtcg.com/marketplace/games/${encodeURIComponent(fetchGameId)}`);
+  u.searchParams.set("q", cardName);
+  u.searchParams.set("invitedBy", FETCH_INVITE_CODE);
+  u.searchParams.set("utm_source", "tcgprices.app");
+  u.searchParams.set("utm_medium", "referral");
+  u.searchParams.set("utm_campaign", `${SITE.tag}-${gameSlug}-card-fetch`.toLowerCase().replace(/[^a-z0-9_-]+/g, "-"));
+  return u.toString();
+}
