@@ -1,4 +1,4 @@
-# Card coverage (release, 2026-12-16 10:20 UTC)
+# Card coverage (release, 2026-12-17 03:34 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,68 +6,48 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days | Left out by the US$1 floor |
 |---|---|---:|---:|---:|---:|---:|
-| TCG Prices | pokemon | 1497 | 28847 | 1 |  |  |
-| TCG Prices | magic | 23868 | 106724 | 2 |  |  |
-| MTG Compare | magic | 23868 | 106737 | 0 |  |  |
-| TCG Prices | yugioh | 540 | 46804 | 0 |  |  |
-| TCG Prices | one-piece | 1531 | 7606 | 2 |  |  |
-| OP Compare | one-piece | 1531 | 7617 | 0 |  |  |
+| TCG Prices | pokemon | 3567 | 28847 | 0 |  |  |
+| TCG Prices | magic | 21453 | 106743 | 0 |  |  |
+| MTG Compare | magic | 21453 | 106754 | 0 |  |  |
+| TCG Prices | yugioh | 757 | 46804 | 0 |  |  |
+| TCG Prices | one-piece | 1532 | 7609 | 0 |  |  |
+| OP Compare | one-piece | 1532 | 7618 | 0 |  |  |
 | TCG Prices | lorcana | 0 | 3801 | 0 |  |  |
 | Lorcana Compare | lorcana | 0 | 1655 | 0 |  |  |
-| TCG Prices | riftbound | 52 | 1815 | 0 |  |  |
+| TCG Prices | riftbound | 36 | 1815 | 0 |  |  |
 | TCG Prices | pokemon-japan | 467 | 30676 | 0 |  |  |
-| TCG Prices | star-wars-unlimited | 721 | 9788 | 0 |  |  |
-| TCG Prices | gundam | 216 | 2033 | 2 |  |  |
-| Gundam Compare | gundam | 216 | 1248 | 0 |  | 75 |
+| TCG Prices | star-wars-unlimited | 569 | 9788 | 0 |  |  |
+| TCG Prices | gundam | 216 | 2035 | 0 |  |  |
+| Gundam Compare | gundam | 216 | 1248 | 0 |  | 74 |
 | TCG Prices | flesh-and-blood | 0 | 10467 | 0 |  |  |
-| TCG Prices | digimon | 450 | 9654 | 0 |  |  |
-| TCG Prices | dragon-ball-fusion-world | 282 | 4537 | 0 |  |  |
-| TCG Prices | union-arena | 1241 | 7610 | 0 |  |  |
-| TCG Prices | weiss-schwarz | 631 | 32509 | 0 |  |  |
-| TCG Prices | cardfight-vanguard | 416 | 27320 | 0 |  |  |
+| TCG Prices | digimon | 456 | 9660 | 0 |  |  |
+| TCG Prices | dragon-ball-fusion-world | 603 | 4538 | 0 |  |  |
+| TCG Prices | union-arena | 363 | 7610 | 0 |  |  |
+| TCG Prices | weiss-schwarz | 631 | 32497 | 0 |  |  |
+| TCG Prices | cardfight-vanguard | 1519 | 27338 | 0 |  |  |
 | TCG Prices | sorcery | 0 | 3124 | 0 |  |  |
 | TCG Prices | grand-archive | 646 | 6066 | 0 |  |  |
 | TCG Prices | hololive | 0 | 2286 | 0 |  |  |
 | TCG Prices | godzilla | 93 | 1035 | 0 |  |  |
-| TCG Prices | cyberpunk | 0 | 528 | 0 |  |  |
-| Cyberpunk Compare | cyberpunk | 0 | 545 | 0 |  |  |
+| TCG Prices | cyberpunk | 38 | 537 | 0 |  |  |
+| Cyberpunk Compare | cyberpunk | 38 | 545 | 9 |  |  |
 | TCG Prices | final-fantasy | 113 | 5747 | 0 |  |  |
 | TCG Prices | dragon-ball-super-masters | 1789 | 11981 | 0 |  |  |
-| TCG Prices | shadowverse-evolve | 593 | 7996 | 17 |  |  |
+| TCG Prices | shadowverse-evolve | 593 | 8013 | 0 |  |  |
 | TCG Prices | universus | 106 | 8557 | 0 |  |  |
 | TCG Prices | naruto | 0 | 3 | 0 |  |  |
-| TCG Prices | elestrals | 143 | 3308 | 8 |  |  |
+| TCG Prices | elestrals | 143 | 3316 | 0 |  |  |
 | TCG Prices | cookierun-braverse | 0 | 2287 | 0 |  |  |
-| TCG Prices | palworld | 134 | 744 | 0 |  |  |
+| TCG Prices | palworld | 96 | 744 | 0 |  |  |
 | TCG Prices | wixoss | 0 | 4448 | 0 |  |  |
 | TCG Prices | battle-spirits-saga | 0 | 1842 | 0 |  |  |
 | TCG Prices | alpha-clash | 0 | 2296 | 0 |  |  |
 
-### TCG Prices / pokemon: 1 missing
+### Cyberpunk Compare / cyberpunk: 9 missing
 
-- My First Battle (2023-09-29): 47 of 48; e.g. 532091
-
-### TCG Prices / magic: 2 missing
-
-- Media Promos (2026-12-15): 253 of 254; e.g. 738962
-- Nauctis: The Sunken Realm (2027-02-05): 24 of 25; e.g. 739031
-
-### TCG Prices / one-piece: 2 missing
-
-- One Piece Promotion Cards (2022-09-30): 1378 of 1379; e.g. 738958
-- EB06: Extra Booster East Blue (2027-01-29): 16 of 17; e.g. 738960
-
-### TCG Prices / gundam: 2 missing
-
-- Gundam Promotional Cards (2025-03-01): 214 of 216; e.g. 735348, 735349
-
-### TCG Prices / shadowverse-evolve: 17 missing
-
-- Shadowverse: Evolve Promo Cards (2023-06-30): 576 of 593; e.g. 738993, 738995, 738996, 738997, 738998, 739000
-
-### TCG Prices / elestrals: 8 missing
-
-- 1st Edition - Celebration (2026-12-01): 0 of 8; e.g. 739002, 739005, 739007, 739009, 739014, 739017
+- Edgerunners: Burn Bright (2027-06-30): 0 of 6; e.g. 739096, 739097, 739098, 739099, 739100, 739101
+- Set 1 Promos (2026-11-06): 8 of 10; e.g. 739093, 739094
+- Edgerunner Open Season 1 (2026-09-04): 21 of 22; e.g. 739095
 
 ## Groups skipped on purpose (tokens, art series, supplies)
 

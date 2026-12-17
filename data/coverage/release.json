@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-16T10:20:32.478Z",
+ "generatedAt": "2026-12-17T03:34:35.129Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 1497,
+   "tcg": 3567,
    "ours": 28847
   },
   "magic": {
-   "tcg": 23868,
-   "ours": 106724,
+   "tcg": 21453,
+   "ours": 106743,
    "sister": {
     "site": "MTG Compare",
-    "cards": 106737
+    "cards": 106754
    }
   },
   "yugioh": {
-   "tcg": 540,
+   "tcg": 757,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 1531,
-   "ours": 7606,
+   "tcg": 1532,
+   "ours": 7609,
    "sister": {
     "site": "OP Compare",
-    "cards": 7617
+    "cards": 7618
    }
   },
   "lorcana": {
@@ -35,7 +35,7 @@
    }
   },
   "riftbound": {
-   "tcg": 52,
+   "tcg": 36,
    "ours": 1815
   },
   "pokemon-japan": {
@@ -43,12 +43,12 @@
    "ours": 30676
   },
   "star-wars-unlimited": {
-   "tcg": 721,
+   "tcg": 569,
    "ours": 9788
   },
   "gundam": {
    "tcg": 216,
-   "ours": 2033,
+   "ours": 2035,
    "sister": {
     "site": "Gundam Compare",
     "cards": 1248
@@ -59,24 +59,24 @@
    "ours": 10467
   },
   "digimon": {
-   "tcg": 450,
-   "ours": 9654
+   "tcg": 456,
+   "ours": 9660
   },
   "dragon-ball-fusion-world": {
-   "tcg": 282,
-   "ours": 4537
+   "tcg": 603,
+   "ours": 4538
   },
   "union-arena": {
-   "tcg": 1241,
+   "tcg": 363,
    "ours": 7610
   },
   "weiss-schwarz": {
    "tcg": 631,
-   "ours": 32509
+   "ours": 32497
   },
   "cardfight-vanguard": {
-   "tcg": 416,
-   "ours": 27320
+   "tcg": 1519,
+   "ours": 27338
   },
   "sorcery": {
    "tcg": 0,
@@ -95,8 +95,8 @@
    "ours": 1035
   },
   "cyberpunk": {
-   "tcg": 0,
-   "ours": 528,
+   "tcg": 38,
+   "ours": 537,
    "sister": {
     "site": "Cyberpunk Compare",
     "cards": 545
@@ -112,7 +112,7 @@
   },
   "shadowverse-evolve": {
    "tcg": 593,
-   "ours": 7996
+   "ours": 8013
   },
   "universus": {
    "tcg": 106,
@@ -124,14 +124,14 @@
   },
   "elestrals": {
    "tcg": 143,
-   "ours": 3308
+   "ours": 3316
   },
   "cookierun-braverse": {
    "tcg": 0,
    "ours": 2287
   },
   "palworld": {
-   "tcg": 134,
+   "tcg": 96,
    "ours": 744
   },
   "wixoss": {
@@ -151,60 +151,28 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 1497,
+   "tcgCards": 3567,
    "ourCards": 28847,
-   "missing": 1,
+   "missing": 0,
    "stale": 0,
    "byFloor": 0,
-   "groups": [
-    {
-     "groupId": 23330,
-     "name": "My First Battle",
-     "released": "2023-09-29",
-     "tcg": 48,
-     "ours": 47,
-     "missing": [
-      532091
-     ]
-    }
-   ]
+   "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 23868,
-   "ourCards": 106724,
-   "missing": 2,
+   "tcgCards": 21453,
+   "ourCards": 106743,
+   "missing": 0,
    "stale": 0,
    "byFloor": 0,
-   "groups": [
-    {
-     "groupId": 72,
-     "name": "Media Promos",
-     "released": "2026-12-15",
-     "tcg": 254,
-     "ours": 253,
-     "missing": [
-      738962
-     ]
-    },
-    {
-     "groupId": 24947,
-     "name": "Nauctis: The Sunken Realm",
-     "released": "2027-02-05",
-     "tcg": 25,
-     "ours": 24,
-     "missing": [
-      739031
-     ]
-    }
-   ]
+   "groups": []
   },
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 23868,
-   "ourCards": 106737,
+   "tcgCards": 21453,
+   "ourCards": 106754,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -213,7 +181,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 540,
+   "tcgCards": 757,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -223,39 +191,18 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 1531,
-   "ourCards": 7606,
-   "missing": 2,
+   "tcgCards": 1532,
+   "ourCards": 7609,
+   "missing": 0,
    "stale": 0,
    "byFloor": 0,
-   "groups": [
-    {
-     "groupId": 17675,
-     "name": "One Piece Promotion Cards",
-     "released": "2022-09-30",
-     "tcg": 1379,
-     "ours": 1378,
-     "missing": [
-      738958
-     ]
-    },
-    {
-     "groupId": 24946,
-     "name": "EB06: Extra Booster East Blue",
-     "released": "2027-01-29",
-     "tcg": 17,
-     "ours": 16,
-     "missing": [
-      738960
-     ]
-    }
-   ]
+   "groups": []
   },
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 1531,
-   "ourCards": 7617,
+   "tcgCards": 1532,
+   "ourCards": 7618,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -284,7 +231,7 @@
   {
    "site": "TCG Prices",
    "game": "riftbound",
-   "tcgCards": 52,
+   "tcgCards": 36,
    "ourCards": 1815,
    "missing": 0,
    "stale": 0,
@@ -304,7 +251,7 @@
   {
    "site": "TCG Prices",
    "game": "star-wars-unlimited",
-   "tcgCards": 721,
+   "tcgCards": 569,
    "ourCards": 9788,
    "missing": 0,
    "stale": 0,
@@ -315,23 +262,11 @@
    "site": "TCG Prices",
    "game": "gundam",
    "tcgCards": 216,
-   "ourCards": 2033,
-   "missing": 2,
+   "ourCards": 2035,
+   "missing": 0,
    "stale": 0,
    "byFloor": 0,
-   "groups": [
-    {
-     "groupId": 24340,
-     "name": "Gundam Promotional Cards",
-     "released": "2025-03-01",
-     "tcg": 216,
-     "ours": 214,
-     "missing": [
-      735348,
-      735349
-     ]
-    }
-   ]
+   "groups": []
   },
   {
    "site": "Gundam Compare",
@@ -340,7 +275,7 @@
    "ourCards": 1248,
    "missing": 0,
    "stale": 0,
-   "byFloor": 75,
+   "byFloor": 74,
    "groups": []
   },
   {
@@ -356,8 +291,8 @@
   {
    "site": "TCG Prices",
    "game": "digimon",
-   "tcgCards": 450,
-   "ourCards": 9654,
+   "tcgCards": 456,
+   "ourCards": 9660,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -366,8 +301,8 @@
   {
    "site": "TCG Prices",
    "game": "dragon-ball-fusion-world",
-   "tcgCards": 282,
-   "ourCards": 4537,
+   "tcgCards": 603,
+   "ourCards": 4538,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -376,7 +311,7 @@
   {
    "site": "TCG Prices",
    "game": "union-arena",
-   "tcgCards": 1241,
+   "tcgCards": 363,
    "ourCards": 7610,
    "missing": 0,
    "stale": 0,
@@ -387,7 +322,7 @@
    "site": "TCG Prices",
    "game": "weiss-schwarz",
    "tcgCards": 631,
-   "ourCards": 32509,
+   "ourCards": 32497,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -396,8 +331,8 @@
   {
    "site": "TCG Prices",
    "game": "cardfight-vanguard",
-   "tcgCards": 416,
-   "ourCards": 27320,
+   "tcgCards": 1519,
+   "ourCards": 27338,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -446,8 +381,8 @@
   {
    "site": "TCG Prices",
    "game": "cyberpunk",
-   "tcgCards": 0,
-   "ourCards": 528,
+   "tcgCards": 38,
+   "ourCards": 537,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -456,12 +391,49 @@
   {
    "site": "Cyberpunk Compare",
    "game": "cyberpunk",
-   "tcgCards": 0,
+   "tcgCards": 38,
    "ourCards": 545,
-   "missing": 0,
+   "missing": 9,
    "stale": 0,
    "byFloor": 0,
-   "groups": []
+   "groups": [
+    {
+     "groupId": 24982,
+     "name": "Edgerunners: Burn Bright",
+     "released": "2027-06-30",
+     "tcg": 6,
+     "ours": 0,
+     "missing": [
+      739096,
+      739097,
+      739098,
+      739099,
+      739100,
+      739101
+     ]
+    },
+    {
+     "groupId": 24860,
+     "name": "Set 1 Promos",
+     "released": "2026-11-06",
+     "tcg": 10,
+     "ours": 8,
+     "missing": [
+      739093,
+      739094
+     ]
+    },
+    {
+     "groupId": 24883,
+     "name": "Edgerunner Open Season 1",
+     "released": "2026-09-04",
+     "tcg": 22,
+     "ours": 21,
+     "missing": [
+      739095
+     ]
+    }
+   ]
   },
   {
    "site": "TCG Prices",
@@ -487,38 +459,11 @@
    "site": "TCG Prices",
    "game": "shadowverse-evolve",
    "tcgCards": 593,
-   "ourCards": 7996,
-   "missing": 17,
+   "ourCards": 8013,
+   "missing": 0,
    "stale": 0,
    "byFloor": 0,
-   "groups": [
-    {
-     "groupId": 23044,
-     "name": "Shadowverse: Evolve Promo Cards",
-     "released": "2023-06-30",
-     "tcg": 593,
-     "ours": 576,
-     "missing": [
-      738993,
-      738995,
-      738996,
-      738997,
-      738998,
-      739000,
-      739001,
-      739003,
-      739004,
-      739006,
-      739008,
-      739010,
-      739011,
-      739012,
-      739013,
-      739015,
-      739016
-     ]
-    }
-   ]
+   "groups": []
   },
   {
    "site": "TCG Prices",
@@ -544,29 +489,11 @@
    "site": "TCG Prices",
    "game": "elestrals",
    "tcgCards": 143,
-   "ourCards": 3308,
-   "missing": 8,
+   "ourCards": 3316,
+   "missing": 0,
    "stale": 0,
    "byFloor": 0,
-   "groups": [
-    {
-     "groupId": 24978,
-     "name": "1st Edition - Celebration",
-     "released": "2026-12-01",
-     "tcg": 8,
-     "ours": 0,
-     "missing": [
-      739002,
-      739005,
-      739007,
-      739009,
-      739014,
-      739017,
-      739018,
-      739019
-     ]
-    }
-   ]
+   "groups": []
   },
   {
    "site": "TCG Prices",
@@ -581,7 +508,7 @@
   {
    "site": "TCG Prices",
    "game": "palworld",
-   "tcgCards": 134,
+   "tcgCards": 96,
    "ourCards": 744,
    "missing": 0,
    "stale": 0,
