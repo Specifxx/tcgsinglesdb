@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-17T03:34:35.129Z",
+ "generatedAt": "2026-12-18T02:47:36.581Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 3567,
+   "tcg": 3239,
    "ours": 28847
   },
   "magic": {
-   "tcg": 21453,
-   "ours": 106743,
+   "tcg": 20578,
+   "ours": 106744,
    "sister": {
     "site": "MTG Compare",
-    "cards": 106754
+    "cards": 106755
    }
   },
   "yugioh": {
-   "tcg": 757,
+   "tcg": 677,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 1532,
+   "tcg": 1608,
    "ours": 7609,
    "sister": {
     "site": "OP Compare",
@@ -39,35 +39,35 @@
    "ours": 1815
   },
   "pokemon-japan": {
-   "tcg": 467,
+   "tcg": 353,
    "ours": 30676
   },
   "star-wars-unlimited": {
-   "tcg": 569,
+   "tcg": 6,
    "ours": 9788
   },
   "gundam": {
-   "tcg": 216,
+   "tcg": 0,
    "ours": 2035,
    "sister": {
     "site": "Gundam Compare",
-    "cards": 1248
+    "cards": 1246
    }
   },
   "flesh-and-blood": {
-   "tcg": 0,
+   "tcg": 61,
    "ours": 10467
   },
   "digimon": {
-   "tcg": 456,
-   "ours": 9660
+   "tcg": 462,
+   "ours": 9666
   },
   "dragon-ball-fusion-world": {
-   "tcg": 603,
+   "tcg": 483,
    "ours": 4538
   },
   "union-arena": {
-   "tcg": 363,
+   "tcg": 486,
    "ours": 7610
   },
   "weiss-schwarz": {
@@ -75,7 +75,7 @@
    "ours": 32497
   },
   "cardfight-vanguard": {
-   "tcg": 1519,
+   "tcg": 416,
    "ours": 27338
   },
   "sorcery": {
@@ -91,15 +91,15 @@
    "ours": 2286
   },
   "godzilla": {
-   "tcg": 93,
-   "ours": 1035
+   "tcg": 592,
+   "ours": 1228
   },
   "cyberpunk": {
    "tcg": 38,
    "ours": 537,
    "sister": {
     "site": "Cyberpunk Compare",
-    "cards": 545
+    "cards": 554
    }
   },
   "final-fantasy": {
@@ -107,11 +107,11 @@
    "ours": 5747
   },
   "dragon-ball-super-masters": {
-   "tcg": 1789,
+   "tcg": 1592,
    "ours": 11981
   },
   "shadowverse-evolve": {
-   "tcg": 593,
+   "tcg": 0,
    "ours": 8013
   },
   "universus": {
@@ -151,7 +151,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 3567,
+   "tcgCards": 3239,
    "ourCards": 28847,
    "missing": 0,
    "stale": 0,
@@ -161,8 +161,8 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 21453,
-   "ourCards": 106743,
+   "tcgCards": 20578,
+   "ourCards": 106744,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -171,8 +171,8 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 21453,
-   "ourCards": 106754,
+   "tcgCards": 20578,
+   "ourCards": 106755,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -181,7 +181,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 757,
+   "tcgCards": 677,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -191,7 +191,7 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 1532,
+   "tcgCards": 1608,
    "ourCards": 7609,
    "missing": 0,
    "stale": 0,
@@ -201,7 +201,7 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 1532,
+   "tcgCards": 1608,
    "ourCards": 7618,
    "missing": 0,
    "stale": 0,
@@ -241,7 +241,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon-japan",
-   "tcgCards": 467,
+   "tcgCards": 353,
    "ourCards": 30676,
    "missing": 0,
    "stale": 0,
@@ -251,7 +251,7 @@
   {
    "site": "TCG Prices",
    "game": "star-wars-unlimited",
-   "tcgCards": 569,
+   "tcgCards": 6,
    "ourCards": 9788,
    "missing": 0,
    "stale": 0,
@@ -261,7 +261,7 @@
   {
    "site": "TCG Prices",
    "game": "gundam",
-   "tcgCards": 216,
+   "tcgCards": 0,
    "ourCards": 2035,
    "missing": 0,
    "stale": 0,
@@ -271,17 +271,17 @@
   {
    "site": "Gundam Compare",
    "game": "gundam",
-   "tcgCards": 216,
-   "ourCards": 1248,
+   "tcgCards": 0,
+   "ourCards": 1246,
    "missing": 0,
    "stale": 0,
-   "byFloor": 74,
+   "byFloor": 0,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 0,
+   "tcgCards": 61,
    "ourCards": 10467,
    "missing": 0,
    "stale": 0,
@@ -291,8 +291,8 @@
   {
    "site": "TCG Prices",
    "game": "digimon",
-   "tcgCards": 456,
-   "ourCards": 9660,
+   "tcgCards": 462,
+   "ourCards": 9666,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -301,7 +301,7 @@
   {
    "site": "TCG Prices",
    "game": "dragon-ball-fusion-world",
-   "tcgCards": 603,
+   "tcgCards": 483,
    "ourCards": 4538,
    "missing": 0,
    "stale": 0,
@@ -311,7 +311,7 @@
   {
    "site": "TCG Prices",
    "game": "union-arena",
-   "tcgCards": 363,
+   "tcgCards": 486,
    "ourCards": 7610,
    "missing": 0,
    "stale": 0,
@@ -331,7 +331,7 @@
   {
    "site": "TCG Prices",
    "game": "cardfight-vanguard",
-   "tcgCards": 1519,
+   "tcgCards": 416,
    "ourCards": 27338,
    "missing": 0,
    "stale": 0,
@@ -371,8 +371,8 @@
   {
    "site": "TCG Prices",
    "game": "godzilla",
-   "tcgCards": 93,
-   "ourCards": 1035,
+   "tcgCards": 592,
+   "ourCards": 1228,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -392,48 +392,11 @@
    "site": "Cyberpunk Compare",
    "game": "cyberpunk",
    "tcgCards": 38,
-   "ourCards": 545,
-   "missing": 9,
+   "ourCards": 554,
+   "missing": 0,
    "stale": 0,
    "byFloor": 0,
-   "groups": [
-    {
-     "groupId": 24982,
-     "name": "Edgerunners: Burn Bright",
-     "released": "2027-06-30",
-     "tcg": 6,
-     "ours": 0,
-     "missing": [
-      739096,
-      739097,
-      739098,
-      739099,
-      739100,
-      739101
-     ]
-    },
-    {
-     "groupId": 24860,
-     "name": "Set 1 Promos",
-     "released": "2026-11-06",
-     "tcg": 10,
-     "ours": 8,
-     "missing": [
-      739093,
-      739094
-     ]
-    },
-    {
-     "groupId": 24883,
-     "name": "Edgerunner Open Season 1",
-     "released": "2026-09-04",
-     "tcg": 22,
-     "ours": 21,
-     "missing": [
-      739095
-     ]
-    }
-   ]
+   "groups": []
   },
   {
    "site": "TCG Prices",
@@ -448,7 +411,7 @@
   {
    "site": "TCG Prices",
    "game": "dragon-ball-super-masters",
-   "tcgCards": 1789,
+   "tcgCards": 1592,
    "ourCards": 11981,
    "missing": 0,
    "stale": 0,
@@ -458,7 +421,7 @@
   {
    "site": "TCG Prices",
    "game": "shadowverse-evolve",
-   "tcgCards": 593,
+   "tcgCards": 0,
    "ourCards": 8013,
    "missing": 0,
    "stale": 0,
