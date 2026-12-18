@@ -426,3 +426,13 @@ row claims no price: it is a search of Fetch's own catalogue for the card's name
 game Fetch lists (Fetch's game menu, read 17 Dec 2026); a game without one gets no row. The card page is one page for everyone,
 so `FetchSearchRow` is drawn only by a browser in an Australian or New Zealand time zone, under TCGplayer, labelled Ad. Clicks are
 buy_click network `fetchtcg`.
+
+## 2026-12-18: One card by its TCGplayer id for the browser extension (/api/open/item/<id>)
+
+Owner (18 Dec): the TCG Prices extension "should track anything tcg related, cards included". Its daily price file is sealed
+only and every game's cards would be over 100 MB, so the extension asks for ONE card by the TCGplayer product id in the
+TCGplayer page's own URL (exact id, never a title), only when that id is not a sealed product. The answer is the extension's
+item shape (`lib/extension-card.ts`): TCGplayer's market price of the card's cheapest priced printing, and the in-stock US
+store rows of that same printing from data/offers (the card page's rows), cheapest first, one per store, linked straight to
+the store (unpaid, nofollow on the extension's side). An open route like the others: GET only, CORS-open, CDN a day (an unknown
+id an hour). The id → set index is built once per instance from the games' search files.

@@ -35,7 +35,7 @@ test("headers: CORS-open GET, CDN-cached at least six hours, never indexed", () 
 
 test("every open route is GET-only, reads no request headers or cookies, and answers through openJson", () => {
   const routes = walk(join(ROOT, "src/app/api/open")).filter((f) => f.endsWith("route.ts"));
-  assert.equal(routes.length, 5);
+  assert.equal(routes.length, 6);
   for (const f of routes) {
     const t = readFileSync(f, "utf8");
     assert.match(t, /export (async )?function GET/, f);
@@ -49,4 +49,34 @@ test("a set's top cards: priced only, most valuable printing first, capped", () 
   const row = (id: number, p: Record<string, number>) => ({ id, s: `c-${id}`, n: `C${id}`, no: `${id}`, r: null, p } as never);
   const top = topOfSet([row(1, { Normal: 100 }), row(2, {}), row(3, { Normal: 50, Holofoil: 900 }), row(4, { Normal: 100 })], 2);
   assert.deepEqual(top.map((c) => c.id), [3, 1]);
+});
+
+test("extension card: priced printing, in-stock known stores only, cheapest first, straight store link", async () => {
+  const { extensionCard, basePrinting } = await import("../src/lib/extension-card");
+  assert.deepEqual(basePrinting({ Holofoil: 900, Normal: 120, Reverse: 0 } as never), ["Normal", 120]);
+  const game = { slug: "pokemon", name: "Pokémon", short: "Pokemon", category: 3, live: true } as never;
+  const set = { slug: "base-set", name: "Base Set", abbr: "BS", groupId: 604, released: null, cards: 102, indexed: 0 } as never;
+  const card = { id: 42382, s: "charizard-004-102", n: "Charizard", no: "004/102", r: "Holo Rare", p: { Holofoil: 99132 }, ix: 1, since: "2026-11-18" } as never;
+  const names = { a: { name: "Shop A", base: "https://a.example" }, b: { name: "Shop B", base: "https://b.example" } };
+  const rows = [
+    ["b", "Holofoil", 95000, 1, "char-b", "2026-12-17"],
+    ["a", "Holofoil", 97000, 1, "char-a", "2026-12-17"],
+    ["a", "Holofoil", 96000, 1, "char-a2", "2026-12-17"],
+    ["x", "Holofoil", 10000, 1, "unknown-store", "2026-12-17"],
+    ["b", "Holofoil", 90000, 0, "sold-out", "2026-12-17"],
+  ] as never;
+  const a = extensionCard(game, set, card, rows, names);
+  assert.equal(a.item.n, "Charizard (Holofoil)");
+  assert.equal(a.item.u, "/singles/pokemon/base-set/charizard-004-102");
+  assert.equal(a.item.m, 99132);
+  assert.deepEqual(a.item.p, { US: 95000 });
+  assert.equal(a.item.s, 2);
+  assert.equal(a.item.b?.US[0], "b");
+  assert.match(a.item.b!.US[1], /^https:\/\/b\.example\/products\/char-b\?utm_source=tcgprices\.app$/);
+  assert.deepEqual(a.item.r, { US: [["a", 96000]] });
+  assert.deepEqual(a.stores, { b: "Shop B", a: "Shop A" });
+  assert.equal(a.item.card, 1);
+  const none = extensionCard(game, set, card, [] as never, names);
+  assert.deepEqual(none.item.p, {});
+  assert.equal(none.item.b, undefined);
 });
