@@ -51,8 +51,8 @@ test("a set's top cards: priced only, most valuable printing first, capped", () 
   assert.deepEqual(top.map((c) => c.id), [3, 1]);
 });
 
-test("extension card: priced printing, in-stock known stores only, cheapest first, straight store link", async () => {
-  const { extensionCard, basePrinting } = await import("../src/lib/extension-card");
+test("extension cards: priced printing, in-stock known stores only, cheapest first, straight store link; buckets by id", async () => {
+  const { extensionCard, extensionBucket, basePrinting, bucketOf, CARD_BUCKETS } = await import("../src/lib/extension-card");
   assert.deepEqual(basePrinting({ Holofoil: 900, Normal: 120, Reverse: 0 } as never), ["Normal", 120]);
   const game = { slug: "pokemon", name: "Pokémon", short: "Pokemon", category: 3, live: true } as never;
   const set = { slug: "base-set", name: "Base Set", abbr: "BS", groupId: 604, released: null, cards: 102, indexed: 0 } as never;
@@ -64,19 +64,30 @@ test("extension card: priced printing, in-stock known stores only, cheapest firs
     ["a", "Holofoil", 96000, 1, "char-a2", "2026-12-17"],
     ["x", "Holofoil", 10000, 1, "unknown-store", "2026-12-17"],
     ["b", "Holofoil", 90000, 0, "sold-out", "2026-12-17"],
+    ["a", "1st Edition Holofoil", 80000, 1, "other-printing", "2026-12-17"],
   ] as never;
-  const a = extensionCard(game, set, card, rows, names);
-  assert.equal(a.item.n, "Charizard (Holofoil)");
-  assert.equal(a.item.u, "/singles/pokemon/base-set/charizard-004-102");
-  assert.equal(a.item.m, 99132);
-  assert.deepEqual(a.item.p, { US: 95000 });
-  assert.equal(a.item.s, 2);
-  assert.equal(a.item.b?.US[0], "b");
-  assert.match(a.item.b!.US[1], /^https:\/\/b\.example\/products\/char-b\?utm_source=tcgprices\.app$/);
-  assert.deepEqual(a.item.r, { US: [["a", 96000]] });
-  assert.deepEqual(a.stores, { b: "Shop B", a: "Shop A" });
-  assert.equal(a.item.card, 1);
-  const none = extensionCard(game, set, card, [] as never, names);
-  assert.deepEqual(none.item.p, {});
-  assert.equal(none.item.b, undefined);
+  const { item, stores } = extensionCard(game, set, card, rows, names);
+  assert.equal(item.n, "Charizard (Holofoil)");
+  assert.equal(item.u, "/singles/pokemon/base-set/charizard-004-102");
+  assert.equal(item.g, "pokemon");
+  assert.equal(item.m, 99132);
+  assert.deepEqual(item.p, { US: 95000 });
+  assert.equal(item.s, 2);
+  assert.equal(item.b?.US[0], "b");
+  assert.match(item.b!.US[1], /^https:\/\/b\.example\/products\/char-b\?utm_source=tcgprices\.app$/);
+  assert.deepEqual(item.r, { US: [["a", 96000]] });
+  assert.deepEqual(stores, { b: "Shop B", a: "Shop A" });
+  assert.equal(item.card, 1);
+  const none = extensionCard(game, set, card, [] as never, names).item;
+  assert.deepEqual(none.p, {});
+  assert.equal(none.b, undefined);
+
+  assert.equal(CARD_BUCKETS, 512);
+  const b = bucketOf(42382);
+  const unpriced = { ...(card as object), id: 42382 + CARD_BUCKETS, p: {} } as never;
+  const otherBucket = { ...(card as object), id: 42383 } as never;
+  const file = extensionBucket(b, [{ game, set, card, rows }, { game, set, card: unpriced, rows: [] as never }, { game, set, card: otherBucket, rows: [] as never }], names);
+  assert.deepEqual(Object.keys(file.items), ["42382"]);
+  assert.deepEqual(file.lines, { pokemon: { name: "Pokémon", ebay: "Pokemon" } });
+  assert.deepEqual(file.stores, { b: "Shop B", a: "Shop A" });
 });
