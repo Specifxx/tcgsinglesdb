@@ -1,4 +1,4 @@
-# Card coverage (release, 2026-12-18 02:47 UTC)
+# Card coverage (release, 2026-12-19 02:44 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,34 +6,34 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days | Left out by the US$1 floor |
 |---|---|---:|---:|---:|---:|---:|
-| TCG Prices | pokemon | 3239 | 28847 | 0 |  |  |
-| TCG Prices | magic | 20578 | 106744 | 0 |  |  |
-| MTG Compare | magic | 20578 | 106755 | 0 |  |  |
-| TCG Prices | yugioh | 677 | 46804 | 0 |  |  |
-| TCG Prices | one-piece | 1608 | 7609 | 0 |  |  |
-| OP Compare | one-piece | 1608 | 7618 | 0 |  |  |
+| TCG Prices | pokemon | 1451 | 28847 | 0 |  |  |
+| TCG Prices | magic | 21280 | 106744 | 0 |  |  |
+| MTG Compare | magic | 21280 | 106755 | 0 |  |  |
+| TCG Prices | yugioh | 581 | 46804 | 0 |  |  |
+| TCG Prices | one-piece | 1728 | 7649 | 0 |  |  |
+| OP Compare | one-piece | 1728 | 7658 | 0 |  |  |
 | TCG Prices | lorcana | 0 | 3801 | 0 |  |  |
-| Lorcana Compare | lorcana | 0 | 1655 | 0 |  |  |
+| Lorcana Compare | lorcana | 0 | 376 | 0 |  |  |
 | TCG Prices | riftbound | 36 | 1815 | 0 |  |  |
 | TCG Prices | pokemon-japan | 353 | 30676 | 0 |  |  |
 | TCG Prices | star-wars-unlimited | 6 | 9788 | 0 |  |  |
 | TCG Prices | gundam | 0 | 2035 | 0 |  |  |
-| Gundam Compare | gundam | 0 | 1246 | 0 |  |  |
-| TCG Prices | flesh-and-blood | 61 | 10467 | 0 |  |  |
-| TCG Prices | digimon | 462 | 9666 | 0 |  |  |
-| TCG Prices | dragon-ball-fusion-world | 483 | 4538 | 0 |  |  |
+| Gundam Compare | gundam | 0 | 138 | 0 |  |  |
+| TCG Prices | flesh-and-blood | 185 | 10470 | 0 |  |  |
+| TCG Prices | digimon | 308 | 9677 | 0 |  |  |
+| TCG Prices | dragon-ball-fusion-world | 285 | 4541 | 0 |  |  |
 | TCG Prices | union-arena | 486 | 7610 | 0 |  |  |
-| TCG Prices | weiss-schwarz | 631 | 32497 | 0 |  |  |
-| TCG Prices | cardfight-vanguard | 416 | 27338 | 0 |  |  |
+| TCG Prices | weiss-schwarz | 638 | 32504 | 0 |  |  |
+| TCG Prices | cardfight-vanguard | 1523 | 27342 | 0 |  |  |
 | TCG Prices | sorcery | 0 | 3124 | 0 |  |  |
 | TCG Prices | grand-archive | 646 | 6066 | 0 |  |  |
 | TCG Prices | hololive | 0 | 2286 | 0 |  |  |
 | TCG Prices | godzilla | 592 | 1228 | 0 |  |  |
-| TCG Prices | cyberpunk | 38 | 537 | 0 |  |  |
-| Cyberpunk Compare | cyberpunk | 38 | 554 | 0 |  |  |
+| TCG Prices | cyberpunk | 0 | 537 | 0 |  |  |
+| Cyberpunk Compare | cyberpunk | 0 | 17 | 0 |  |  |
 | TCG Prices | final-fantasy | 113 | 5747 | 0 |  |  |
 | TCG Prices | dragon-ball-super-masters | 1592 | 11981 | 0 |  |  |
-| TCG Prices | shadowverse-evolve | 0 | 8013 | 0 |  |  |
+| TCG Prices | shadowverse-evolve | 594 | 8014 | 0 |  |  |
 | TCG Prices | universus | 106 | 8557 | 0 |  |  |
 | TCG Prices | naruto | 0 | 3 | 0 |  |  |
 | TCG Prices | elestrals | 143 | 3316 | 0 |  |  |
