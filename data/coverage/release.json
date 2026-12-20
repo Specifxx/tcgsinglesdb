@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-19T02:44:00.483Z",
+ "generatedAt": "2026-12-20T02:26:45.697Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 1451,
+   "tcg": 1751,
    "ours": 28847
   },
   "magic": {
-   "tcg": 21280,
+   "tcg": 21484,
    "ours": 106744,
    "sister": {
     "site": "MTG Compare",
@@ -15,11 +15,11 @@
    }
   },
   "yugioh": {
-   "tcg": 581,
+   "tcg": 499,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 1728,
+   "tcg": 1551,
    "ours": 7649,
    "sister": {
     "site": "OP Compare",
@@ -27,8 +27,8 @@
    }
   },
   "lorcana": {
-   "tcg": 0,
-   "ours": 3801,
+   "tcg": 229,
+   "ours": 3802,
    "sister": {
     "site": "Lorcana Compare",
     "cards": 376
@@ -55,7 +55,7 @@
    }
   },
   "flesh-and-blood": {
-   "tcg": 185,
+   "tcg": 170,
    "ours": 10470
   },
   "digimon": {
@@ -67,7 +67,7 @@
    "ours": 4541
   },
   "union-arena": {
-   "tcg": 486,
+   "tcg": 363,
    "ours": 7610
   },
   "weiss-schwarz": {
@@ -75,7 +75,7 @@
    "ours": 32504
   },
   "cardfight-vanguard": {
-   "tcg": 1523,
+   "tcg": 416,
    "ours": 27342
   },
   "sorcery": {
@@ -91,7 +91,7 @@
    "ours": 2286
   },
   "godzilla": {
-   "tcg": 592,
+   "tcg": 286,
    "ours": 1228
   },
   "cyberpunk": {
@@ -151,7 +151,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 1451,
+   "tcgCards": 1751,
    "ourCards": 28847,
    "missing": 0,
    "stale": 0,
@@ -161,7 +161,7 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 21280,
+   "tcgCards": 21484,
    "ourCards": 106744,
    "missing": 0,
    "stale": 0,
@@ -171,7 +171,7 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 21280,
+   "tcgCards": 21484,
    "ourCards": 106755,
    "missing": 0,
    "stale": 0,
@@ -181,7 +181,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 581,
+   "tcgCards": 499,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -191,7 +191,7 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 1728,
+   "tcgCards": 1551,
    "ourCards": 7649,
    "missing": 0,
    "stale": 0,
@@ -201,7 +201,7 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 1728,
+   "tcgCards": 1551,
    "ourCards": 7658,
    "missing": 0,
    "stale": 0,
@@ -211,8 +211,8 @@
   {
    "site": "TCG Prices",
    "game": "lorcana",
-   "tcgCards": 0,
-   "ourCards": 3801,
+   "tcgCards": 229,
+   "ourCards": 3802,
    "missing": 0,
    "stale": 0,
    "byFloor": 0,
@@ -221,12 +221,82 @@
   {
    "site": "Lorcana Compare",
    "game": "lorcana",
-   "tcgCards": 0,
+   "tcgCards": 229,
    "ourCards": 376,
-   "missing": 0,
+   "missing": 169,
    "stale": 0,
-   "byFloor": 0,
-   "groups": []
+   "byFloor": 57,
+   "groups": [
+    {
+     "groupId": 23234,
+     "name": "Disney Lorcana Promo Cards",
+     "released": "2023-07-01",
+     "tcg": 229,
+     "ours": 3,
+     "missing": [
+      501773,
+      501777,
+      502012,
+      502013,
+      510149,
+      518411,
+      518412,
+      518413,
+      518895,
+      520857,
+      525093,
+      525095,
+      525096,
+      533447,
+      538247,
+      538249,
+      544498,
+      544501,
+      544502,
+      544503,
+      551693,
+      551695,
+      551699,
+      555689,
+      556435,
+      561210,
+      561999,
+      578236,
+      588076,
+      593834,
+      593837,
+      595438,
+      595439,
+      601112,
+      614149,
+      616373,
+      619355,
+      620274,
+      620276,
+      620277,
+      622945,
+      634260,
+      634261,
+      636354,
+      638040,
+      644838,
+      647091,
+      647598,
+      648264,
+      648265,
+      648450,
+      648600,
+      650177,
+      650187,
+      650189,
+      650195,
+      650204,
+      650207,
+      650208,
+      650209
+     ]
+    }
+   ]
   },
   {
    "site": "TCG Prices",
@@ -281,7 +351,7 @@
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 185,
+   "tcgCards": 170,
    "ourCards": 10470,
    "missing": 0,
    "stale": 0,
@@ -311,7 +381,7 @@
   {
    "site": "TCG Prices",
    "game": "union-arena",
-   "tcgCards": 486,
+   "tcgCards": 363,
    "ourCards": 7610,
    "missing": 0,
    "stale": 0,
@@ -331,7 +401,7 @@
   {
    "site": "TCG Prices",
    "game": "cardfight-vanguard",
-   "tcgCards": 1523,
+   "tcgCards": 416,
    "ourCards": 27342,
    "missing": 0,
    "stale": 0,
@@ -371,7 +441,7 @@
   {
    "site": "TCG Prices",
    "game": "godzilla",
-   "tcgCards": 592,
+   "tcgCards": 286,
    "ourCards": 1228,
    "missing": 0,
    "stale": 0,
