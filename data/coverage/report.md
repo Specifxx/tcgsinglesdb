@@ -1,4 +1,4 @@
-# Card coverage (full, 2026-12-14 11:02 UTC)
+# Card coverage (full, 2026-12-21 02:43 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -7,62 +7,122 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days | Left out by the US$1 floor |
 |---|---|---:|---:|---:|---:|---:|
 | TCG Prices | pokemon | 28847 | 28847 | 0 |  |  |
-| TCG Prices | magic | 106724 | 106724 | 0 |  |  |
-| MTG Compare | magic | 106724 | 106735 | 0 |  |  |
+| TCG Prices | magic | 106744 | 106744 | 0 |  |  |
+| MTG Compare | magic | 106744 | 106755 | 0 |  |  |
 | TCG Prices | yugioh | 46804 | 46804 | 0 |  |  |
-| TCG Prices | one-piece | 7601 | 7601 | 0 |  |  |
-| OP Compare | one-piece | 7601 | 7610 | 0 |  |  |
-| TCG Prices | lorcana | 3801 | 3801 | 0 |  |  |
-| Lorcana Compare | lorcana | 3801 | 1656 | 0 |  | 2352 |
-| TCG Prices | riftbound | 1814 | 1814 | 0 |  |  |
+| TCG Prices | one-piece | 7649 | 7649 | 0 |  |  |
+| OP Compare | one-piece | 7649 | 7658 | 0 |  |  |
+| TCG Prices | lorcana | 3802 | 3802 | 0 |  |  |
+| Lorcana Compare | lorcana | 3802 | 376 | 1284 |  | 2349 |
+| TCG Prices | riftbound | 1815 | 1815 | 0 |  |  |
 | TCG Prices | pokemon-japan | 30676 | 30676 | 0 |  |  |
 | TCG Prices | star-wars-unlimited | 9788 | 9788 | 0 |  |  |
-| TCG Prices | gundam | 2033 | 2033 | 0 |  |  |
-| Gundam Compare | gundam | 2033 | 1250 | 0 |  | 1052 |
-| TCG Prices | flesh-and-blood | 10467 | 10467 | 0 |  |  |
-| TCG Prices | digimon | 9647 | 9647 | 0 |  |  |
-| TCG Prices | dragon-ball-fusion-world | 4537 | 4537 | 0 |  |  |
-| TCG Prices | union-arena | 7591 | 7591 | 0 |  |  |
-| TCG Prices | weiss-schwarz | 32509 | 32509 | 0 |  |  |
-| TCG Prices | cardfight-vanguard | 27320 | 27320 | 0 |  |  |
+| TCG Prices | gundam | 2035 | 2035 | 0 |  |  |
+| Gundam Compare | gundam | 2035 | 138 | 971 |  | 1064 |
+| TCG Prices | flesh-and-blood | 10470 | 10470 | 0 |  |  |
+| TCG Prices | digimon | 9677 | 9677 | 0 |  |  |
+| TCG Prices | dragon-ball-fusion-world | 4541 | 4541 | 0 |  |  |
+| TCG Prices | union-arena | 7610 | 7610 | 0 |  |  |
+| TCG Prices | weiss-schwarz | 32504 | 32504 | 0 |  |  |
+| TCG Prices | cardfight-vanguard | 27342 | 27342 | 0 |  |  |
 | TCG Prices | sorcery | 3124 | 3124 | 0 |  |  |
 | TCG Prices | grand-archive | 6066 | 6066 | 0 |  |  |
 | TCG Prices | hololive | 2286 | 2286 | 0 |  |  |
-| TCG Prices | godzilla | 1035 | 1035 | 0 |  |  |
-| TCG Prices | cyberpunk | 528 | 528 | 0 |  |  |
-| Cyberpunk Compare | cyberpunk | 528 | 545 | 0 |  |  |
+| TCG Prices | godzilla | 1228 | 1228 | 0 |  |  |
+| TCG Prices | cyberpunk | 537 | 537 | 0 |  |  |
+| Cyberpunk Compare | cyberpunk | 537 | 17 | 537 |  |  |
 | TCG Prices | final-fantasy | 5747 | 5747 | 0 |  |  |
 | TCG Prices | dragon-ball-super-masters | 11981 | 11981 | 0 |  |  |
-| TCG Prices | shadowverse-evolve | 7985 | 7985 | 0 |  |  |
+| TCG Prices | shadowverse-evolve | 8014 | 8014 | 0 |  |  |
 | TCG Prices | universus | 8557 | 8557 | 0 |  |  |
 | TCG Prices | naruto | 3 | 3 | 0 |  |  |
-| TCG Prices | elestrals | 3308 | 3308 | 0 |  |  |
+| TCG Prices | elestrals | 3316 | 3316 | 0 |  |  |
 | TCG Prices | cookierun-braverse | 2287 | 2287 | 0 |  |  |
 | TCG Prices | palworld | 744 | 744 | 0 |  |  |
 | TCG Prices | wixoss | 4448 | 4448 | 0 |  |  |
 | TCG Prices | battle-spirits-saga | 1842 | 1842 | 0 |  |  |
 | TCG Prices | alpha-clash | 2296 | 2296 | 0 |  |  |
 
+### Lorcana Compare / lorcana: 1284 missing
+
+- Wilds Unknown (2026-05-08): 10 of 267; e.g. 678236, 678237, 678238, 690203, 690204, 690205
+- Attack of the Vine! (2026-07-17): 10 of 261; e.g. 690201, 702650, 702652, 702656, 702659, 702661
+- Winterspell (2026-02-13): 20 of 266; e.g. 658220, 658221, 668576, 668577, 672431, 672433
+- Fabled (2025-08-29): 10 of 253; e.g. 647652, 647656, 647657, 647659, 647660, 647663
+- Whispers in the Well (2025-11-07): 0 of 242; e.g. 653915, 653916, 657885, 657886, 657887, 657888
+- Hyperia City (2026-10-16): 12 of 254; e.g. 722351, 722352, 722353, 722354, 722355, 722356
+- Into the Inklands (2024-02-23): 0 of 228; e.g. 531822, 532521, 532660, 534601, 536118, 536272
+- Reign of Jafar (2025-05-30): 43 of 270; e.g. 630060, 630061, 630062, 631331, 631334, 631340
+- Disney Lorcana Promo Cards (2023-07-01): 3 of 229; e.g. 501773, 501777, 502012, 502013, 510149, 518411
+- Ursula's Return (2024-05-17): 10 of 232; e.g. 543902, 543903, 543908, 543909, 543912, 546891
+- Shimmering Skies (2024-08-09): 0 of 222; e.g. 555261, 555272, 559156, 559158, 559668, 559669
+- Azurite Sea (2024-11-15): 10 of 232; e.g. 578165, 578174, 579933, 588070, 588071, 588084
+- Archazia's Island (2025-03-07): 23 of 245; e.g. 618127, 618128, 618162, 618174, 618175, 618202
+- The First Chapter (2023-08-18): 5 of 223; e.g. 488097, 492126, 492369, 492705, 492706, 492707
+- Rise of the Floodborn (2023-11-17): 5 of 223; e.g. 516327, 516384, 516391, 516417, 517595, 520858
+- Illumineer's Quest: The Great Hunny Rescue (2026-10-02): 1 of 44; e.g. 709862, 709870, 709874, 709875, 709896, 721876
+- Illumineer's Quest: Palace Heist (2025-06-06): 4 of 43; e.g. 634262, 634263, 634264, 634265, 634297
+- Illumineer's Quest: Deep Trouble (2024-05-17): 3 of 39; e.g. 544485, 544487, 544492, 544494, 552746, 552757
+- D23 Promos (2022-09-11): 0 of 23; e.g. 454231, 454233, 454245, 559532, 559533, 559534
+- Disney100 Promos (2023-12-01): 0 of 6; e.g. 516448, 516452, 516454, 516456, 516459, 516460
+
+### Gundam Compare / gundam: 971 missing
+
+- Gundam Promotional Cards (2025-03-01): 0 of 216; e.g. 643461, 643464, 643465, 646525, 646528, 646529
+- Freedom Ascension (2026-07-24): 0 of 195; e.g. 705538, 705553, 705569, 705585, 705586, 705602
+- Steel Requiem (2026-01-30): 0 of 194; e.g. 670488, 670489, 670497, 670506, 670513, 670514
+- Phantom Aria (2026-04-24): 0 of 190; e.g. 684548, 689647, 689677, 689693, 689708, 689710
+- Dual Impact (2025-10-24): 0 of 186; e.g. 655155, 655173, 659247, 659248, 659249, 659252
+- Newtype Rising (2025-07-25): 0 of 181; e.g. 643150, 643151, 643152, 643155, 643172, 643173
+- Stardust Trails (2026-10-30): 0 of 181; e.g. 724322, 724323, 724324, 724325, 724326, 724327
+- Eternal Nexus (2026-06-26): 0 of 107; e.g. 700949, 700950, 700962, 702815, 702816, 702817
+- Edition Beta (2025-02-06): 0 of 79; e.g. 616528, 616531, 616535, 616603, 616604, 616605
+- Deck Build Box Freedom Ascension (2026-07-24): 0 of 48; e.g. 705685, 705688, 705699, 705706
+- Starter Deck 09: Destiny Ignition (2026-03-27): 0 of 39; e.g. 684000, 684001, 684003, 684008, 684009, 684020
+- Starter Deck 10: Generation Pulse (2026-06-26): 0 of 35; e.g. 701016, 701021, 702832, 702833, 702834, 702835
+- Starter Deck 01: Heroic Beginnings (2025-07-11): 0 of 32; e.g. 641436, 641449, 641452, 641453, 641454, 641455
+- Starter Deck 02: Wings of Advance (2025-07-11): 0 of 32; e.g. 641483, 641484, 641485, 641486, 641487, 641488
+- Starter Deck 03: Zeon's Rush (2025-07-11): 0 of 32; e.g. 641505, 641507, 641512, 641516, 641517, 641518
+- Starter Deck 04: SEED Strike (2025-07-11): 0 of 32; e.g. 641532, 641537, 641543, 641548, 641549, 641551
+- Starter Deck 05: Iron Bloom (2025-09-26): 0 of 32; e.g. 652658, 653636, 653637, 653638, 653639, 653640
+- Starter Deck 06: Clan Unity (2025-10-24): 0 of 32; e.g. 659091, 659092, 659094, 659096, 659098, 659099
+- Starter Deck 07: Celestial Drive (2026-01-16): 0 of 32; e.g. 671985, 671986, 671987, 671988, 671989, 671990
+- Starter Deck 08: Flash of Radiance (2026-01-16): 0 of 32; e.g. 671968, 671969, 671970, 671971, 671972, 671973
+- Starter Deck 11: Aquatic Assault (2026-09-25): 0 of 32; e.g. 716364, 716365, 716366, 716367, 716368, 716369
+- Starter Deck 12: Raging Onslaught (2026-09-25): 0 of 32; e.g. 716380, 716381, 716382, 716383, 716384, 716385
+- Starter Deck 13: Silent Barrage (2026-09-25): 0 of 32; e.g. 716396, 716397, 716398, 716399, 716400, 716401
+- Starter Deck 14: Heavy Dominion (2026-09-25): 0 of 32; e.g. 716412, 716413, 716414, 716415, 716416, 716417
+
+### Cyberpunk Compare / cyberpunk: 537 missing
+
+- Welcome to Night City - Beta (2026-09-10): 0 of 172; e.g. 714162, 714163, 714164, 714165, 714166, 714167
+- Welcome to Night City - Retail (2026-11-06): 0 of 172; e.g. 715005, 715006, 715007, 715008, 715009, 715010
+- Night City Brawl Season 1 (2026-09-11): 0 of 36; e.g. 719684, 719685, 719686, 719687, 719688, 719689
+- Edgerunner Open Season 1 (2026-09-04): 0 of 22; e.g. 718538, 718539, 718540, 718541, 718542, 718543
+- Embracing Power - Beta Starter Deck (2026-09-10): 0 of 20; e.g. 714119, 714120, 714121, 714122, 714123, 714124
+- The Heist - Beta Starter Deck (2026-09-10): 0 of 20; e.g. 714140, 714141, 714142, 714143, 714144, 714145
+- Embracing Power - Retail Starter Deck (2026-11-06): 0 of 20; e.g. 715219, 715220, 715221, 715222, 715223, 715224
+- The Heist - Retail Starter Deck (2026-11-06): 0 of 20; e.g. 715265, 715266, 715267, 715268, 715269, 715270
+- Pre-Release Beta (2026-09-10): 0 of 11; e.g. 717125, 717126, 717127, 717231, 717232, 717233
+- Pre-Release Retail (2026-11-01): 0 of 11; e.g. 725838, 729984, 729985, 729986, 729987, 729988
+- Set 1 Promos (2026-11-06): 0 of 10; e.g. 715247, 715251, 715255, 719653, 733735, 733736
+- Box Toppers - Beta (2026-09-10): 0 of 6; e.g. 715166, 715170, 715174, 715179, 715181, 715185
+- Box Toppers - Retail (2026-11-06): 0 of 6; e.g. 715194, 715195, 715196, 715197, 715198, 715199
+- Edgerunners: Burn Bright (2027-06-30): 0 of 6; e.g. 739096, 739097, 739098, 739099, 739100, 739101
+- Judge Promos (2026-11-01): 0 of 5; e.g. 729980, 729981, 729982, 733738, 735296
+
 ## Against independent card databases
 
 | Source | Game | Set | Code | Released | Listed | Ours | Note |
 |---|---|---|---|---|---:|---:|---|
-| pokemontcg.io | pokemon | Sun & Moon | SUM | 2017-02-03 | 173 | 0 | no TCGplayer group matched by code or name (Sun & Moon) |
-| pokemontcg.io | pokemon | McDonald's Collection 2021 | mcd21 | 2021-02-09 | 25 | 0 | no TCGplayer group matched by code or name (Other) |
-| pokemontcg.io | pokemon | Best of Game | BP | 2002-12-01 | 9 | 0 | no TCGplayer group matched by code or name (Other) |
-| pokemontcg.io | pokemon | Pokémon Futsal Collection | FUT20 | 2020-09-11 | 5 | 0 | no TCGplayer group matched by code or name (Other) |
-| pokemontcg.io | pokemon | EX Trainer Kit Latias | tk1a | 2004-06-01 | 10 | 0 | no TCGplayer group matched by code or name (EX) |
-| pokemontcg.io | pokemon | EX Trainer Kit Latios | tk1b | 2004-06-01 | 10 | 0 | no TCGplayer group matched by code or name (EX) |
-| pokemontcg.io | pokemon | EX Trainer Kit 2 Plusle | tk2a | 2006-03-01 | 12 | 0 | no TCGplayer group matched by code or name (EX) |
-| pokemontcg.io | pokemon | EX Trainer Kit 2 Minun | tk2b | 2006-03-01 | 12 | 0 | no TCGplayer group matched by code or name (EX) |
-| Scryfall | magic | Wizards Play Network 2027 | PW27 | 2027-01-01 | 4 | 0 | 0 with a TCGplayer id we lack; 4 not sold on TCGplayer |
 | Scryfall | magic | MagicFest 2027 | PF27 | 2027-01-01 | 2 | 0 | 0 with a TCGplayer id we lack; 2 not sold on TCGplayer |
+| Scryfall | magic | Wizards Play Network 2027 | PW27 | 2027-01-01 | 4 | 0 | 0 with a TCGplayer id we lack; 4 not sold on TCGplayer |
 | Scryfall | magic | Prismatic Pride | PUNK | 2026-11-13 | 20 | 0 | 0 with a TCGplayer id we lack; 20 not sold on TCGplayer |
 | Scryfall | magic | Year of the Horse 2026 | PL26 | 2026-02-17 | 5 | 4 | 1 with a TCGplayer id we lack (2 Treasure [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
-| Scryfall | magic | Wizards Play Network 2026 | PW26 | 2026-01-01 | 25 | 19 | 0 with a TCGplayer id we lack; 6 not sold on TCGplayer |
 | Scryfall | magic | MagicFest 2026 | PF26 | 2026-01-01 | 19 | 14 | 0 with a TCGplayer id we lack; 5 not sold on TCGplayer |
+| Scryfall | magic | Wizards Play Network 2026 | PW26 | 2026-01-01 | 25 | 19 | 0 with a TCGplayer id we lack; 6 not sold on TCGplayer |
 | Scryfall | magic | Marvel Legends Series Inserts | LMAR | 2025-09-30 | 8 | 7 | 0 with a TCGplayer id we lack; 1 not sold on TCGplayer |
-| Scryfall | magic | 2023 Heroes of the Realm | PH23 | 2025-08-24 | 2 | 0 | 0 with a TCGplayer id we lack; 2 not sold on TCGplayer |
+| Scryfall | magic | 2023 Heroes of the Realm | PH23 | 2025-08-24 | 3 | 0 | 0 with a TCGplayer id we lack; 3 not sold on TCGplayer |
 | Scryfall | magic | Year of the Snake 2025 | PL25 | 2025-02-14 | 6 | 5 | 1 with a TCGplayer id we lack (2 Snake [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
 | Scryfall | magic | Spotlight Series | PSPL | 2025-01-03 | 15 | 12 | 0 with a TCGplayer id we lack; 3 not sold on TCGplayer |
 | Scryfall | magic | Love Your LGS 2024 | PLG24 | 2024-08-06 | 7 | 5 | 0 with a TCGplayer id we lack; 2 not sold on TCGplayer |
@@ -74,6 +134,8 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 | Scryfall | magic | Year of the Rabbit 2023 | PL23 | 2023-02-10 | 6 | 5 | 1 with a TCGplayer id we lack (2 Food [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
 | Scryfall | magic | The Brothers' War Promos | PBRO | 2022-11-18 | 171 | 166 | 0 with a TCGplayer id we lack; 5 not sold on TCGplayer |
 | Scryfall | magic | Unfinity Sticker Sheets | SUNF | 2022-10-07 | 48 | 0 | 48 with a TCGplayer id we lack (23 Ancestral Hot Dog Minotaur [not in TCGplayer's catalogue]; 7 Carnival Elephant Meteor [not in TCGplayer's catalogue]; 15 Contortionist Otter Storm [not in TCGplayer's catalogue]; 28 Cool Fluffy Loxodon [not in TCGplayer's catalogue]; 22 Cursed Firebreathing Yogurt [not in TCGplayer's catalogue]; 14 Deep-Fried Plague Myr [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
+| Scryfall | magic | 2021 Heroes of the Realm | PH21 | 2022-08-01 | 4 | 0 | 0 with a TCGplayer id we lack; 4 not sold on TCGplayer |
+| Scryfall | magic | Store Championships | SCH | 2022-07-09 | 56 | 53 | 0 with a TCGplayer id we lack; 3 not sold on TCGplayer |
 | Scryfall | magic | Streets of New Capenna Southeast Asia Tokens | PTSNC | 2022-04-30 | 6 | 0 | 0 with a TCGplayer id we lack; 6 not sold on TCGplayer |
 | Scryfall | magic | Challenger Decks 2022 | Q07 | 2022-04-01 | 1 | 0 | 0 with a TCGplayer id we lack; 1 not sold on TCGplayer |
 | Scryfall | magic | 2020 Heroes of the Realm | PH20 | 2021-08-01 | 3 | 0 | 0 with a TCGplayer id we lack; 3 not sold on TCGplayer |
@@ -82,20 +144,26 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 | Scryfall | magic | Lunar New Year 2018 | PLNY | 2018-02-16 | 1 | 0 | 1 with a TCGplayer id we lack (1 Treasure [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
 | Scryfall | magic | Friday Night Magic 2018 | F18 | 2017-12-27 | 3 | 0 | 3 with a TCGplayer id we lack (2 City's Blessing // Elemental [not in TCGplayer's catalogue]; 3 Illusion // Saproling [not in TCGplayer's catalogue]; 1 Merfolk // Treasure [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
 | Scryfall | magic | HasCon 2017 | H17 | 2017-09-20 | 4 | 3 | 1 with a TCGplayer id we lack (4 Dragon [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
+| Scryfall | magic | Friday Night Magic 2017 | F17 | 2017-01-01 | 12 | 9 | 3 with a TCGplayer id we lack (11 Dinosaur // Treasure [not in TCGplayer's catalogue]; 12 Pirate // Treasure [not in TCGplayer's catalogue]; 10 Vampire // Treasure [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
 | Scryfall | magic | Eldritch Moon Promos | PEMN | 2016-07-22 | 77 | 74 | 1 with a TCGplayer id we lack (1Z Zombie // Zombie [not in TCGplayer's catalogue]); 2 not sold on TCGplayer |
 | Scryfall | magic | Friday Night Magic 2012 | F12 | 2012-01-01 | 13 | 12 | 1 with a TCGplayer id we lack (1a Human // Wolf [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
+| Scryfall | magic | Archenemy Schemes | OARC | 2010-06-18 | 45 | 44 | 1 with a TCGplayer id we lack (8★ A Display of My Dark Power [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
+| Scryfall | magic | Rise of the Eldrazi Promos | PROE | 2010-04-23 | 4 | 3 | 0 with a TCGplayer id we lack; 1 not sold on TCGplayer |
 | Scryfall | magic | Worldwake Promos | PWWK | 2010-02-05 | 6 | 5 | 0 with a TCGplayer id we lack; 1 not sold on TCGplayer |
 | Scryfall | magic | URL/Convention Promos | PURL | 2009-02-08 | 18 | 16 | 0 with a TCGplayer id we lack; 2 not sold on TCGplayer |
 | Scryfall | magic | Magic Player Rewards 2009 | P09 | 2009-01-01 | 13 | 12 | 0 with a TCGplayer id we lack; 1 not sold on TCGplayer |
+| Scryfall | magic | Magic Premiere Shop 2008 | PMPS08 | 2008-01-01 | 6 | 5 | 0 with a TCGplayer id we lack; 1 not sold on TCGplayer |
 | Scryfall | magic | Tenth Edition | 10E | 2007-07-13 | 510 | 508 | 0 with a TCGplayer id we lack; 2 not sold on TCGplayer |
-| Scryfall | magic | Happy Holidays | HHO | 2006-12-31 | 23 | 21 | 0 with a TCGplayer id we lack; 2 not sold on TCGplayer |
+| Scryfall | magic | Happy Holidays | HHO | 2006-12-31 | 25 | 21 | 0 with a TCGplayer id we lack; 4 not sold on TCGplayer |
 | Scryfall | magic | Coldsnap Promos | PCSP | 2006-07-21 | 2 | 1 | 1 with a TCGplayer id we lack (1 Marit Lage [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
 | Scryfall | magic | Hachette UK | PHUK | 2006-01-01 | 60 | 0 | 0 with a TCGplayer id we lack; 60 not sold on TCGplayer |
 | Scryfall | magic | DCI Promos | DCI | 2006-01-01 | 80 | 79 | 0 with a TCGplayer id we lack; 1 not sold on TCGplayer |
+| Scryfall | magic | Ninth Edition | 9ED | 2005-07-29 | 710 | 709 | 0 with a TCGplayer id we lack; 1 not sold on TCGplayer |
 | Scryfall | magic | Magic Player Rewards 2004 | P04 | 2004-01-01 | 6 | 1 | 5 with a TCGplayer id we lack (2 Angel [not in TCGplayer's catalogue]; 5 Beast [not in TCGplayer's catalogue]; 4 Myr [not in TCGplayer's catalogue]; 3 Pentavite [not in TCGplayer's catalogue]; 6 Spirit [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
 | Scryfall | magic | Eighth Edition | 8ED | 2003-07-28 | 711 | 707 | 0 with a TCGplayer id we lack; 4 not sold on TCGplayer |
 | Scryfall | magic | Japan Junior Tournament | PJJT | 2003-01-01 | 12 | 11 | 0 with a TCGplayer id we lack; 1 not sold on TCGplayer |
 | Scryfall | magic | Magic Player Rewards 2003 | P03 | 2003-01-01 | 7 | 1 | 6 with a TCGplayer id we lack (4 Bear [not in TCGplayer's catalogue]; 6 Demon [not in TCGplayer's catalogue]; 5 Goblin [not in TCGplayer's catalogue]; 2 Insect [not in TCGplayer's catalogue]; 7 Rukh [not in TCGplayer's catalogue]; 3 Sliver [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
+| Scryfall | magic | Torment Promos | PTOR | 2002-02-04 | 3 | 1 | 0 with a TCGplayer id we lack; 2 not sold on TCGplayer |
 | Scryfall | magic | Magic Player Rewards 2002 | PR2 | 2002-01-01 | 6 | 0 | 6 with a TCGplayer id we lack (7 Dragon [not in TCGplayer's catalogue]; 5 Elephant [not in TCGplayer's catalogue]; 8 Soldier [not in TCGplayer's catalogue]; 3 Squirrel [not in TCGplayer's catalogue]; 6 Wurm [not in TCGplayer's catalogue]; 4 Zombie [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
 | Scryfall | magic | Seventh Edition | 7ED | 2001-04-11 | 708 | 700 | 0 with a TCGplayer id we lack; 8 not sold on TCGplayer |
 | Scryfall | magic | Magic Player Rewards 2001 | MPR | 2001-01-01 | 8 | 1 | 7 with a TCGplayer id we lack (7 Bear [not in TCGplayer's catalogue]; 8 Beast [not in TCGplayer's catalogue]; 4 Bird [not in TCGplayer's catalogue]; 3 Elephant [not in TCGplayer's catalogue]; 6 Goblin Soldier [not in TCGplayer's catalogue]; 2 Saproling [not in TCGplayer's catalogue]); 0 not sold on TCGplayer |
@@ -185,25 +253,6 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 ## Could not read
 
-- Scryfall MB2: https://api.scryfall.com/cards/search?q=e%3Amb2&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PCBB: https://api.scryfall.com/cards/search?q=e%3Apcbb&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PH21: https://api.scryfall.com/cards/search?q=e%3Aph21&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall SCH: https://api.scryfall.com/cards/search?q=e%3Asch&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PPP1: https://api.scryfall.com/cards/search?q=e%3Appp1&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PMH1: https://api.scryfall.com/cards/search?q=e%3Apmh1&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall F17: https://api.scryfall.com/cards/search?q=e%3Af17&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall OPCA: https://api.scryfall.com/cards/search?q=e%3Aopca&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PTHS: https://api.scryfall.com/cards/search?q=e%3Apths&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PM14: https://api.scryfall.com/cards/search?q=e%3Apm14&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall OARC: https://api.scryfall.com/cards/search?q=e%3Aoarc&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PROE: https://api.scryfall.com/cards/search?q=e%3Aproe&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PMOR: https://api.scryfall.com/cards/search?q=e%3Apmor&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PMPS08: https://api.scryfall.com/cards/search?q=e%3Apmps08&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall 9ED: https://api.scryfall.com/cards/search?q=e%3A9ed&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PSOK: https://api.scryfall.com/cards/search?q=e%3Apsok&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PJUD: https://api.scryfall.com/cards/search?q=e%3Apjud&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PTOR: https://api.scryfall.com/cards/search?q=e%3Aptor&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PWOR: https://api.scryfall.com/cards/search?q=e%3Apwor&unique=prints&include_extras=true&include_variations=true: HTTP 429
-- Scryfall PUDS: https://api.scryfall.com/cards/search?q=e%3Apuds&unique=prints&include_extras=true&include_variations=true: HTTP 429
+- Pokémon independent list: https://api.pokemontcg.io/v2/sets?pageSize=250: HTTP 500
 - OPTCG API https://optcgapi.com/api/allPromoCards/: https://optcgapi.com/api/allPromoCards/: HTTP 404
 
