@@ -10,7 +10,7 @@
    "disney-lorcana",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:01:21.195Z"
+  "probedAt": "2026-12-21T19:24:56.425Z"
  },
  {
   "key": "1stcapitalgaming",
@@ -20,7 +20,7 @@
   "handles": [
    "singles-magic-the-gathering"
   ],
-  "probedAt": "2026-12-15T07:01:24.704Z"
+  "probedAt": "2026-12-21T19:24:59.851Z"
  },
  {
   "key": "accidentallycoolgames",
@@ -35,7 +35,7 @@
    "mtg-singles-rare-cards",
    "mtg-singles-mythic-rare-cards"
   ],
-  "probedAt": "2026-12-15T07:01:23.537Z"
+  "probedAt": "2026-12-21T19:24:58.768Z"
  },
  {
   "key": "ajtradingbros",
@@ -47,7 +47,7 @@
    "mtg-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:01:23.569Z"
+  "probedAt": "2026-12-21T19:24:58.782Z"
  },
  {
   "key": "alchemistsrefuge",
@@ -62,7 +62,7 @@
    "final-fantasy-fin-1",
    "foundations-singles-fdn"
   ],
-  "probedAt": "2026-12-15T07:01:29.244Z"
+  "probedAt": "2026-12-21T19:25:04.317Z"
  },
  {
   "key": "allaccesscardshop",
@@ -77,7 +77,7 @@
    "yu-gi-oh-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:01:25.920Z"
+  "probedAt": "2026-12-21T19:25:01.351Z"
  },
  {
   "key": "alohacardshop",
@@ -90,7 +90,7 @@
    "one-piece-raw",
    "lorcana-raw"
   ],
-  "probedAt": "2026-12-15T07:01:27.841Z"
+  "probedAt": "2026-12-21T19:25:04.807Z"
  },
  {
   "key": "animeimports",
@@ -105,7 +105,7 @@
    "pokemon-singles-all",
    "pokemon-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:01:29.675Z"
+  "probedAt": "2026-12-21T19:25:04.800Z"
  },
  {
   "key": "asgardkeep",
@@ -120,7 +120,7 @@
    "secret-lair-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:01:32.178Z"
+  "probedAt": "2026-12-21T19:25:07.745Z"
  },
  {
   "key": "astralgamesonline",
@@ -130,7 +130,7 @@
   "handles": [
    "mtg-singles"
   ],
-  "probedAt": "2026-12-15T07:01:33.317Z"
+  "probedAt": "2026-12-21T19:25:09.683Z"
  },
  {
   "key": "atlantiscomics",
@@ -145,7 +145,7 @@
    "mtg-x-avatar-the-last-airbender-singles",
    "one-piece-tcg-singles"
   ],
-  "probedAt": "2026-12-15T07:01:36.229Z"
+  "probedAt": "2026-12-21T19:25:11.860Z"
  },
  {
   "key": "atomilicollectables",
@@ -155,7 +155,7 @@
   "handles": [
    "cat-singles"
   ],
-  "probedAt": "2026-12-15T07:01:36.679Z"
+  "probedAt": "2026-12-21T19:25:10.114Z"
  },
  {
   "key": "awesomeccg",
@@ -165,7 +165,7 @@
   "handles": [
    "tcg-singles-in-store"
   ],
-  "probedAt": "2026-12-15T07:01:35.658Z"
+  "probedAt": "2026-12-21T19:25:11.882Z"
  },
  {
   "key": "balancegamingfl",
@@ -180,7 +180,7 @@
    "mtg-edge-of-eternities-singles",
    "mtg-spider-man-singles"
   ],
-  "probedAt": "2026-12-15T07:01:36.744Z"
+  "probedAt": "2026-12-21T19:25:12.005Z"
  },
  {
   "key": "bardsandcards",
@@ -195,7 +195,7 @@
    "commander-masters-singles",
    "march-of-the-machine-singles"
   ],
-  "probedAt": "2026-12-15T07:01:39.114Z"
+  "probedAt": "2026-12-21T19:25:14.430Z"
  },
  {
   "key": "baxtersrealm",
@@ -210,7 +210,7 @@
    "flesh-and-blood-singles-all",
    "yugioh-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:01:40.509Z"
+  "probedAt": "2026-12-21T19:25:15.610Z"
  },
  {
   "key": "bentonville",
@@ -221,7 +221,7 @@
    "pokemon-singles",
    "pokemon-singles-in-stock"
   ],
-  "probedAt": "2026-12-15T07:01:40.488Z"
+  "probedAt": "2026-12-21T19:25:15.082Z"
  },
  {
   "key": "blackvaultgaming",
@@ -236,7 +236,7 @@
    "one-piece-tcg-singles",
    "gundam-card-game-singles"
   ],
-  "probedAt": "2026-12-15T07:01:45.353Z"
+  "probedAt": "2026-12-21T19:25:19.306Z"
  },
  {
   "key": "bluejayscauldron",
@@ -244,14 +244,14 @@
   "base": "https://bluejayscauldron.com",
   "market": "US",
   "handles": [
-   "mtg-singles",
    "pokemon-singles",
+   "mtg-singles",
    "one-piece-singles",
    "my-little-pony-singles",
    "lorcana-singles",
    "dragon-ball-super-singles"
   ],
-  "probedAt": "2026-12-15T07:01:43.416Z"
+  "probedAt": "2026-12-21T19:25:17.912Z"
  },
  {
   "key": "boardwipe",
@@ -266,7 +266,7 @@
    "mtg-8",
    "yugioh-singles"
   ],
-  "probedAt": "2026-12-15T07:01:47.866Z"
+  "probedAt": "2026-12-21T19:25:21.815Z"
  },
  {
   "key": "brickandboardgames",
@@ -277,7 +277,7 @@
    "magic-the-gathering-singles",
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:01:50.667Z"
+  "probedAt": "2026-12-21T19:25:25.760Z"
  },
  {
   "key": "bricksandheroes",
@@ -292,7 +292,7 @@
    "mtg-singles-instock",
    "pokemon-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:01:52.592Z"
+  "probedAt": "2026-12-21T19:25:26.797Z"
  },
  {
   "key": "burbankcards",
@@ -305,7 +305,7 @@
    "all-sports-singles",
    "boxing"
   ],
-  "probedAt": "2026-12-15T07:01:57.182Z"
+  "probedAt": "2026-12-21T19:25:32.059Z"
  },
  {
   "key": "bytheboardgames",
@@ -315,7 +315,7 @@
   "handles": [
    "paint-singles"
   ],
-  "probedAt": "2026-12-15T07:01:53.078Z"
+  "probedAt": "2026-12-21T19:25:28.082Z"
  },
  {
   "key": "capefearcollectibles",
@@ -330,7 +330,7 @@
    "star-wars-unlimited-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:01:56.173Z"
+  "probedAt": "2026-12-21T19:25:31.241Z"
  },
  {
   "key": "cardandcollectibleguys",
@@ -342,7 +342,7 @@
    "sword-shield-single-cards",
    "trading-card-game-singles"
   ],
-  "probedAt": "2026-12-15T07:01:57.479Z"
+  "probedAt": "2026-12-21T19:25:31.751Z"
  },
  {
   "key": "cardboardanddie",
@@ -357,7 +357,7 @@
    "one-piece-singles-in-stock",
    "star-wars-singles-in-stock"
   ],
-  "probedAt": "2026-12-15T07:01:57.714Z"
+  "probedAt": "2026-12-21T19:25:32.747Z"
  },
  {
   "key": "cardboardfiat",
@@ -367,7 +367,7 @@
   "handles": [
    "wixoss-card-singles"
   ],
-  "probedAt": "2026-12-15T07:01:58.735Z"
+  "probedAt": "2026-12-21T19:25:33.768Z"
  },
  {
   "key": "cardboyz",
@@ -382,7 +382,7 @@
    "all-sports-singles",
    "leaf-singles"
   ],
-  "probedAt": "2026-12-15T07:01:59.549Z"
+  "probedAt": "2026-12-21T19:25:34.247Z"
  },
  {
   "key": "cardcavern",
@@ -397,7 +397,7 @@
    "all-final-fantasy-singles-in-stock",
    "singles-between-5-and-10"
   ],
-  "probedAt": "2026-12-15T07:02:01.072Z"
+  "probedAt": "2026-12-21T19:25:35.567Z"
  },
  {
   "key": "cardfathertcg",
@@ -412,7 +412,7 @@
    "dragon-ball-z-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:02:02.003Z"
+  "probedAt": "2026-12-21T19:25:36.631Z"
  },
  {
   "key": "cardhavengames",
@@ -427,7 +427,7 @@
    "pokemon-singles",
    "flesh-and-blood-singles"
   ],
-  "probedAt": "2026-12-15T07:02:03.478Z"
+  "probedAt": "2026-12-21T19:25:37.981Z"
  },
  {
   "key": "cardmonstergames",
@@ -438,7 +438,7 @@
    "magic-singles",
    "only-fails-singles"
   ],
-  "probedAt": "2026-12-15T07:02:04.326Z"
+  "probedAt": "2026-12-21T19:25:38.525Z"
  },
  {
   "key": "cardpopusa",
@@ -448,7 +448,7 @@
   "handles": [
    "single-pack"
   ],
-  "probedAt": "2026-12-15T07:02:05.974Z"
+  "probedAt": "2026-12-21T19:25:40.151Z"
  },
  {
   "key": "cardshopnear",
@@ -461,24 +461,9 @@
    "mtg-singles",
    "pokemon-singles-1",
    "basketball-singles",
-   "football-singles"
+   "baseball-single"
   ],
-  "probedAt": "2026-12-15T07:02:06.873Z"
- },
- {
-  "key": "cardsnmo",
-  "name": "Cards N MO",
-  "base": "https://cardsnmo.com",
-  "market": "US",
-  "handles": [
-   "singles",
-   "magic-the-gathering-singles",
-   "flesh-and-blood-singles",
-   "riftbound-singles",
-   "pokemon-singles",
-   "cyberpunk-singles"
-  ],
-  "probedAt": "2026-12-15T07:02:08.388Z"
+  "probedAt": "2026-12-21T19:25:40.926Z"
  },
  {
   "key": "cashcardsunlimited",
@@ -493,7 +478,7 @@
    "one-piece-singles-1",
    "singles"
   ],
-  "probedAt": "2026-12-15T07:02:09.286Z"
+  "probedAt": "2026-12-21T19:25:43.658Z"
  },
  {
   "key": "castlegameshoppe",
@@ -508,7 +493,7 @@
    "one-piece-starter-decks-copy",
    "riftbound-single"
   ],
-  "probedAt": "2026-12-15T07:02:10.833Z"
+  "probedAt": "2026-12-21T19:25:44.994Z"
  },
  {
   "key": "championcardcollector",
@@ -519,7 +504,7 @@
    "magic-the-gathering-singles",
    "edge-of-eternities-singles"
   ],
-  "probedAt": "2026-12-15T07:02:13.903Z"
+  "probedAt": "2026-12-21T19:25:48.892Z"
  },
  {
   "key": "championtcg",
@@ -529,7 +514,7 @@
   "handles": [
    "single-packs"
   ],
-  "probedAt": "2026-12-15T07:02:13.163Z"
+  "probedAt": "2026-12-21T19:25:47.350Z"
  },
  {
   "key": "collectbinghamton",
@@ -540,7 +525,7 @@
    "sports-singles",
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:02:18.076Z"
+  "probedAt": "2026-12-21T19:25:52.254Z"
  },
  {
   "key": "collectionhousecafe",
@@ -551,7 +536,7 @@
    "pokemon-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:02:18.462Z"
+  "probedAt": "2026-12-21T19:25:53.390Z"
  },
  {
   "key": "collectivecubed",
@@ -565,7 +550,7 @@
    "popular-singles-rare-above",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:02:18.806Z"
+  "probedAt": "2026-12-21T19:25:53.751Z"
  },
  {
   "key": "collectorstore",
@@ -575,7 +560,7 @@
   "handles": [
    "sports-singles"
   ],
-  "probedAt": "2026-12-15T07:02:20.823Z"
+  "probedAt": "2026-12-21T19:25:54.770Z"
  },
  {
   "key": "columbuscardshop",
@@ -586,10 +571,9 @@
    "pokemon-singles-english",
    "magic-the-gathering-singles-1",
    "one-piece-singles",
-   "disney-lorcana-singles",
-   "riftbound-league-of-legends-singles"
+   "disney-lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:02:20.997Z"
+  "probedAt": "2026-12-21T19:25:55.753Z"
  },
  {
   "key": "constellationcollectivesac",
@@ -604,7 +588,7 @@
    "flesh-and-blood-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:02:23.336Z"
+  "probedAt": "2026-12-21T19:25:57.242Z"
  },
  {
   "key": "cosmicbham",
@@ -619,7 +603,7 @@
    "one-piece-tcg-singles",
    "pokemon-singles-100"
   ],
-  "probedAt": "2026-12-15T07:02:24.762Z"
+  "probedAt": "2026-12-21T19:25:59.522Z"
  },
  {
   "key": "cosmicgames",
@@ -634,7 +618,7 @@
    "one-piece-tcg-singles",
    "pokemon-singles-100"
   ],
-  "probedAt": "2026-12-15T07:02:26.692Z"
+  "probedAt": "2026-12-21T19:26:00.827Z"
  },
  {
   "key": "darkholdgames",
@@ -649,7 +633,7 @@
    "digimon-tcg-singles-instock",
    "flesh-and-blood-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:02:28.703Z"
+  "probedAt": "2026-12-21T19:26:03.250Z"
  },
  {
   "key": "dealsndragons",
@@ -660,7 +644,7 @@
    "mtg-singles",
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:02:30.268Z"
+  "probedAt": "2026-12-21T19:26:05.153Z"
  },
  {
   "key": "digitalheroes",
@@ -675,7 +659,7 @@
    "mtg-singles-instock",
    "yu-gi-oh-singles"
   ],
-  "probedAt": "2026-12-15T07:02:31.247Z"
+  "probedAt": "2026-12-21T19:26:05.634Z"
  },
  {
   "key": "dinoscardsandcollectibles",
@@ -688,7 +672,7 @@
    "swu-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:02:31.233Z"
+  "probedAt": "2026-12-21T19:26:05.747Z"
  },
  {
   "key": "dkscards",
@@ -703,7 +687,7 @@
    "disney-lorcana-singles",
    "one-piece-card-game-singles"
   ],
-  "probedAt": "2026-12-15T07:02:32.736Z"
+  "probedAt": "2026-12-21T19:26:07.467Z"
  },
  {
   "key": "dragonegggames",
@@ -718,7 +702,7 @@
    "yugioh-singles-instock",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:02:35.354Z"
+  "probedAt": "2026-12-21T19:26:09.860Z"
  },
  {
   "key": "dublin",
@@ -730,10 +714,10 @@
    "mtg-singles-instock",
    "pokemon-singles",
    "pokemon-singles-instock",
-   "one-piece-singles",
-   "one-piece-singles-in-stock"
+   "competitive-singles",
+   "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:02:36.634Z"
+  "probedAt": "2026-12-21T19:26:11.207Z"
  },
  {
   "key": "dvgtcg",
@@ -748,7 +732,7 @@
    "pokemon-singles",
    "one-piece-tcg-singles"
   ],
-  "probedAt": "2026-12-15T07:02:39.471Z"
+  "probedAt": "2026-12-21T19:26:13.107Z"
  },
  {
   "key": "dxgamesllc",
@@ -762,7 +746,7 @@
    "magic-the-gathering-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:02:39.883Z"
+  "probedAt": "2026-12-21T19:26:13.933Z"
  },
  {
   "key": "dynamiccardcollectors",
@@ -777,7 +761,7 @@
    "basketball-singles-copy",
    "pokemon-singles-16-49"
   ],
-  "probedAt": "2026-12-15T07:02:39.165Z"
+  "probedAt": "2026-12-21T19:26:13.631Z"
  },
  {
   "key": "eclipsecardsandhobby",
@@ -792,7 +776,7 @@
    "pokemon-singles-all",
    "yugioh-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:02:40.852Z"
+  "probedAt": "2026-12-21T19:26:14.826Z"
  },
  {
   "key": "envycardstore",
@@ -807,7 +791,7 @@
    "one-piece-singles",
    "weiss-schwarz-singles"
   ],
-  "probedAt": "2026-12-15T07:02:41.573Z"
+  "probedAt": "2026-12-21T19:26:15.466Z"
  },
  {
   "key": "epictradingcollectibles",
@@ -822,7 +806,7 @@
    "sun-moon",
    "xy-series"
   ],
-  "probedAt": "2026-12-15T07:02:41.876Z"
+  "probedAt": "2026-12-21T19:26:16.052Z"
  },
  {
   "key": "epikcg",
@@ -837,7 +821,7 @@
    "cardfight-vanguard-singles-all",
    "dragon-ball-super-singles-all"
   ],
-  "probedAt": "2026-12-15T07:02:42.384Z"
+  "probedAt": "2026-12-21T19:26:16.338Z"
  },
  {
   "key": "escollectible",
@@ -851,7 +835,7 @@
    "en-ptcg-single-cards",
    "ua-sc"
   ],
-  "probedAt": "2026-12-15T07:02:43.196Z"
+  "probedAt": "2026-12-21T19:26:17.149Z"
  },
  {
   "key": "eternalgameschesterfield",
@@ -865,7 +849,7 @@
    "lorcana-singles",
    "star-wars-unlimited-singles"
   ],
-  "probedAt": "2026-12-15T07:02:43.954Z"
+  "probedAt": "2026-12-21T19:26:17.816Z"
  },
  {
   "key": "ettingames",
@@ -876,7 +860,7 @@
    "mtg-singles-instock",
    "pokemon-trading-card-game"
   ],
-  "probedAt": "2026-12-15T07:02:44.447Z"
+  "probedAt": "2026-12-21T19:26:18.953Z"
  },
  {
   "key": "evanstongames",
@@ -889,7 +873,7 @@
    "pokemon-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:02:45.101Z"
+  "probedAt": "2026-12-21T19:26:18.850Z"
  },
  {
   "key": "evvgamingguild",
@@ -904,7 +888,7 @@
    "gundam-card-singles",
    "singles"
   ],
-  "probedAt": "2026-12-15T07:02:47.624Z"
+  "probedAt": "2026-12-21T19:26:21.518Z"
  },
  {
   "key": "fabfoundry",
@@ -919,7 +903,7 @@
    "super-slam-singles",
    "the-hunted-singles"
   ],
-  "probedAt": "2026-12-15T07:02:48.043Z"
+  "probedAt": "2026-12-21T19:26:21.948Z"
  },
  {
   "key": "fabledtavern",
@@ -929,7 +913,7 @@
   "handles": [
    "magic-the-gathering-singles"
   ],
-  "probedAt": "2026-12-15T07:02:49.204Z"
+  "probedAt": "2026-12-21T19:26:23.553Z"
  },
  {
   "key": "fabricatorsforge",
@@ -941,10 +925,10 @@
    "tcg-singles",
    "magic-singles",
    "magic-standard-singles",
-   "pokemon-singles",
-   "one-piece-singles"
+   "one-piece-singles",
+   "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:02:51.530Z"
+  "probedAt": "2026-12-21T19:26:24.097Z"
  },
  {
   "key": "five6gaming",
@@ -959,7 +943,7 @@
    "in-stock-one-piece",
    "in-stock-riftbound-singles"
   ],
-  "probedAt": "2026-12-15T07:02:52.201Z"
+  "probedAt": "2026-12-21T19:26:26.011Z"
  },
  {
   "key": "flipsidegaming",
@@ -972,7 +956,7 @@
    "gundam-singles",
    "hobby-paint-single"
   ],
-  "probedAt": "2026-12-15T07:02:54.913Z"
+  "probedAt": "2026-12-21T19:26:30.105Z"
  },
  {
   "key": "forgottenpathgames",
@@ -984,7 +968,7 @@
    "mtg-singles-instock",
    "one-piece-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:02:54.027Z"
+  "probedAt": "2026-12-21T19:26:26.892Z"
  },
  {
   "key": "foxfablehaven",
@@ -997,7 +981,7 @@
    "digimon-singles",
    "other-singles"
   ],
-  "probedAt": "2026-12-15T07:02:54.012Z"
+  "probedAt": "2026-12-21T19:26:27.105Z"
  },
  {
   "key": "frankscardshopnj",
@@ -1008,7 +992,7 @@
    "all-singles",
    "football-singles"
   ],
-  "probedAt": "2026-12-15T07:02:54.566Z"
+  "probedAt": "2026-12-21T19:26:28.324Z"
  },
  {
   "key": "gachaboba",
@@ -1023,7 +1007,7 @@
    "one-piece-op01-singles",
    "op-11-singles"
   ],
-  "probedAt": "2026-12-15T07:02:56.549Z"
+  "probedAt": "2026-12-21T19:26:29.502Z"
  },
  {
   "key": "galacticgamez",
@@ -1036,9 +1020,9 @@
    "pokemon-singles-all",
    "one-piece-singles-all",
    "lorcana-singles-all",
-   "mtg-singles-instock"
+   "pokemon-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:02:56.853Z"
+  "probedAt": "2026-12-21T19:26:30.651Z"
  },
  {
   "key": "galaxygamesllc",
@@ -1053,7 +1037,7 @@
    "one-piece-singles-all",
    "mtg-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:02:58.859Z"
+  "probedAt": "2026-12-21T19:26:31.931Z"
  },
  {
   "key": "gamecraftgamestore",
@@ -1064,11 +1048,11 @@
    "magic-the-gathering-singles",
    "mtg-singles",
    "products-no-singles",
+   "online-single-parent-products",
    "pokemon-singles",
-   "riftbound-singles",
-   "lorcana-singles"
+   "riftbound-singles"
   ],
-  "probedAt": "2026-12-15T07:02:59.456Z"
+  "probedAt": "2026-12-21T19:26:33.050Z"
  },
  {
   "key": "gamegridif",
@@ -1081,9 +1065,9 @@
    "star-wars-unlimited-singles",
    "lorcana-singles",
    "star-wars-unlimited-singles-in-stock",
-   "pokemon-singles-in-stock"
+   "lorcana-singles-in-stock"
   ],
-  "probedAt": "2026-12-15T07:03:02.837Z"
+  "probedAt": "2026-12-21T19:26:35.932Z"
  },
  {
   "key": "gamelandia",
@@ -1096,7 +1080,7 @@
    "one-piece-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:03:03.098Z"
+  "probedAt": "2026-12-21T19:26:36.545Z"
  },
  {
   "key": "gameonarizona",
@@ -1106,7 +1090,7 @@
   "handles": [
    "mtg-singles"
   ],
-  "probedAt": "2026-12-15T07:03:06.198Z"
+  "probedAt": "2026-12-21T19:26:39.754Z"
  },
  {
   "key": "gameostorus",
@@ -1119,9 +1103,9 @@
    "pokemon-singles",
    "lorcana-singles",
    "mtg-aetherdrift-singles",
-   "cookierun-singles"
+   "freshly-stocked-magic"
   ],
-  "probedAt": "2026-12-15T07:03:04.006Z"
+  "probedAt": "2026-12-21T19:26:37.960Z"
  },
  {
   "key": "gamerealm",
@@ -1136,7 +1120,7 @@
    "pokemon-singles-1",
    "digimon-singles-in-stock"
   ],
-  "probedAt": "2026-12-15T07:03:05.195Z"
+  "probedAt": "2026-12-21T19:26:38.390Z"
  },
  {
   "key": "gamersgauntlet",
@@ -1150,7 +1134,7 @@
    "crimson-vow-singles",
    "high-end-magic-singles"
   ],
-  "probedAt": "2026-12-15T07:03:05.942Z"
+  "probedAt": "2026-12-21T19:26:39.220Z"
  },
  {
   "key": "gamersgetawaykc",
@@ -1160,7 +1144,7 @@
   "handles": [
    "warlord-saga-of-the-storm-ccg-singles"
   ],
-  "probedAt": "2026-12-15T07:03:06.436Z"
+  "probedAt": "2026-12-21T19:26:40.349Z"
  },
  {
   "key": "gamersgrove",
@@ -1175,7 +1159,7 @@
    "star-wars-unlimited-spark-of-rebellion-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:03:08.721Z"
+  "probedAt": "2026-12-21T19:26:41.889Z"
  },
  {
   "key": "gamersngeeks",
@@ -1184,11 +1168,11 @@
   "market": "US",
   "handles": [
    "paints-copy",
-   "brushes-copy",
    "paint-singles-copy",
+   "brushes-copy",
    "single-brushes-copy"
   ],
-  "probedAt": "2026-12-15T07:03:08.879Z"
+  "probedAt": "2026-12-21T19:26:42.805Z"
  },
  {
   "key": "gamersparadisela",
@@ -1200,7 +1184,7 @@
    "mtg-singles-instock",
    "flesh-blood-singles"
   ],
-  "probedAt": "2026-12-15T07:03:11.147Z"
+  "probedAt": "2026-12-21T19:26:44.279Z"
  },
  {
   "key": "gameskingstore",
@@ -1213,9 +1197,9 @@
    "yugioh-singles-all",
    "pokemon-singles-instock",
    "mtg-singles-d-d-adventures-in-the-forgotten-realms",
-   "mtg-singles-march-of-the-machine"
+   "mtg-singles-kamigawa-neon-dynasty"
   ],
-  "probedAt": "2026-12-15T07:03:13.516Z"
+  "probedAt": "2026-12-21T19:26:46.867Z"
  },
  {
   "key": "gamespacefl",
@@ -1228,9 +1212,9 @@
    "singles-in-stock",
    "one-piece-card-game-singles",
    "disney-lorcana-singles",
-   "pokemon-singles"
+   "flesh-and-blood-tcg-singles"
   ],
-  "probedAt": "2026-12-15T07:03:13.970Z"
+  "probedAt": "2026-12-21T19:26:47.725Z"
  },
  {
   "key": "gaminggiant",
@@ -1245,7 +1229,7 @@
    "new-collection",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:03:16.336Z"
+  "probedAt": "2026-12-21T19:26:49.489Z"
  },
  {
   "key": "gatecitygames",
@@ -1256,7 +1240,7 @@
    "mtg-singles-all-products",
    "mtg-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:03:15.962Z"
+  "probedAt": "2026-12-21T19:26:49.189Z"
  },
  {
   "key": "gatorscardden",
@@ -1271,7 +1255,7 @@
    "lorcana-singles",
    "dragon-ball-single"
   ],
-  "probedAt": "2026-12-15T07:03:18.087Z"
+  "probedAt": "2026-12-21T19:26:51.465Z"
  },
  {
   "key": "gglegends",
@@ -1286,7 +1270,7 @@
    "magic-singles-last-1",
    "mtg-single-2-4"
   ],
-  "probedAt": "2026-12-15T07:03:25.057Z"
+  "probedAt": "2026-12-21T19:26:57.428Z"
  },
  {
   "key": "ginzamkt",
@@ -1296,7 +1280,7 @@
   "handles": [
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:03:22.934Z"
+  "probedAt": "2026-12-21T19:26:55.232Z"
  },
  {
   "key": "gnomegames",
@@ -1310,7 +1294,7 @@
    "yugioh-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:03:25.828Z"
+  "probedAt": "2026-12-21T19:26:58.564Z"
  },
  {
   "key": "graygauntletgames",
@@ -1325,7 +1309,7 @@
    "fab-singles-all",
    "yugioh-singles-in-stock"
   ],
-  "probedAt": "2026-12-15T07:03:28.728Z"
+  "probedAt": "2026-12-21T19:27:01.409Z"
  },
  {
   "key": "greendoorcollectibles",
@@ -1340,7 +1324,7 @@
    "gundam-tcg-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:03:30.223Z"
+  "probedAt": "2026-12-21T19:27:03.547Z"
  },
  {
   "key": "grognardgames",
@@ -1349,13 +1333,13 @@
   "market": "US",
   "handles": [
    "mtg-singles-instock",
-   "riftbound-singles",
    "lorcana-singles",
+   "riftbound-singles",
    "riftbound-singles-1",
    "one-piece-singles",
    "gundam-card-game-singles"
   ],
-  "probedAt": "2026-12-15T07:03:30.521Z"
+  "probedAt": "2026-12-21T19:27:03.382Z"
  },
  {
   "key": "guubuu",
@@ -1370,7 +1354,7 @@
    "foundations-singles",
    "duskmourn-house-of-horror-singles"
   ],
-  "probedAt": "2026-12-15T07:03:31.517Z"
+  "probedAt": "2026-12-21T19:27:04.742Z"
  },
  {
   "key": "hastygoblingames",
@@ -1383,9 +1367,9 @@
    "mtg-singles",
    "riftbound-singles",
    "riftbound-origins-singles",
-   "vendetta-singles"
+   "riftbound-spiritforged-singles-copy"
   ],
-  "probedAt": "2026-12-15T07:03:33.131Z"
+  "probedAt": "2026-12-21T19:27:06.008Z"
  },
  {
   "key": "hoarditall",
@@ -1399,7 +1383,7 @@
    "pokemon-singles",
    "yu-gi-oh-singles"
   ],
-  "probedAt": "2026-12-15T07:03:37.182Z"
+  "probedAt": "2026-12-21T19:27:11.233Z"
  },
  {
   "key": "hobbyaddicts",
@@ -1410,7 +1394,7 @@
    "fab-singles",
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:03:37.731Z"
+  "probedAt": "2026-12-21T19:27:10.714Z"
  },
  {
   "key": "hobbycardshop",
@@ -1423,7 +1407,7 @@
    "basketball-single-cards",
    "hockey-single-cards"
   ],
-  "probedAt": "2026-12-15T07:03:38.041Z"
+  "probedAt": "2026-12-21T19:27:11.259Z"
  },
  {
   "key": "hobbyvault",
@@ -1434,7 +1418,7 @@
    "lorcana-singles",
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:03:39.468Z"
+  "probedAt": "2026-12-21T19:27:12.983Z"
  },
  {
   "key": "holohaven",
@@ -1449,7 +1433,7 @@
    "one-piece-singles",
    "digimon-singles"
   ],
-  "probedAt": "2026-12-15T07:03:40.494Z"
+  "probedAt": "2026-12-21T19:27:14.011Z"
  },
  {
   "key": "holohorsegames",
@@ -1461,7 +1445,7 @@
    "one-piece-card-game-singles",
    "trading-card-singles"
   ],
-  "probedAt": "2026-12-15T07:03:40.594Z"
+  "probedAt": "2026-12-21T19:27:13.819Z"
  },
  {
   "key": "ihc",
@@ -1471,7 +1455,7 @@
   "handles": [
    "singles"
   ],
-  "probedAt": "2026-12-15T07:03:42.985Z"
+  "probedAt": "2026-12-21T19:27:16.701Z"
  },
  {
   "key": "impactgamingcenter",
@@ -1486,7 +1470,7 @@
    "riftbound-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:03:44.875Z"
+  "probedAt": "2026-12-21T19:27:18.021Z"
  },
  {
   "key": "jandjgamingfactory",
@@ -1501,7 +1485,7 @@
    "pokemon-singles",
    "comic-single-issues"
   ],
-  "probedAt": "2026-12-15T07:03:50.654Z"
+  "probedAt": "2026-12-21T19:27:21.598Z"
  },
  {
   "key": "jarocards",
@@ -1513,7 +1497,7 @@
    "english-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:03:47.583Z"
+  "probedAt": "2026-12-21T19:27:20.974Z"
  },
  {
   "key": "jawbreakers",
@@ -1527,7 +1511,7 @@
    "dragonball-single-packs",
    "starwars-single-packs"
   ],
-  "probedAt": "2026-12-15T07:03:50.611Z"
+  "probedAt": "2026-12-21T19:27:22.369Z"
  },
  {
   "key": "joshscards",
@@ -1542,7 +1526,7 @@
    "weiss-schwarz-singles-1",
    "latest-pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:03:55.475Z"
+  "probedAt": "2026-12-21T19:27:27.441Z"
  },
  {
   "key": "journeysendgames",
@@ -1551,12 +1535,12 @@
   "market": "US",
   "handles": [
    "all-singles",
-   "avatar-the-last-airbender-magic-the-gathering-copy",
    "marvel-super-heroes-singles-smart-collection",
+   "avatar-the-last-airbender-magic-the-gathering-copy",
    "magic-the-gathering-spicy-singles",
    "spicy-singles"
   ],
-  "probedAt": "2026-12-15T07:03:55.224Z"
+  "probedAt": "2026-12-21T19:27:27.490Z"
  },
  {
   "key": "kngaming",
@@ -1571,7 +1555,7 @@
    "buy-mtg-singles",
    "magic-the-gathering-singles"
   ],
-  "probedAt": "2026-12-15T07:04:01.073Z"
+  "probedAt": "2026-12-21T19:27:33.667Z"
  },
  {
   "key": "knightandday",
@@ -1585,7 +1569,7 @@
    "one-piece-singles-copy",
    "riftbound-singles"
   ],
-  "probedAt": "2026-12-15T07:03:59.199Z"
+  "probedAt": "2026-12-21T19:27:31.828Z"
  },
  {
   "key": "kollectiblekings",
@@ -1597,7 +1581,7 @@
    "sports-singles",
    "non-sports-singles"
   ],
-  "probedAt": "2026-12-15T07:03:59.966Z"
+  "probedAt": "2026-12-21T19:27:32.201Z"
  },
  {
   "key": "lakehartwellcollectibles",
@@ -1607,7 +1591,7 @@
   "handles": [
    "singles"
   ],
-  "probedAt": "2026-12-15T07:04:03.380Z"
+  "probedAt": "2026-12-21T19:27:36.025Z"
  },
  {
   "key": "landfalloutpost",
@@ -1619,7 +1603,7 @@
    "mtg-singles",
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:04:04.072Z"
+  "probedAt": "2026-12-21T19:27:36.968Z"
  },
  {
   "key": "larrysgamestore",
@@ -1634,7 +1618,7 @@
    "fab-singles-instock",
    "weiss-schwarz-singles-in-stock"
   ],
-  "probedAt": "2026-12-15T07:04:04.957Z"
+  "probedAt": "2026-12-21T19:27:37.249Z"
  },
  {
   "key": "lasportscards",
@@ -1642,12 +1626,14 @@
   "base": "https://lasportscards.com",
   "market": "US",
   "handles": [
-   "pokemon-singles",
    "pokemon-singles-showcase",
+   "singles",
    "basketball-singles",
-   "football-singles"
+   "soccer-singles",
+   "entertainment-singles",
+   "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:04:05.686Z"
+  "probedAt": "2026-12-21T19:27:37.976Z"
  },
  {
   "key": "laytongaming",
@@ -1658,7 +1644,7 @@
    "online-mtg-singles",
    "magic-the-gather-singles"
   ],
-  "probedAt": "2026-12-15T07:04:06.268Z"
+  "probedAt": "2026-12-21T19:27:38.608Z"
  },
  {
   "key": "legendsfanshop",
@@ -1667,13 +1653,13 @@
   "market": "US",
   "handles": [
    "pokemon-singles",
-   "2020s-football-card-singles",
    "2020s-baseball-card-singles",
+   "2020s-football-card-singles",
    "1950s-baseball-card-singles",
    "2020s-basketball-card-singles",
    "1960s-baseball-card-singles"
   ],
-  "probedAt": "2026-12-15T07:04:08.762Z"
+  "probedAt": "2026-12-21T19:27:41.148Z"
  },
  {
   "key": "levelonegameshop",
@@ -1683,7 +1669,7 @@
   "handles": [
    "single-player"
   ],
-  "probedAt": "2026-12-15T07:04:09.626Z"
+  "probedAt": "2026-12-21T19:27:42.015Z"
  },
  {
   "key": "levelupgamesmd",
@@ -1698,7 +1684,7 @@
    "one-piece-singles",
    "high-end-mtg-singles"
   ],
-  "probedAt": "2026-12-15T07:04:10.048Z"
+  "probedAt": "2026-12-21T19:27:43.057Z"
  },
  {
   "key": "lingstergames",
@@ -1708,7 +1694,7 @@
   "handles": [
    "prepainted-minis-van-richtens-guide-to-ravenloft-singles"
   ],
-  "probedAt": "2026-12-15T07:04:12.139Z"
+  "probedAt": "2026-12-21T19:27:44.548Z"
  },
  {
   "key": "lthobbies",
@@ -1723,7 +1709,7 @@
    "lorcana-singles",
    "digimon-singles"
   ],
-  "probedAt": "2026-12-15T07:04:15.641Z"
+  "probedAt": "2026-12-21T19:27:48.532Z"
  },
  {
   "key": "madtownhobby",
@@ -1738,7 +1724,7 @@
    "elestrals-singles",
    "sorcery-singles"
   ],
-  "probedAt": "2026-12-15T07:04:17.859Z"
+  "probedAt": "2026-12-21T19:27:50.283Z"
  },
  {
   "key": "magessanctum",
@@ -1748,7 +1734,7 @@
   "handles": [
    "trading-card-singles"
   ],
-  "probedAt": "2026-12-15T07:04:17.985Z"
+  "probedAt": "2026-12-21T19:27:50.885Z"
  },
  {
   "key": "magicandmonsters",
@@ -1763,17 +1749,7 @@
    "one-piece-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:04:19.195Z"
- },
- {
-  "key": "magicdragonusa",
-  "name": "magicdragonusa",
-  "base": "https://magicdragonusa.com",
-  "market": "US",
-  "handles": [
-   "cookierun-singles"
-  ],
-  "probedAt": "2026-12-15T07:04:19.966Z"
+  "probedAt": "2026-12-21T19:27:51.715Z"
  },
  {
   "key": "mainephasehobbies",
@@ -1785,7 +1761,7 @@
    "pokemon-singles",
    "riftbound-singles"
   ],
-  "probedAt": "2026-12-15T07:04:20.293Z"
+  "probedAt": "2026-12-21T19:27:53.246Z"
  },
  {
   "key": "manathril",
@@ -1796,10 +1772,10 @@
    "magic-the-gathering-singles",
    "pokemon-1",
    "riftbound-singles",
-   "one-piece-singles",
-   "dragon-ball-super-fusion-world-singles"
+   "dragon-ball-super-fusion-world-singles",
+   "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:04:21.514Z"
+  "probedAt": "2026-12-21T19:27:54.010Z"
  },
  {
   "key": "manyrealms",
@@ -1811,10 +1787,10 @@
    "magic-the-gathering-singles",
    "pokemon-singles",
    "pokemon-singles-under-1",
-   "star-wars-unlimited-singles",
-   "one-piece-singles"
+   "one-piece-singles",
+   "star-wars-unlimited-singles"
   ],
-  "probedAt": "2026-12-15T07:04:22.716Z"
+  "probedAt": "2026-12-21T19:27:55.143Z"
  },
  {
   "key": "meeplesandbeyond",
@@ -1824,7 +1800,7 @@
   "handles": [
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:04:22.741Z"
+  "probedAt": "2026-12-21T19:27:55.705Z"
  },
  {
   "key": "metagames",
@@ -1837,7 +1813,7 @@
    "pokemon-tcg-single-cards",
    "hot-singles"
   ],
-  "probedAt": "2026-12-15T07:04:24.461Z"
+  "probedAt": "2026-12-21T19:27:56.946Z"
  },
  {
   "key": "mindgamesandmagic",
@@ -1852,7 +1828,7 @@
    "bloomburrow-singles",
    "outlaws-of-thunder-junction-1"
   ],
-  "probedAt": "2026-12-15T07:04:25.174Z"
+  "probedAt": "2026-12-21T19:27:58.117Z"
  },
  {
   "key": "mintedtcg",
@@ -1860,14 +1836,14 @@
   "base": "https://mintedtcg.com",
   "market": "US",
   "handles": [
-   "magic-the-gathering-singles",
    "pokemon-singles",
+   "magic-the-gathering-singles",
    "pokemon-singles-scarlet-violet",
    "pokemon-singles-sword-shield",
    "pokemon-singles-sun-moon",
    "pokemon-singles-promos"
   ],
-  "probedAt": "2026-12-15T07:04:27.747Z"
+  "probedAt": "2026-12-21T19:28:00.395Z"
  },
  {
   "key": "mojobreakgaming",
@@ -1878,7 +1854,7 @@
    "pokemon-singles-copy",
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:04:27.511Z"
+  "probedAt": "2026-12-21T19:28:00.388Z"
  },
  {
   "key": "moonshotgamestore",
@@ -1893,7 +1869,7 @@
    "marvel-super-heroes-singles",
    "foundations-singles"
   ],
-  "probedAt": "2026-12-15T07:04:30.414Z"
+  "probedAt": "2026-12-21T19:28:05.182Z"
  },
  {
   "key": "mothershipatx",
@@ -1908,7 +1884,7 @@
    "lorcana-singles-in-stock",
    "mtg-star-trek-singles"
   ],
-  "probedAt": "2026-12-15T07:04:30.045Z"
+  "probedAt": "2026-12-21T19:28:03.140Z"
  },
  {
   "key": "motorcitygaming",
@@ -1921,7 +1897,7 @@
    "flesh-and-blood-singles",
    "one-piece"
   ],
-  "probedAt": "2026-12-15T07:04:30.230Z"
+  "probedAt": "2026-12-21T19:28:03.319Z"
  },
  {
   "key": "moxiecardshop",
@@ -1932,7 +1908,7 @@
    "pokemon-singles",
    "single-strike-master-s5i-一撃マスター"
   ],
-  "probedAt": "2026-12-15T07:04:32.469Z"
+  "probedAt": "2026-12-21T19:28:05.564Z"
  },
  {
   "key": "mymintcards",
@@ -1946,7 +1922,7 @@
    "yu-gi-oh",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:04:32.838Z"
+  "probedAt": "2026-12-21T19:28:05.746Z"
  },
  {
   "key": "mysterymtg",
@@ -1960,7 +1936,7 @@
    "riftbound-singles",
    "march-of-the-machine-product-singles"
   ],
-  "probedAt": "2026-12-15T07:04:33.808Z"
+  "probedAt": "2026-12-21T19:28:08.405Z"
  },
  {
   "key": "mystictcg",
@@ -1969,13 +1945,13 @@
   "market": "US",
   "handles": [
    "singles-mtg",
+   "singles-pokemon",
    "singles-dbs",
    "singles-digimon",
-   "singles-pokemon",
    "singles-vanguard",
    "singles-ygo"
   ],
-  "probedAt": "2026-12-15T07:04:34.799Z"
+  "probedAt": "2026-12-21T19:28:07.961Z"
  },
  {
   "key": "mythicforgegames",
@@ -1986,7 +1962,7 @@
    "mtg-singles-all-products",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:04:35.202Z"
+  "probedAt": "2026-12-21T19:28:08.230Z"
  },
  {
   "key": "mythichobbies",
@@ -1996,7 +1972,7 @@
   "handles": [
    "cookierun-singles"
   ],
-  "probedAt": "2026-12-15T07:04:35.792Z"
+  "probedAt": "2026-12-21T19:28:08.823Z"
  },
  {
   "key": "n4ytcg",
@@ -2006,7 +1982,7 @@
   "handles": [
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:04:37.144Z"
+  "probedAt": "2026-12-21T19:28:10.716Z"
  },
  {
   "key": "nexuslgs",
@@ -2016,7 +1992,7 @@
   "handles": [
    "magic-the-gathering-singles"
   ],
-  "probedAt": "2026-12-15T07:04:38.120Z"
+  "probedAt": "2026-12-21T19:28:11.632Z"
  },
  {
   "key": "nexustabletopgames",
@@ -2029,9 +2005,9 @@
    "dragon-ball-super-fusion-world-single",
    "riftbound-league-of-legends-trading-card-game-single",
    "mtg-singles-instock",
-   "mtg-single-over-1"
+   "pokemon-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:04:39.635Z"
+  "probedAt": "2026-12-21T19:28:13.204Z"
  },
  {
   "key": "nolatcg",
@@ -2046,7 +2022,7 @@
    "pokemon-tcg-ascended-heroes-singles",
    "pokemon-tcg-miscellaneous-cards-product-singles"
   ],
-  "probedAt": "2026-12-15T07:04:41.280Z"
+  "probedAt": "2026-12-21T19:28:14.903Z"
  },
  {
   "key": "northwestcardcompany",
@@ -2058,7 +2034,7 @@
    "magic-the-gathering-singles",
    "pokemon-singles-1"
   ],
-  "probedAt": "2026-12-15T07:04:41.289Z"
+  "probedAt": "2026-12-21T19:28:14.496Z"
  },
  {
   "key": "nutmeggames",
@@ -2084,7 +2060,7 @@
    "mtg-singles-in-stock",
    "star-wars-unlimited-singles-in-stock"
   ],
-  "probedAt": "2026-12-15T07:04:45.031Z"
+  "probedAt": "2026-12-21T19:28:19.062Z"
  },
  {
   "key": "onboardgaming",
@@ -2099,7 +2075,7 @@
    "disney-lorcana-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:04:47.354Z"
+  "probedAt": "2026-12-21T19:28:20.905Z"
  },
  {
   "key": "onestoptcg",
@@ -2110,7 +2086,7 @@
    "pokemon-trading-card-singles",
    "riftbound-singles"
   ],
-  "probedAt": "2026-12-15T07:04:46.972Z"
+  "probedAt": "2026-12-21T19:28:20.609Z"
  },
  {
   "key": "papajoeys",
@@ -2125,7 +2101,7 @@
    "yugioh-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:04:49.753Z"
+  "probedAt": "2026-12-21T19:28:23.229Z"
  },
  {
   "key": "paragoncity",
@@ -2135,12 +2111,12 @@
   "handles": [
    "magic-singles",
    "magic-singles-colorless",
-   "magic-singles-red",
+   "magic-singles-green",
    "magic-singles-black",
-   "magic-singles-white",
-   "magic-singles-green"
+   "magic-singles-red",
+   "magic-singles-white"
   ],
-  "probedAt": "2026-12-15T07:04:50.089Z"
+  "probedAt": "2026-12-21T19:28:23.838Z"
  },
  {
   "key": "patsgames",
@@ -2148,10 +2124,9 @@
   "base": "https://patsgames.com",
   "market": "US",
   "handles": [
-   "pokemon-singles",
-   "singles-for-rewardify-rule"
+   "mtg-singles"
   ],
-  "probedAt": "2026-12-15T07:04:52.168Z"
+  "probedAt": "2026-12-21T19:28:25.681Z"
  },
  {
   "key": "pcatoys",
@@ -2166,7 +2141,7 @@
    "pokemon-singles-all",
    "pokemon-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:04:52.528Z"
+  "probedAt": "2026-12-21T19:28:26.303Z"
  },
  {
   "key": "phantasma",
@@ -2176,12 +2151,12 @@
   "handles": [
    "all-singles",
    "pokemon-singles",
-   "riftbound-singles",
    "one-piece-singles",
+   "riftbound-singles",
    "riftbound-origins-singles",
    "riftbound-spiritforged-singles"
   ],
-  "probedAt": "2026-12-15T07:04:52.814Z"
+  "probedAt": "2026-12-21T19:28:26.634Z"
  },
  {
   "key": "phantomcardshop",
@@ -2191,7 +2166,7 @@
   "handles": [
    "pokemon-singles"
   ],
-  "probedAt": "2026-12-15T07:04:54.430Z"
+  "probedAt": "2026-12-21T19:28:27.953Z"
  },
  {
   "key": "phatcatzgaming",
@@ -2206,7 +2181,7 @@
    "planeswalkers",
    "yugioh-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:04:54.854Z"
+  "probedAt": "2026-12-21T19:28:28.783Z"
  },
  {
   "key": "phoenixcomicsandgames",
@@ -2218,7 +2193,7 @@
    "magic-singles",
    "mtg-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:04:56.716Z"
+  "probedAt": "2026-12-21T19:28:30.430Z"
  },
  {
   "key": "pieceofthegame",
@@ -2233,7 +2208,7 @@
    "baseball-singles",
    "football-singles"
   ],
-  "probedAt": "2026-12-15T07:04:57.055Z"
+  "probedAt": "2026-12-21T19:28:30.861Z"
  },
  {
   "key": "pixelthattcg",
@@ -2248,7 +2223,7 @@
    "gundam-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:04:57.338Z"
+  "probedAt": "2026-12-21T19:28:31.209Z"
  },
  {
   "key": "pokeboxusa",
@@ -2261,9 +2236,24 @@
    "one-piece-card-game-single-cards-english",
    "union-arena-single-cards",
    "disney-lorcana-single-cards",
-   "gundam-tcg-single-cards"
+   "hololive-ocg-single-cards"
   ],
-  "probedAt": "2026-12-15T07:05:00.458Z"
+  "probedAt": "2026-12-21T19:28:36.808Z"
+ },
+ {
+  "key": "pokecollect",
+  "name": "Poke-Collect",
+  "base": "https://poke-collect.com",
+  "market": "US",
+  "handles": [
+   "pokemon-singles-instock",
+   "mtg-singles",
+   "budget-singles",
+   "budget-singles-5",
+   "mega-evolution-singles",
+   "riftbound-singles"
+  ],
+  "probedAt": "2026-12-21T19:28:33.401Z"
  },
  {
   "key": "pokemonplug",
@@ -2278,7 +2268,7 @@
    "sun-moon-cosmic-eclipse",
    "sun-moon-unified-minds-single-cards"
   ],
-  "probedAt": "2026-12-15T07:04:59.729Z"
+  "probedAt": "2026-12-21T19:28:33.562Z"
  },
  {
   "key": "progressccg",
@@ -2293,7 +2283,7 @@
    "weiss-schwartz-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:05:03.834Z"
+  "probedAt": "2026-12-21T19:28:37.729Z"
  },
  {
   "key": "prosoulgames",
@@ -2308,7 +2298,7 @@
    "all-tcg-singles-recently-restocked-copy",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:05:05.996Z"
+  "probedAt": "2026-12-21T19:28:39.422Z"
  },
  {
   "key": "pullbighits",
@@ -2323,7 +2313,7 @@
    "one-piece-singles-copy-3",
    "one-piece-singles-copy-2"
   ],
-  "probedAt": "2026-12-15T07:05:07.059Z"
+  "probedAt": "2026-12-21T19:28:40.713Z"
  },
  {
   "key": "punkouter",
@@ -2336,9 +2326,9 @@
    "pokemon-singles-all",
    "flesh-blood-singles",
    "yugioh-singles",
-   "digimon-singles"
+   "new-mtg-singles"
   ],
-  "probedAt": "2026-12-15T07:05:10.025Z"
+  "probedAt": "2026-12-21T19:28:44.052Z"
  },
  {
   "key": "quicktcg",
@@ -2353,7 +2343,7 @@
    "single-cards-21",
    "pokemon-single-cards-40"
   ],
-  "probedAt": "2026-12-15T07:05:08.596Z"
+  "probedAt": "2026-12-21T19:28:42.404Z"
  },
  {
   "key": "realgoodeal",
@@ -2365,7 +2355,7 @@
    "mtg-singles",
    "yu-gi-oh-singles"
   ],
-  "probedAt": "2026-12-15T07:05:10.938Z"
+  "probedAt": "2026-12-21T19:28:44.737Z"
  },
  {
   "key": "reapergamestore",
@@ -2375,7 +2365,7 @@
   "handles": [
    "reaper-paints"
   ],
-  "probedAt": "2026-12-15T07:05:11.623Z"
+  "probedAt": "2026-12-21T19:28:44.974Z"
  },
  {
   "key": "redfoxgamingonline",
@@ -2390,7 +2380,7 @@
    "pokemon-singles",
    "yu-gi-oh-singles"
   ],
-  "probedAt": "2026-12-15T07:05:15.587Z"
+  "probedAt": "2026-12-21T19:28:50.566Z"
  },
  {
   "key": "redraccoongames",
@@ -2401,7 +2391,7 @@
    "pokemon-singles",
    "magic-singles"
   ],
-  "probedAt": "2026-12-15T07:05:13.985Z"
+  "probedAt": "2026-12-21T19:28:47.331Z"
  },
  {
   "key": "retrogamingofdenver",
@@ -2409,25 +2399,14 @@
   "base": "https://retrogamingofdenver.com",
   "market": "US",
   "handles": [
+   "magic-the-gathering-single-cards",
    "individual-tcg-cards",
    "pokemon-single-cards",
-   "magic-the-gathering-single-cards",
    "lorcana-singles",
    "one-piece-single-cards",
    "gundam-single-cards"
   ],
-  "probedAt": "2026-12-15T07:05:17.787Z"
- },
- {
-  "key": "riftgate",
-  "name": "Riftgate",
-  "base": "https://riftgate.com",
-  "market": "US",
-  "handles": [
-   "tcg-singles",
-   "magic-the-gathering-tcg-singles"
-  ],
-  "probedAt": "2026-12-15T07:05:17.896Z"
+  "probedAt": "2026-12-21T19:28:51.401Z"
  },
  {
   "key": "robohunters",
@@ -2440,7 +2419,7 @@
    "riftbound-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:05:19.398Z"
+  "probedAt": "2026-12-21T19:28:54.890Z"
  },
  {
   "key": "rocketcitytoys",
@@ -2453,7 +2432,7 @@
    "magic-singles",
    "digimon-singles"
   ],
-  "probedAt": "2026-12-15T07:05:20.281Z"
+  "probedAt": "2026-12-21T19:28:54.138Z"
  },
  {
   "key": "shippintexas",
@@ -2466,9 +2445,9 @@
    "one-piece-singles",
    "riftbound-singles",
    "destined-rivals-pokemon-singles-copy",
-   "sword-shield-era-singles-copy-1"
+   "ascended-heroes-singles"
   ],
-  "probedAt": "2026-12-15T07:05:22.658Z"
+  "probedAt": "2026-12-21T19:28:57.330Z"
  },
  {
   "key": "shufflenroll",
@@ -2480,7 +2459,7 @@
    "instock-singles",
    "optcg-instock-singles"
   ],
-  "probedAt": "2026-12-15T07:05:26.311Z"
+  "probedAt": "2026-12-21T19:29:01.677Z"
  },
  {
   "key": "skyboxct",
@@ -2491,7 +2470,7 @@
    "all-single-cards",
    "all-tcg-singles"
   ],
-  "probedAt": "2026-12-15T07:05:27.004Z"
+  "probedAt": "2026-12-21T19:29:02.210Z"
  },
  {
   "key": "smokeandmirrorshobby",
@@ -2503,7 +2482,7 @@
    "one-piece-tcg-singles",
    "pokemon-tcg-singles"
   ],
-  "probedAt": "2026-12-15T07:05:29.364Z"
+  "probedAt": "2026-12-21T19:29:05.011Z"
  },
  {
   "key": "solacido",
@@ -2513,20 +2492,7 @@
   "handles": [
    "singles"
   ],
-  "probedAt": "2026-12-15T07:05:29.038Z"
- },
- {
-  "key": "spacecoast",
-  "name": "Space Coast Games",
-  "base": "https://spacecoast.games",
-  "market": "US",
-  "handles": [
-   "trading-card-game-single",
-   "mtg-singles-in-stock",
-   "op-singles",
-   "pkm-singles-in-stock"
-  ],
-  "probedAt": "2026-12-15T07:05:29.775Z"
+  "probedAt": "2026-12-21T19:29:04.081Z"
  },
  {
   "key": "spankyscardshop",
@@ -2541,7 +2507,7 @@
    "riftbound-singles",
    "marvel-super-heroes-singles"
   ],
-  "probedAt": "2026-12-15T07:05:30.361Z"
+  "probedAt": "2026-12-21T19:29:05.652Z"
  },
  {
   "key": "spankyslootstash",
@@ -2556,7 +2522,7 @@
    "one-piece-tcg-singles",
    "final-fantasy-tcg-singles"
   ],
-  "probedAt": "2026-12-15T07:05:31.526Z"
+  "probedAt": "2026-12-21T19:29:06.584Z"
  },
  {
   "key": "stevensongames",
@@ -2566,7 +2532,7 @@
   "handles": [
    "magic-the-gathering-singles"
   ],
-  "probedAt": "2026-12-15T07:05:34.151Z"
+  "probedAt": "2026-12-21T19:29:09.274Z"
  },
  {
   "key": "stompinggroundstcg",
@@ -2578,7 +2544,7 @@
    "pokemon-singles",
    "flesh-and-blood-singles"
   ],
-  "probedAt": "2026-12-15T07:05:35.524Z"
+  "probedAt": "2026-12-21T19:29:10.847Z"
  },
  {
   "key": "superanimestore",
@@ -2592,7 +2558,7 @@
    "lorcana-singles",
    "gundam-tcg-singles"
   ],
-  "probedAt": "2026-12-15T07:05:36.855Z"
+  "probedAt": "2026-12-21T19:29:13.248Z"
  },
  {
   "key": "sweetsandgeeks",
@@ -2607,7 +2573,7 @@
    "lorcana-singles",
    "football-card-singles"
   ],
-  "probedAt": "2026-12-15T07:05:41.155Z"
+  "probedAt": "2026-12-21T19:29:16.560Z"
  },
  {
   "key": "swordsandspoons",
@@ -2621,7 +2587,7 @@
    "one-piece-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:05:39.430Z"
+  "probedAt": "2026-12-21T19:29:15.848Z"
  },
  {
   "key": "sydequest",
@@ -2636,7 +2602,7 @@
    "lorcana-singles",
    "fab-singles"
   ],
-  "probedAt": "2026-12-15T07:05:40.361Z"
+  "probedAt": "2026-12-21T19:29:16.580Z"
  },
  {
   "key": "syndicategames",
@@ -2649,7 +2615,7 @@
    "pokemon-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:05:41.095Z"
+  "probedAt": "2026-12-21T19:29:16.421Z"
  },
  {
   "key": "tabletcg",
@@ -2660,11 +2626,11 @@
    "mtg-singles",
    "pokemon-singles",
    "baseball",
-   "nfl",
    "baseball-card-singles",
+   "nfl",
    "nba"
   ],
-  "probedAt": "2026-12-15T07:05:41.770Z"
+  "probedAt": "2026-12-21T19:29:18.521Z"
  },
  {
   "key": "tcghobby",
@@ -2674,12 +2640,12 @@
   "handles": [
    "single-cards",
    "pokemon-single-cards",
+   "m6af-30th-celebration-single-cards",
    "sv10f-glory-of-team-rockets-single-cards",
    "sv11wf-white-flare-single-cards",
-   "sv11bf-black-bolt-single-cards",
-   "m6af-30th-celebration-single-cards"
+   "sv11bf-black-bolt-single-cards"
   ],
-  "probedAt": "2026-12-15T07:05:43.503Z"
+  "probedAt": "2026-12-21T19:29:18.861Z"
  },
  {
   "key": "tcgom",
@@ -2694,7 +2660,7 @@
    "force-of-will-featured-singles",
    "weiss-schwarz-complete-sets"
   ],
-  "probedAt": "2026-12-15T07:05:44.102Z"
+  "probedAt": "2026-12-21T19:29:20.853Z"
  },
  {
   "key": "thebanditshideout",
@@ -2704,7 +2670,7 @@
   "handles": [
    "singles-1"
   ],
-  "probedAt": "2026-12-15T07:05:45.952Z"
+  "probedAt": "2026-12-21T19:29:21.288Z"
  },
  {
   "key": "thecardboardbros",
@@ -2714,7 +2680,7 @@
   "handles": [
    "singles"
   ],
-  "probedAt": "2026-12-15T07:05:46.395Z"
+  "probedAt": "2026-12-21T19:29:23.189Z"
  },
  {
   "key": "theclubhousecards",
@@ -2724,7 +2690,7 @@
   "handles": [
    "pokemon-singles-151"
   ],
-  "probedAt": "2026-12-15T07:05:47.301Z"
+  "probedAt": "2026-12-21T19:29:23.388Z"
  },
  {
   "key": "thecollectionrealm",
@@ -2732,13 +2698,13 @@
   "base": "https://thecollectionrealm.com",
   "market": "US",
   "handles": [
-   "lorcana-single-player-deck",
    "single-card",
+   "lorcana-single-player-deck",
    "pokemon-single-card",
    "gundam-tcg-single-pack",
    "mtg-single-card"
   ],
-  "probedAt": "2026-12-15T07:05:50.466Z"
+  "probedAt": "2026-12-21T19:29:25.812Z"
  },
  {
   "key": "thefourthplace",
@@ -2748,7 +2714,7 @@
   "handles": [
    "single-player-games"
   ],
-  "probedAt": "2026-12-15T07:05:49.575Z"
+  "probedAt": "2026-12-21T19:29:23.724Z"
  },
  {
   "key": "thegamecornergames",
@@ -2763,7 +2729,7 @@
    "product-not-including-singles-titles-i-p",
    "pokemon-surging-sparks-1"
   ],
-  "probedAt": "2026-12-15T07:05:48.721Z"
+  "probedAt": "2026-12-21T19:29:25.565Z"
  },
  {
   "key": "thehubtcg",
@@ -2777,7 +2743,7 @@
    "riftbound-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:05:52.389Z"
+  "probedAt": "2026-12-21T19:29:28.144Z"
  },
  {
   "key": "thekavecollectibles",
@@ -2787,7 +2753,7 @@
   "handles": [
    "singles"
   ],
-  "probedAt": "2026-12-15T07:05:54.253Z"
+  "probedAt": "2026-12-21T19:29:30.262Z"
  },
  {
   "key": "thenerdmerchant",
@@ -2802,7 +2768,7 @@
    "world-of-warcraft-cze-singles",
    "star-trek-singles"
   ],
-  "probedAt": "2026-12-15T07:05:55.142Z"
+  "probedAt": "2026-12-21T19:29:30.670Z"
  },
  {
   "key": "theperkcards",
@@ -2814,7 +2780,7 @@
    "other-tcg-singles",
    "tcg-singles"
   ],
-  "probedAt": "2026-12-15T07:05:55.209Z"
+  "probedAt": "2026-12-21T19:29:30.682Z"
  },
  {
   "key": "theportalcomicsandgaming",
@@ -2824,7 +2790,7 @@
   "handles": [
    "singles-miniatures"
   ],
-  "probedAt": "2026-12-15T07:05:57.595Z"
+  "probedAt": "2026-12-21T19:29:33.028Z"
  },
  {
   "key": "thesportsroom",
@@ -2834,7 +2800,7 @@
   "handles": [
    "trading-cards"
   ],
-  "probedAt": "2026-12-15T07:05:58.976Z"
+  "probedAt": "2026-12-21T19:29:35.011Z"
  },
  {
   "key": "thesportsshaq",
@@ -2846,10 +2812,10 @@
    "sports-card-singles",
    "pokemon-singles",
    "pokemon-singles-under-50",
-   "basketball-singles",
-   "football-singles"
+   "football-singles",
+   "basketball-singles"
   ],
-  "probedAt": "2026-12-15T07:05:59.485Z"
+  "probedAt": "2026-12-21T19:29:35.264Z"
  },
  {
   "key": "thetrainercourt",
@@ -2864,7 +2830,7 @@
    "pokemon-mega-evolution-singles",
    "pokemon-sun-moon-and-older-singles"
   ],
-  "probedAt": "2026-12-15T07:06:00.262Z"
+  "probedAt": "2026-12-21T19:29:37.473Z"
  },
  {
   "key": "thewarpgate",
@@ -2874,12 +2840,12 @@
   "handles": [
    "mtg-singles-all-products",
    "tcg-singles-in-stock",
-   "pokemon-singles-all",
    "magic-singles-instock",
    "mtg-singles-instock",
+   "pokemon-singles-all",
    "pokemon-singles-instock"
   ],
-  "probedAt": "2026-12-15T07:06:02.907Z"
+  "probedAt": "2026-12-21T19:29:39.005Z"
  },
  {
   "key": "tier1games",
@@ -2892,7 +2858,7 @@
    "mtg-featured-singles",
    "star-wars-unlimited-spark-of-rebellion-singles"
   ],
-  "probedAt": "2026-12-15T07:06:02.698Z"
+  "probedAt": "2026-12-21T19:29:39.127Z"
  },
  {
   "key": "timetravelersonline",
@@ -2907,7 +2873,7 @@
    "cards-sports-singles-football",
    "cards-tcg-one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:06:04.961Z"
+  "probedAt": "2026-12-21T19:29:40.332Z"
  },
  {
   "key": "tofustrading",
@@ -2918,7 +2884,7 @@
    "all-product-beside-singles",
    "single"
   ],
-  "probedAt": "2026-12-15T07:06:04.156Z"
+  "probedAt": "2026-12-21T19:29:39.920Z"
  },
  {
   "key": "topspot",
@@ -2928,7 +2894,7 @@
   "handles": [
    "pokemon-all-single-cards"
   ],
-  "probedAt": "2026-12-15T07:06:07.684Z"
+  "probedAt": "2026-12-21T19:29:43.496Z"
  },
  {
   "key": "totalescapegames",
@@ -2938,7 +2904,7 @@
   "handles": [
    "riftbound-singles"
   ],
-  "probedAt": "2026-12-15T07:06:07.337Z"
+  "probedAt": "2026-12-21T19:29:42.658Z"
  },
  {
   "key": "tothetable",
@@ -2951,7 +2917,7 @@
    "pokemon-singles",
    "riftbound-singles"
   ],
-  "probedAt": "2026-12-15T07:06:07.599Z"
+  "probedAt": "2026-12-21T19:29:43.820Z"
  },
  {
   "key": "tradeshop",
@@ -2964,7 +2930,7 @@
    "one-piece-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:06:09.872Z"
+  "probedAt": "2026-12-21T19:29:46.164Z"
  },
  {
   "key": "tradingcardmarket",
@@ -2979,7 +2945,7 @@
    "football-singles",
    "basketball-singles"
   ],
-  "probedAt": "2026-12-15T07:06:09.889Z"
+  "probedAt": "2026-12-21T19:29:46.102Z"
  },
  {
   "key": "tradingcardworld",
@@ -2990,7 +2956,7 @@
    "pokemon-singles",
    "one-piece-singles"
   ],
-  "probedAt": "2026-12-15T07:06:12.100Z"
+  "probedAt": "2026-12-21T19:29:47.372Z"
  },
  {
   "key": "triadgroup",
@@ -3005,7 +2971,7 @@
    "riftbound-singles",
    "disney-lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:06:12.208Z"
+  "probedAt": "2026-12-21T19:29:48.481Z"
  },
  {
   "key": "troveofcollectibles",
@@ -3015,7 +2981,7 @@
   "handles": [
    "pokemon-singles-1"
   ],
-  "probedAt": "2026-12-15T07:06:12.325Z"
+  "probedAt": "2026-12-21T19:29:48.644Z"
  },
  {
   "key": "undiscoveredrealm",
@@ -3026,7 +2992,7 @@
    "all-items-excluding-card-singles",
    "magic-the-gathering-single-cards"
   ],
-  "probedAt": "2026-12-15T07:06:16.896Z"
+  "probedAt": "2026-12-21T19:29:52.189Z"
  },
  {
   "key": "us",
@@ -3040,7 +3006,7 @@
    "singles-digimon",
    "singles-one-piece"
   ],
-  "probedAt": "2026-12-15T07:06:17.125Z"
+  "probedAt": "2026-12-21T19:29:53.272Z"
  },
  {
   "key": "vaultgamestore",
@@ -3051,11 +3017,11 @@
    "mtg-singles-all",
    "one-piece-singles",
    "mtg-singles-copy",
-   "newly-added-magic-singles",
    "riftbound-singles",
+   "newly-added-magic-singles",
    "newly-added-pokemon-singles-copy"
   ],
-  "probedAt": "2026-12-15T07:06:18.654Z"
+  "probedAt": "2026-12-21T19:29:54.886Z"
  },
  {
   "key": "vegassingles",
@@ -3068,9 +3034,9 @@
    "riftbound-singles",
    "one-piece-singles",
    "magic-the-gathering-singles",
-   "gundam-singles"
+   "high-end-singles"
   ],
-  "probedAt": "2026-12-15T07:06:19.603Z"
+  "probedAt": "2026-12-21T19:29:54.983Z"
  },
  {
   "key": "vgmxthenerdemporium",
@@ -3083,7 +3049,7 @@
    "yu-gi-oh-tcg-singles",
    "sports-cards-singles"
   ],
-  "probedAt": "2026-12-15T07:06:19.325Z"
+  "probedAt": "2026-12-21T19:29:55.806Z"
  },
  {
   "key": "victorypointlgs",
@@ -3096,7 +3062,7 @@
    "my-little-pony-tcg-singles",
    "my-little-pony-collectible-singles"
   ],
-  "probedAt": "2026-12-15T07:06:19.459Z"
+  "probedAt": "2026-12-21T19:29:56.068Z"
  },
  {
   "key": "vrarestore",
@@ -3106,7 +3072,7 @@
   "handles": [
    "singles"
   ],
-  "probedAt": "2026-12-15T07:06:21.702Z"
+  "probedAt": "2026-12-21T19:29:57.277Z"
  },
  {
   "key": "wargamesusa",
@@ -3121,17 +3087,7 @@
    "warpaints-fanatic-singles",
    "monument-hobbies-pro-acryl-singles"
   ],
-  "probedAt": "2026-12-15T07:06:21.826Z"
- },
- {
-  "key": "watsontcg",
-  "name": "WatsonTCG",
-  "base": "https://watsontcg.com",
-  "market": "US",
-  "handles": [
-   "claimed-singles"
-  ],
-  "probedAt": "2026-12-15T07:06:21.860Z"
+  "probedAt": "2026-12-21T19:29:58.227Z"
  },
  {
   "key": "wegeektogether",
@@ -3144,9 +3100,9 @@
    "reality-fracture-mtg-singles",
    "tarkir-dragonstorm-mtg-singles",
    "final-fantasy-mtg-singles",
-   "duskmourn-mtg-singles"
+   "riftbound-singles"
   ],
-  "probedAt": "2026-12-15T07:06:24.452Z"
+  "probedAt": "2026-12-21T19:30:00.475Z"
  },
  {
   "key": "wilsontradingcardco",
@@ -3157,7 +3113,7 @@
    "pokemon-singles",
    "baseball-singles"
   ],
-  "probedAt": "2026-12-15T07:06:24.190Z"
+  "probedAt": "2026-12-21T19:30:00.792Z"
  },
  {
   "key": "wolfdentcg",
@@ -3172,7 +3128,7 @@
    "new-products-no-singles",
    "all-products-excl-singles-coffee-shop-3d-print-snacks"
   ],
-  "probedAt": "2026-12-15T07:06:26.822Z"
+  "probedAt": "2026-12-21T19:30:03.259Z"
  },
  {
   "key": "wulfgaming",
@@ -3183,7 +3139,7 @@
    "all-trading-card-singles",
    "hot-tcg-singles"
   ],
-  "probedAt": "2026-12-15T07:06:28.981Z"
+  "probedAt": "2026-12-21T19:30:05.639Z"
  },
  {
   "key": "zamliytcg",
@@ -3198,7 +3154,7 @@
    "riftbound-singles",
    "lorcana-singles"
   ],
-  "probedAt": "2026-12-15T07:06:29.159Z"
+  "probedAt": "2026-12-21T19:30:05.592Z"
  },
  {
   "key": "zcgamestcg",
@@ -3213,7 +3169,7 @@
    "digimon-singles-all",
    "digimon-single-instock"
   ],
-  "probedAt": "2026-12-15T07:06:31.331Z"
+  "probedAt": "2026-12-21T19:30:07.720Z"
  },
  {
   "key": "zulusgames",
@@ -3228,6 +3184,6 @@
    "lorcana-singles",
    "magic-singles-imported"
   ],
-  "probedAt": "2026-12-15T07:06:35.993Z"
+  "probedAt": "2026-12-21T19:30:13.357Z"
  }
 ]
