@@ -43,10 +43,12 @@ for (const [name, spec] of Object.entries(site.p)) {
       if (vp === "m") {
         const btn = page.locator('header button[aria-expanded], header button[aria-haspopup], header button[aria-label*="menu" i], header summary').filter({ visible: true });
         r.headerButtons = await btn.evaluateAll((x) => x.map((e) => e.outerHTML.slice(0, 200)));
-        const menu = page.locator('button[aria-label*="menu" i], nav button:has-text("Menu"), button:has-text("Menu")').filter({ visible: true }).first();
-        if (await menu.count()) { await menu.click(); await page.waitForTimeout(900); await page.screenshot({ path: `${dir}/menu-${vp}-1.jpg`, type: "jpeg", quality: 75 });
-          r.groups = await page.evaluate(() => [...document.querySelectorAll("dialog[open] summary, dialog[open] button[aria-expanded]")].filter((e) => e.offsetWidth).map((e) => e.textContent.trim().slice(0, 30)));
-          const g = page.locator("dialog[open] summary, dialog[open] button[aria-expanded]").filter({ visible: true }).last(); if (await g.count()) { await g.click({ timeout: 3000 }).catch((e) => r.errors.push("group " + String(e).slice(0, 80))); await page.waitForTimeout(400); }
+        const menu = page.locator('header button:visible, header summary:visible').filter({ has: page.locator('svg') });
+        const at = await menu.evaluateAll((x) => { let best = -1, bx = -1; x.forEach((e, i) => { const r = e.getBoundingClientRect(); if (r.y < 62 && r.width > 20 && r.right <= innerWidth + 1 && r.x > bx && document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)?.closest("button,summary") === e) { bx = r.x; best = i; } }); return best; });
+        const pick = menu.nth(Math.max(at, 0)); r.menuBtn = await pick.evaluate((e) => e.outerHTML.slice(0, 200));;
+        if (at >= 0) { await pick.click(); await page.waitForTimeout(900); await page.screenshot({ path: `${dir}/menu-${vp}-1.jpg`, type: "jpeg", quality: 75 });
+          r.groups = await page.evaluate(() => [...document.querySelectorAll("dialog[open] summary, dialog[open] button[aria-expanded], [role=dialog] button[aria-expanded]")].filter((e) => e.offsetWidth).map((e) => e.textContent.trim().slice(0, 30)));
+          const g = page.locator("dialog[open] summary, dialog[open] button[aria-expanded], [role=dialog] button[aria-expanded]").filter({ visible: true }).last(); if (await g.count()) { await g.click({ timeout: 3000 }).catch((e) => r.errors.push("group " + String(e).slice(0, 80))); await page.waitForTimeout(400); }
           await page.evaluate(() => { const e = [...document.querySelectorAll("dialog[open],dialog[open] *,[role=dialog],[role=dialog] *,header *,nav *")].filter((x) => x.scrollHeight > x.clientHeight + 60 && /auto|scroll/.test(getComputedStyle(x).overflowY)).sort((a, c) => c.clientHeight - a.clientHeight)[0]; if (e) e.scrollTop = 700; }); await page.waitForTimeout(300);
           await page.screenshot({ path: `${dir}/menu-${vp}-2.jpg`, type: "jpeg", quality: 75 }); }
       } else {
