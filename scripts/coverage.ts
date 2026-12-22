@@ -11,9 +11,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
-import { cardsOfGroup, skipGroup, type SetFile, type SetsFile, type TcgcsvGroup, type TcgcsvPrice, type TcgcsvProduct } from "../src/lib/cards";
+import { cardsOfGroup, skipGroup, type SetFile, type SetsFile, type TcgcsvGroup, type TcgcsvProduct } from "../src/lib/cards";
 import { LIVE_GAMES, SITE, type Game } from "../src/site.config";
-import { ageMissing, groupGaps, inReleaseWindow, isShort, setKey, ygoPrefix, type ExternalGap, type SiteGaps } from "../src/lib/coverage";
+import { ageMissing, dropUncheckedSites, groupGaps, inReleaseWindow, isShort, setKey, ygoPrefix, type ExternalGap, type SiteGaps } from "../src/lib/coverage";
 
 const MODE = process.env.COVERAGE_MODE === "release" || process.env.COVERAGE_MODE === "full" ? process.env.COVERAGE_MODE : new Date().getUTCDay() === 1 ? "full" : "release";
 const DATA = process.env.DATA_DIR || path.join(process.cwd(), "data");
@@ -80,17 +80,13 @@ function ourCards(game: Game): Ours {
   return { ids, byGroup, numbers };
 }
 
-/** The sister site covering a game, its card ids (null: its data is not checked out), and its price floor. */
+/** The sister site with card pages for a game, and its card ids (null: its data is not checked out). Lorcana, Gundam and
+ *  Cyberpunk Compare are sealed only (owner, 2026-12-18), like DexCompare and YGO Compare: a card has no page there on
+ *  purpose, so only scripts/sealed-coverage.ts checks them. */
 interface Sister {
   site: string;
   ids: () => Set<number> | null;
-  floorCents?: number;
 }
-const catalogIds = (repo: string) => () => {
-  // Every product with a page: the engine files numberless inserts and oversized cards as sealed product, still a page.
-  const c = readJson<{ products: { id: number }[] } | null>(path.join(SISTERS, repo, "data/public/catalog.json"), null);
-  return c ? new Set(c.products.map((p) => p.id)) : null;
-};
 const SISTER_OF: Record<string, Sister> = {
   "one-piece": {
     site: "OP Compare",
@@ -109,9 +105,6 @@ const SISTER_OF: Record<string, Sister> = {
       return out;
     },
   },
-  lorcana: { site: "Lorcana Compare", ids: catalogIds("lorcanacompare"), floorCents: 100 },
-  gundam: { site: "Gundam Compare", ids: catalogIds("GundamCompare"), floorCents: 100 },
-  cyberpunk: { site: "Cyberpunk Compare", ids: catalogIds("cyberpunkcompare"), floorCents: 100 },
 };
 
 // ─── TCGplayer ────────────────────────────────────────────────────────────────
@@ -124,23 +117,16 @@ interface TcgGroupCards {
   numbers: string[];
   skipped: boolean;
 }
-async function tcgCards(game: Game, withPrices: boolean): Promise<{ groups: Map<number, TcgGroupCards>; cheap: Set<number>; all: TcgcsvGroup[] }> {
+async function tcgCards(game: Game): Promise<{ groups: Map<number, TcgGroupCards>; all: TcgcsvGroup[] }> {
   const all = (await tcgcsv<{ results: TcgcsvGroup[] }>(game.category, "groups")).results ?? [];
   const ours = new Set(readJson<SetsFile>(path.join(DATA, "cards", game.slug, "sets.json"), { sets: [] } as unknown as SetsFile).sets?.map((s) => s.groupId) ?? []);
   // A promo or event group keeps its first date for years and gains cards every month: TCGplayer's modifiedOn catches it.
   const pick = MODE === "full" ? all : all.filter((g) => inReleaseWindow(g.publishedOn, now) || inReleaseWindow(g.modifiedOn, now, 3, 1) || !ours.has(g.groupId));
   const groups = new Map<number, TcgGroupCards>();
-  const cheap = new Set<number>();
   for (const g of pick) {
     try {
       const products = (await tcgcsv<{ results: TcgcsvProduct[] }>(game.category, `${g.groupId}/products`)).results ?? [];
-      const prices = withPrices ? (await tcgcsv<{ results: (TcgcsvPrice & { lowPrice?: number | null; midPrice?: number | null })[] }>(game.category, `${g.groupId}/prices`)).results ?? [] : [];
       const cards = cardsOfGroup(products, []);
-      if (withPrices) {
-        const best = new Map<number, number>();
-        for (const p of prices) best.set(p.productId, Math.max(best.get(p.productId) ?? 0, Math.round(100 * (p.marketPrice ?? p.midPrice ?? p.lowPrice ?? 0))));
-        for (const c of cards) if ((best.get(c.id) ?? 0) < 100) cheap.add(c.id);
-      }
       groups.set(g.groupId, {
         name: g.name,
         abbr: g.abbreviation ?? null,
@@ -153,17 +139,7 @@ async function tcgCards(game: Game, withPrices: boolean): Promise<{ groups: Map<
       errors.push(`${game.name} / ${g.name}: ${(e as Error).message}`);
     }
   }
-  return { groups, cheap, all };
-}
-
-/** Cards a sister's US$1 floor leaves out by design: under the floor in a group older than 120 days. */
-function floorExcused(groups: Map<number, TcgGroupCards>, cheap: Set<number>): Set<number> {
-  const out = new Set<number>();
-  for (const g of groups.values()) {
-    const fresh = !g.released || now.getTime() - Date.parse(g.released) < 120 * 86_400_000;
-    if (!fresh) for (const id of g.ids) if (cheap.has(id)) out.add(id);
-  }
-  return out;
+  return { groups, all };
 }
 
 // ─── Independent card databases (full mode) ───────────────────────────────────
@@ -379,12 +355,13 @@ async function main(): Promise<void> {
   const statePath = path.join(DATA, "coverage", "state.json");
   const state = readJson<Record<string, string>>(statePath, {});
   const day = now.toISOString().slice(0, 10);
+  dropUncheckedSites(state, [SITE.name, ...Object.values(SISTER_OF).map((s) => s.site)]);
 
   for (const game of games) {
     const sister = SISTER_OF[game.slug];
     let tcg: Awaited<ReturnType<typeof tcgCards>>;
     try {
-      tcg = await tcgCards(game, !!sister?.floorCents);
+      tcg = await tcgCards(game);
     } catch (e) {
       errors.push(`${game.name}: groups list: ${(e as Error).message}`);
       continue;
@@ -395,14 +372,14 @@ async function main(): Promise<void> {
     const mine = groupGaps(kept, ours.ids);
     const read = [...kept.values()].flatMap((g) => g.ids);
     const mineStale = ageMissing(state, SITE.name, read, mine.all, day);
-    sites.push({ site: SITE.name, game: game.slug, tcgCards: mine.tcgCards, ourCards: ours.ids.size, missing: mine.missing, stale: mineStale, byFloor: 0, groups: mine.groups });
+    sites.push({ site: SITE.name, game: game.slug, tcgCards: mine.tcgCards, ourCards: ours.ids.size, missing: mine.missing, stale: mineStale, groups: mine.groups });
     counts[game.slug] = { tcg: mine.tcgCards, ours: ours.ids.size };
     if (sister) {
       const ids = sister.ids();
       if (!ids) errors.push(`${sister.site}: data not checked out`);
       else {
-        const s = groupGaps(kept, ids, sister.floorCents ? floorExcused(kept, tcg.cheap) : new Set());
-        sites.push({ site: sister.site, game: game.slug, tcgCards: s.tcgCards, ourCards: ids.size, missing: s.missing, stale: ageMissing(state, sister.site, read, s.all, day), byFloor: s.byFloor, groups: s.groups });
+        const s = groupGaps(kept, ids);
+        sites.push({ site: sister.site, game: game.slug, tcgCards: s.tcgCards, ourCards: ids.size, missing: s.missing, stale: ageMissing(state, sister.site, read, s.all, day), groups: s.groups });
         counts[game.slug].sister = { site: sister.site, cards: ids.size };
       }
     }
@@ -438,8 +415,8 @@ async function main(): Promise<void> {
 
 function markdown(r: { generatedAt: string; mode: string; sites: SiteGaps[]; external: ExternalGap[]; skippedGroups: { game: string; group: string; cards: number }[]; errors: string[] }): string {
   const L: string[] = [`# Card coverage (${r.mode}, ${r.generatedAt.slice(0, 16).replace("T", " ")} UTC)`, ""];
-  L.push("A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.", "", "## Against TCGplayer's catalogue", "", "| Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days | Left out by the US$1 floor |", "|---|---|---:|---:|---:|---:|---:|");
-  for (const s of r.sites) L.push(`| ${s.site} | ${s.game} | ${s.tcgCards} | ${s.ourCards} | ${s.missing} | ${s.stale || ""} | ${s.byFloor || ""} |`);
+  L.push("A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.", "", "## Against TCGplayer's catalogue", "", "| Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days |", "|---|---|---:|---:|---:|---:|");
+  for (const s of r.sites) L.push(`| ${s.site} | ${s.game} | ${s.tcgCards} | ${s.ourCards} | ${s.missing} | ${s.stale || ""} |`);
   L.push("");
   for (const s of r.sites.filter((x) => x.missing))
     L.push(`### ${s.site} / ${s.game}: ${s.missing} missing`, "", ...s.groups.slice(0, 25).map((g) => `- ${g.name} (${g.released ?? "no date"}): ${g.ours} of ${g.tcg}; e.g. ${g.missing.slice(0, 6).join(", ")}`), "");

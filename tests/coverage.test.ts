@@ -1,18 +1,17 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { ageMissing, groupGaps, inReleaseWindow, isShort, setKey, ygoPrefix } from "../src/lib/coverage";
+import { ageMissing, dropUncheckedSites, groupGaps, inReleaseWindow, isShort, setKey, ygoPrefix } from "../src/lib/coverage";
 
-test("groupGaps counts what a site lacks per TCGplayer group, floor-excused cards apart", () => {
+test("groupGaps counts what a site lacks per TCGplayer group", () => {
   const tcg = new Map([
     [1, { name: "Promos", released: "2024-01-01", ids: [10, 11, 12] }],
     [2, { name: "Base", released: "2024-01-01", ids: [20, 21] }],
   ]);
-  const r = groupGaps(tcg, new Set([10, 20, 21]), new Set([12]));
+  const r = groupGaps(tcg, new Set([10, 20, 21]));
   assert.equal(r.tcgCards, 5);
-  assert.equal(r.missing, 1);
-  assert.equal(r.byFloor, 1);
-  assert.deepEqual(r.groups.map((g) => [g.name, g.ours, g.missing]), [["Promos", 1, [11]]]);
+  assert.equal(r.missing, 2);
+  assert.deepEqual(r.groups.map((g) => [g.name, g.ours, g.missing]), [["Promos", 1, [11, 12]]]);
 });
 
 test("setKey matches TCGplayer's coded names with a card database's plain ones", () => {
@@ -57,4 +56,14 @@ test("ageMissing counts only cards missing two days or more, and forgets a card 
   assert.equal(ageMissing(state, "S", [1, 2], [1, 2], "2026-11-21"), 0);
   assert.equal(ageMissing(state, "S", [1, 2], [2], "2026-11-22"), 1);
   assert.deepEqual(Object.keys(state), ["S|2"]);
+});
+
+test("a site that went sealed only is not checked for cards, and its old days leave the state", () => {
+  const src = readFileSync("scripts/coverage.ts", "utf8");
+  const sisters = src.slice(src.indexOf("const SISTER_OF"), src.indexOf("// ─── TCGplayer"));
+  for (const site of ["Lorcana Compare", "Gundam Compare", "Cyberpunk Compare"]) assert.ok(!sisters.includes(site), site);
+  for (const site of ["OP Compare", "MTG Compare"]) assert.ok(sisters.includes(site), site);
+  const state = { "Lorcana Compare|501773": "2026-12-20", "OP Compare|1": "2026-12-20", "TCG Prices|2": "2026-12-20" };
+  dropUncheckedSites(state, ["TCG Prices", "OP Compare", "MTG Compare"]);
+  assert.deepEqual(Object.keys(state), ["OP Compare|1", "TCG Prices|2"]);
 });
