@@ -3,7 +3,7 @@ on:
   push:
     branches: [claude/project-thread-ugskde]
 permissions:
-  contents: read
+  contents: write
 jobs:
   shoot:
     runs-on: ubuntu-24.04
@@ -22,3 +22,15 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "${{ matrix.site }}-${{ matrix.vp }}", path: out, retention-days: 5 }
+  collect:
+    needs: shoot
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: res }
+      - run: |
+          rm -rf results && mv res results && git add -A results
+          git -c user.name=shoot -c user.email=actions@users.noreply.github.com commit -qm "Screenshots" && git push -q origin HEAD:claude/project-thread-ugskde
