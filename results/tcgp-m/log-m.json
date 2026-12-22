@@ -5,19 +5,24 @@
   ],
   "path": "/",
   "status": 200,
-  "h": 4287,
+  "h": 4194,
   "over": 0,
-  "broken": [
-   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg"
-  ],
+  "broken": [],
   "sections": [
    "164 H1 TCG Booster Box Prices",
-   "512 H2 The most in-demand booster boxes and cases",
-   "982 H2 Buying guides and price analysis",
-   "1383 H2 Today's top deals",
-   "1868 H2 Pick your game",
-   "2395 H2 Frequently asked questions"
+   "453 H2 The most in-demand booster boxes and cases",
+   "906 H2 Buying guides and price analysis",
+   "1290 H2 Today's top deals",
+   "1775 H2 Pick your game",
+   "2302 H2 Frequently asked questions",
+   "21 H2 Your shortlist"
   ],
+  "clean": {
+   "h1": "TCG Booster Box Prices",
+   "h1bg": "rgb(255, 255, 255) rgb(255, 255, 255)",
+   "best": null,
+   "links": null
+  },
   "headerButtons": [
    "<button type=\"button\" data-nav-trigger=\"true\" aria-label=\"Games menu\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\":R916kq:-panel\" class=\"absolute right-0.5 top-1/2 flex h-6 w-6 -translat",
    "<button type=\"button\" data-nav-trigger=\"true\" aria-label=\"Sealed menu\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\":Rh16kq:-panel\" class=\"absolute right-0.5 top-1/2 flex h-6 w-6 -transla",
@@ -34,45 +39,59 @@
   ],
   "path": "/sealed",
   "status": 200,
-  "h": 7327,
+  "h": 7438,
   "over": 0,
   "broken": [],
   "sections": [
-   "83 H1 TCG booster box and sealed prices",
-   "422 H2 Booster boxes",
-   "833 H2 Cases",
-   "1243 H2 Illumineer's Troves",
-   "1654 H2 Booster packs",
-   "2064 H2 Starter decks",
-   "2475 H2 Structure decks",
-   "2885 H2 Deck displays",
-   "3296 H2 Tins",
-   "3706 H2 Special editions",
-   "4117 H2 Collections and gift sets",
-   "4527 H2 Prerelease kits",
-   "4938 H2 Decks",
-   "5348 H2 Other sealed",
-   "21 H2 Your shortlist"
-  ]
+   "115 H1 TCG booster box and sealed prices",
+   "565 H2 Booster boxes",
+   "976 H2 Cases",
+   "1386 H2 Illumineer's Troves",
+   "1797 H2 Booster packs",
+   "2207 H2 Starter decks",
+   "2618 H2 Structure decks",
+   "3028 H2 Deck displays",
+   "3439 H2 Tins",
+   "3849 H2 Special editions",
+   "4260 H2 Collections and gift sets",
+   "4670 H2 Prerelease kits",
+   "5081 H2 Decks",
+   "5491 H2 Other sealed"
+  ],
+  "clean": {
+   "h1": "TCG booster box and sealed prices",
+   "h1bg": "rgb(237, 237, 239) rgb(237, 237, 239)",
+   "best": null,
+   "links": null
+  }
  },
  "product": {
   "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to fetch RSC payload for https://tcgprices.app/games. Falling back to browser navigation. TypeError: Failed to fetch\n    at f (https://tcgprices.app/_next/static/chunks/2117-79fcf7e774dcf497.js",
    "Failed to load resource: net::ERR_FAILED"
   ],
   "path": "/card/star-trek-collector-booster-display",
   "status": 200,
-  "h": 9128,
+  "h": 8983,
   "over": 0,
   "broken": [],
   "sections": [
-   "2451 H2 Price history",
-   "108 H2 Product facts",
-   "109 H1 Star Trek - Collector Booster Display  price",
-   "406 H2 Where to buy it now: 213 stores in stock",
-   "3714 H2 Is Star Trek - Collector Booster Display worth it?",
-   "4874 H2 The cards worth pulling from Star Trek",
-   "6355 H2 More from Star Trek"
-  ]
+   "2396 H2 Price history",
+   "110 H2 Product facts",
+   "111 H1 Star Trek - Collector Booster Display  price",
+   "407 H2 Where to buy it now: 219 stores in stock",
+   "3659 H2 Is Star Trek - Collector Booster Display worth it?",
+   "4875 H2 The cards worth pulling from Star Trek",
+   "6356 H2 More from Star Trek",
+   "21 H2 Your shortlist"
+  ],
+  "clean": {
+   "h1": "Star Trek - Collector Booster Display  price",
+   "h1bg": "rgb(17, 18, 22) rgb(17, 18, 22)",
+   "best": null,
+   "links": null
+  }
  },
  "game": {
   "errors": [
@@ -80,16 +99,22 @@
   ],
   "path": "/games/pokemon",
   "status": 200,
-  "h": 7856,
+  "h": 8023,
   "over": 0,
   "broken": [],
   "sections": [
-   "212 H1 Pokémon prices",
-   "864 H2 Pokémon booster boxes",
-   "1859 H2 Pokémon starter decks",
-   "2854 H2 Every Pokémon set, newest first",
-   "5305 H2 Pokémon quick answers"
-  ]
+   "105 H1 Pokémon prices",
+   "756 H2 Pokémon booster boxes",
+   "1871 H2 Pokémon starter decks",
+   "2986 H2 Every Pokémon set, newest first",
+   "5357 H2 Pokémon quick answers"
+  ],
+  "clean": {
+   "h1": "Pokémon prices",
+   "h1bg": "rgb(237, 237, 239) rgb(237, 237, 239)",
+   "best": null,
+   "links": null
+  }
  },
  "list": {
   "errors": [
@@ -97,12 +122,19 @@
   ],
   "path": "/sealed/booster-box",
   "status": 200,
-  "h": 8348,
+  "h": 9123,
   "over": 0,
   "broken": [],
   "sections": [
-   "109 H1 TCG booster boxes"
-  ]
+   "13 H1 TCG booster boxes",
+   "21 H2 Your shortlist"
+  ],
+  "clean": {
+   "h1": "TCG booster boxes",
+   "h1bg": "rgb(237, 237, 239) rgb(237, 237, 239)",
+   "best": null,
+   "links": null
+  }
  },
  "search": {
   "errors": [
@@ -110,13 +142,19 @@
   ],
   "path": "/search?q=booster+box",
   "status": 200,
-  "h": 7125,
+  "h": 7089,
   "over": 0,
   "broken": [],
   "sections": [
-   "90 H1 Search",
-   "4848 H2 Single cards"
-  ]
+   "116 H1 Search",
+   "4874 H2 Single cards"
+  ],
+  "clean": {
+   "h1": "Search",
+   "h1bg": "rgb(17, 18, 22) rgb(17, 18, 22)",
+   "best": null,
+   "links": null
+  }
  },
  "singles": {
   "errors": [
@@ -124,16 +162,22 @@
   ],
   "path": "/singles",
   "status": 200,
-  "h": 7054,
+  "h": 7053,
   "over": 0,
   "broken": [],
   "sections": [
-   "136 H1 Single card prices for every game",
-   "457 H2 Pokémon: biggest rises this week",
-   "2105 H2 Most valuable Pokémon cards",
-   "3689 H2 Every game",
+   "103 H1 Single card prices for every game",
+   "423 H2 Pokémon: biggest rises this week",
+   "2071 H2 Most valuable Pokémon cards",
+   "3655 H2 Every game",
    "21 H2 Your shortlist"
-  ]
+  ],
+  "clean": {
+   "h1": "Single card prices for every game",
+   "h1bg": "rgb(237, 237, 239) rgb(237, 237, 239)",
+   "best": null,
+   "links": null
+  }
  },
  "stores": {
   "errors": [
@@ -145,16 +189,22 @@
   "over": 0,
   "broken": [],
   "sections": [
-   "-18 H1 TCG stores we compare",
-   "372 H2 United States",
-   "1462 H2 Europe",
-   "2552 H2 Canada",
-   "3642 H2 United Kingdom",
-   "4732 H2 Australia",
-   "5822 H2 Singapore",
-   "6965 H2 Suggest a store",
+   "23 H1 TCG stores we compare",
+   "413 H2 United States",
+   "1503 H2 Europe",
+   "2593 H2 Canada",
+   "3683 H2 United Kingdom",
+   "4773 H2 Australia",
+   "5863 H2 Singapore",
+   "7006 H2 Suggest a store",
    "21 H2 Your shortlist"
-  ]
+  ],
+  "clean": {
+   "h1": "TCG stores we compare",
+   "h1bg": "rgb(237, 237, 239) rgb(237, 237, 239)",
+   "best": null,
+   "links": null
+  }
  },
  "guides": {
   "errors": [
@@ -164,24 +214,16 @@
   "status": 200,
   "h": 15803,
   "over": 0,
-  "broken": [
-   "https://tcgplayer-cdn.tcgplayer.com/product/735366_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/714851_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/714848_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/735044_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/735044_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/735055_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/735366_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/729782_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/737881_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg",
-   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg"
-  ],
+  "broken": [],
   "sections": [
-   "-112 H1 TCG guides"
-  ]
+   "-107 H1 TCG guides",
+   "21 H2 Your shortlist"
+  ],
+  "clean": {
+   "h1": "TCG guides",
+   "h1bg": "rgb(17, 18, 22) rgb(17, 18, 22)",
+   "best": null,
+   "links": null
+  }
  }
 }
