@@ -1,0 +1,187 @@
+{
+ "home": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/",
+  "status": 200,
+  "h": 4287,
+  "over": 0,
+  "broken": [
+   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg"
+  ],
+  "sections": [
+   "164 H1 TCG Booster Box Prices",
+   "512 H2 The most in-demand booster boxes and cases",
+   "982 H2 Buying guides and price analysis",
+   "1383 H2 Today's top deals",
+   "1868 H2 Pick your game",
+   "2395 H2 Frequently asked questions"
+  ],
+  "headerButtons": [
+   "<button type=\"button\" data-nav-trigger=\"true\" aria-label=\"Games menu\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\":R916kq:-panel\" class=\"absolute right-0.5 top-1/2 flex h-6 w-6 -translat",
+   "<button type=\"button\" data-nav-trigger=\"true\" aria-label=\"Sealed menu\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\":Rh16kq:-panel\" class=\"absolute right-0.5 top-1/2 flex h-6 w-6 -transla",
+   "<button type=\"button\" data-nav-trigger=\"true\" aria-label=\"Sets menu\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\":R1116kq:-panel\" class=\"absolute right-0.5 top-1/2 flex h-6 w-6 -translat",
+   "<button type=\"button\" data-nav-trigger=\"true\" aria-label=\"Deals menu\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\":R1916kq:-panel\" class=\"absolute right-0.5 top-1/2 flex h-6 w-6 -transla",
+   "<button type=\"button\" data-nav-trigger=\"true\" aria-label=\"More menu\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-controls=\":R1h16kq:-panel\" class=\"absolute right-0.5 top-1/2 flex h-6 w-6 -translat",
+   "<button type=\"button\" aria-label=\"Menu\" aria-haspopup=\"dialog\" aria-expanded=\"false\" aria-controls=\"site-menu\" class=\"inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border bor"
+  ],
+  "fail": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('button[aria-label*=\"menu\" i], nav button:has-text(\"Menu\"), button:has-text(\"Menu\")').first()\n    - locator resolved to <button type=\"button\" aria-haspopup=\"true\" aria-expanded=\"false\" data-nav-trigger=\"true\" ar"
+ },
+ "sealed": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/sealed",
+  "status": 200,
+  "h": 7327,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "83 H1 TCG booster box and sealed prices",
+   "422 H2 Booster boxes",
+   "833 H2 Cases",
+   "1243 H2 Illumineer's Troves",
+   "1654 H2 Booster packs",
+   "2064 H2 Starter decks",
+   "2475 H2 Structure decks",
+   "2885 H2 Deck displays",
+   "3296 H2 Tins",
+   "3706 H2 Special editions",
+   "4117 H2 Collections and gift sets",
+   "4527 H2 Prerelease kits",
+   "4938 H2 Decks",
+   "5348 H2 Other sealed",
+   "21 H2 Your shortlist"
+  ]
+ },
+ "product": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/card/star-trek-collector-booster-display",
+  "status": 200,
+  "h": 9128,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "2451 H2 Price history",
+   "108 H2 Product facts",
+   "109 H1 Star Trek - Collector Booster Display  price",
+   "406 H2 Where to buy it now: 213 stores in stock",
+   "3714 H2 Is Star Trek - Collector Booster Display worth it?",
+   "4874 H2 The cards worth pulling from Star Trek",
+   "6355 H2 More from Star Trek"
+  ]
+ },
+ "game": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/games/pokemon",
+  "status": 200,
+  "h": 7856,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "212 H1 Pokémon prices",
+   "864 H2 Pokémon booster boxes",
+   "1859 H2 Pokémon starter decks",
+   "2854 H2 Every Pokémon set, newest first",
+   "5305 H2 Pokémon quick answers"
+  ]
+ },
+ "list": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/sealed/booster-box",
+  "status": 200,
+  "h": 8348,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "109 H1 TCG booster boxes"
+  ]
+ },
+ "search": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/search?q=booster+box",
+  "status": 200,
+  "h": 7125,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "90 H1 Search",
+   "4848 H2 Single cards"
+  ]
+ },
+ "singles": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/singles",
+  "status": 200,
+  "h": 7054,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "136 H1 Single card prices for every game",
+   "457 H2 Pokémon: biggest rises this week",
+   "2105 H2 Most valuable Pokémon cards",
+   "3689 H2 Every game",
+   "21 H2 Your shortlist"
+  ]
+ },
+ "stores": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/stores",
+  "status": 200,
+  "h": 9288,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "-18 H1 TCG stores we compare",
+   "372 H2 United States",
+   "1462 H2 Europe",
+   "2552 H2 Canada",
+   "3642 H2 United Kingdom",
+   "4732 H2 Australia",
+   "5822 H2 Singapore",
+   "6965 H2 Suggest a store",
+   "21 H2 Your shortlist"
+  ]
+ },
+ "guides": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/blog",
+  "status": 200,
+  "h": 15803,
+  "over": 0,
+  "broken": [
+   "https://tcgplayer-cdn.tcgplayer.com/product/735366_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/714851_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/714848_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/735044_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/735044_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/735055_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/735366_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/729782_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/737881_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg",
+   "https://tcgplayer-cdn.tcgplayer.com/product/714850_in_1000x1000.jpg"
+  ],
+  "sections": [
+   "-112 H1 TCG guides"
+  ]
+ }
+}

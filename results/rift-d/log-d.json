@@ -1,0 +1,240 @@
+{
+ "home": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/",
+  "status": 200,
+  "h": 4818,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "178 H1 Riftbound Card Prices",
+   "734 H2 Cases and booster boxes, newest first",
+   "1142 H2 Latest guides & news",
+   "1756 H2 Most popular Riftbound cards",
+   "2216 H2 Today's Top Deals",
+   "2697 H2 Explore the database",
+   "3022 H2 RiftCompare Premium",
+   "3220 H2 Guides, news & market updates",
+   "3872 H2 Riftbound prices in Australia, the US, the UK, Singapore, Ca"
+  ],
+  "headerButtons": [
+   "<button type=\"button\" aria-label=\"Singles menu\" aria-expanded=\"false\" aria-controls=\":Rchal2lkq:-p0\" aria-haspopup=\"true\" class=\"inline-flex items-center self-stretch rounded-r-lg pl-1 pr-2.5 hover:te",
+   "<button type=\"button\" aria-label=\"Sealed menu\" aria-expanded=\"false\" aria-controls=\":Rchal2lkq:-p1\" aria-haspopup=\"true\" class=\"inline-flex items-center self-stretch rounded-r-lg pl-1 pr-2.5 hover:tex",
+   "<button type=\"button\" aria-label=\"Guides menu\" aria-expanded=\"false\" aria-controls=\":Rchal2lkq:-p2\" aria-haspopup=\"true\" class=\"inline-flex items-center self-stretch rounded-r-lg pl-1 pr-2.5 hover:tex",
+   "<button type=\"button\" aria-label=\"Deals &amp; market menu\" aria-expanded=\"false\" aria-controls=\":Rchal2lkq:-p3\" aria-haspopup=\"true\" class=\"inline-flex items-center self-stretch rounded-r-lg pl-1 pr-2",
+   "<button aria-label=\"Change market — currently US, United States\" aria-expanded=\"false\" class=\"flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-lg border border-transparent px-2 py-2 te",
+   "<button type=\"button\" data-menu-button=\"\" aria-label=\"Open menu\" title=\"Menu: every page\" aria-expanded=\"false\" aria-haspopup=\"dialog\" class=\"tap-icon rounded-lg text-slate-200 transition-colors hover"
+  ]
+ },
+ "browse": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/browse",
+  "status": 200,
+  "h": 12065,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "97 H2 Filters",
+   "-22 H1 Riftbound Card List",
+   "10370 H2 Read next",
+   "21 H2 Your shortlist"
+  ]
+ },
+ "sealed": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/sealed",
+  "status": 200,
+  "h": 23998,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "-3 H1 Sealed Products",
+   "286 H2 Filters",
+   "329 H2 Booster Boxes7 · cheapest first",
+   "1130 H2 Booster Cases5 · cheapest first",
+   "1932 H2 Proving Grounds1 · cheapest first",
+   "2359 H2 Proving Grounds Cases1 · cheapest first",
+   "2759 H2 Box Sets2 · cheapest first",
+   "3175 H2 Bundle Cases3 · cheapest first",
+   "3595 H2 Pre-Rift Event Kits4 · cheapest first",
+   "4015 H2 Pre-Rift Kits4 · cheapest first",
+   "4416 H2 Showdown Decks Displays2 · cheapest first",
+   "4836 H2 Champion Deck (Rumble) Displays1 · cheapest first",
+   "5266 H2 Champion Deck (Vi) Displays1 · cheapest first",
+   "5696 H2 Champion Deck (Jinx) Displays1 · cheapest first",
+   "6126 H2 Champion Deck (Fiora) Displays1 · cheapest first",
+   "6556 H2 Champion Deck (Vex) Displays1 · cheapest first",
+   "6986 H2 Champion Deck (Lee Sin) Displays1 · cheapest first",
+   "7416 H2 Champion Deck (Viktor) Displays1 · cheapest first",
+   "7846 H2 Showdown Decks3 · cheapest first",
+   "8276 H2 Champion Deck (Vi)1 · cheapest first",
+   "8706 H2 Champion Decks6 · cheapest first",
+   "9514 H2 Champion Deck (Rumble)1 · cheapest first",
+   "9944 H2 Champion Deck (Vex)1 · cheapest first",
+   "10374 H2 Champion Deck (Jinx)1 · cheapest first",
+   "10804 H2 Champion Deck (Fiora)1 · cheapest first",
+   "11234 H2 Champion Deck (Fiona)1 · cheapest first",
+   "11664 H2 Champion Deck (Lee Sin)1 · cheapest first",
+   "12094 H2 Champion Deck (Viktor)1 · cheapest first",
+   "12524 H2 Champion Deck Set (4)1 · cheapest first",
+   "12954 H2 Bundles5 · cheapest first",
+   "13762 H2 Starter Sets8 · cheapest first",
+   "14570 H2 Nexus Night Packs5 · cheapest first",
+   "15378 H2 Sleeved Booster (Art Set)5 · cheapest first",
+   "16186 H2 Sleeved Boosters5 · cheapest first",
+   "16994 H2 Booster Packs6 · cheapest first",
+   "17802 H2 Bulk Runes Cases2 · cheapest first",
+   "18232 H2 Bulk Runes2 · cheapest first",
+   "18662 H2 Other sealed1 · cheapest first",
+   "19092 H2 Worlds 2026 Edition1 · cheapest first",
+   "19522 H2 T1 Player Bundles1 · cheapest first",
+   "19952 H2 K/DA Couture Collections1 · cheapest first",
+   "20382 H2 T1 Signature Edition1 · cheapest first",
+   "20821 H2 Riftbound booster box prices in the United States (USD)",
+   "21227 H2 Riot exclusives: resale prices",
+   "21878 H2 Read next",
+   "22120 H2 Search the big marketplaces too",
+   "21 H2 Your shortlist"
+  ]
+ },
+ "card": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/card/astral-heron-ven-044",
+  "status": 200,
+  "h": 8352,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "191 H1 Astral Heron",
+   "800 H2 Price history & where to buy Astral Heron",
+   "866 H2 Price comparison (25) · the United States",
+   "2381 H2 Price history (USD · lowest price)",
+   "2785 H2 About Astral Heron",
+   "3398 H2 Frequently asked questions",
+   "3888 H2 Astral Heron price by market",
+   "4982 H2 Card details",
+   "5208 H2 Do more with this price",
+   "5332 H2 Read next",
+   "5566 H2 Also available on eBay",
+   "5988 H2 Decks using Astral Heron",
+   "6134 H2 Cheaper Calm units in Vendetta",
+   "6600 H2 More Calm cards from Vendetta"
+  ]
+ },
+ "product": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/sealed/rad-booster-box",
+  "status": 200,
+  "h": 3719,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "226 H1 Radiance Booster Box prices",
+   "1786 H2 Is this box worth it?",
+   "2209 H2 Questions",
+   "21 H2 Your shortlist"
+  ]
+ },
+ "sets": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/sets",
+  "status": 200,
+  "h": 2996,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "166 H1 Riftbound sets — card lists & prices",
+   "329 H2 In short",
+   "479 H2 Released sets",
+   "711 H2 Upcoming & unreleased",
+   "842 H2 About Riftbound sets",
+   "1177 H2 Read next",
+   "1398 H2 Frequently asked questions",
+   "21 H2 Your shortlist"
+  ]
+ },
+ "movers": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/movers",
+  "status": 200,
+  "h": 9337,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "31 H1 Riftbound price movers — this week",
+   "150 H2 Shop the top risers",
+   "506 H2 In short",
+   "5143 H2 Search and sort every mover",
+   "5857 H2 Most searched this week",
+   "6486 H2 Read next",
+   "6728 H2 Know what a card should cost",
+   "7100 H2 Browse Riftbound prices by set",
+   "7338 H2 Frequently asked questions",
+   "7721 H2 How RiftCompare tracks price movers"
+  ]
+ },
+ "stores": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/stores",
+  "status": 200,
+  "h": 3164,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "302 H1 Know exactly where your prices stand — every day",
+   "838 H2 What's included",
+   "1192 H2 How it works",
+   "1457 H2 Subscribe — $79.99/month",
+   "1663 H2 Read next"
+  ]
+ },
+ "guides": {
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "path": "/blog",
+  "status": 200,
+  "h": 3258,
+  "over": 0,
+  "broken": [],
+  "sections": [
+   "166 H1 Blog",
+   "463 H2 Latest",
+   "738 H2 Riftbound Singed Spoiler: Mad Chemist Legend",
+   "738 H2 Riftbound Bans Nov 2026: Riven, Baited Hook +8",
+   "738 H2 Riftbound Radiance Price Guide: What Every Card Costs Now",
+   "1167 H2 Radiance Signature Card Prices Now: Every One Is Down",
+   "1167 H2 The Riftbound Market After Radiance: How Fast a Set's Prices",
+   "1167 H2 K/DA Couture Collection and Worlds 2026 Edition: What's in E",
+   "1623 H2 Legacy Champion Decks and Proving Grounds 2",
+   "1623 H2 Where to Buy Riftbound Legacy: Store Guide",
+   "1623 H2 Legacy Pre-Orders Are Already Selling Out",
+   "1886 H2 Browse by topic"
+  ]
+ }
+}
