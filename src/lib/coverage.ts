@@ -23,8 +23,6 @@ export interface SiteGaps {
   missing: number;
   /** Of the missing, cards missing for two days or more (the import has had its chance): what turns the ops monitor red. */
   stale: number;
-  /** Of the missing, cards the site's own price floor leaves out on purpose (under the floor, set older than its fresh window). */
-  byFloor: number;
   groups: GroupGap[];
 }
 
@@ -47,25 +45,21 @@ export const MAX_IDS = 60;
 export function groupGaps(
   tcg: ReadonlyMap<number, { name: string; released: string | null; ids: readonly number[] }>,
   have: ReadonlySet<number>,
-  excused: ReadonlySet<number> = new Set(),
-): { groups: GroupGap[]; tcgCards: number; missing: number; byFloor: number; all: number[] } {
+): { groups: GroupGap[]; tcgCards: number; missing: number; all: number[] } {
   const groups: GroupGap[] = [];
   let tcgCards = 0;
   let missing = 0;
-  let byFloor = 0;
   const all: number[] = [];
   for (const [groupId, g] of tcg) {
     tcgCards += g.ids.length;
     const lack = g.ids.filter((id) => !have.has(id));
-    const real = lack.filter((id) => !excused.has(id));
-    byFloor += lack.length - real.length;
-    if (!real.length) continue;
-    missing += real.length;
-    all.push(...real);
-    groups.push({ groupId, name: g.name, released: g.released, tcg: g.ids.length, ours: g.ids.length - lack.length, missing: real.slice(0, MAX_IDS) });
+    if (!lack.length) continue;
+    missing += lack.length;
+    all.push(...lack);
+    groups.push({ groupId, name: g.name, released: g.released, tcg: g.ids.length, ours: g.ids.length - lack.length, missing: lack.slice(0, MAX_IDS) });
   }
   groups.sort((a, b) => b.tcg - b.ours - (a.tcg - a.ours) || a.groupId - b.groupId);
-  return { groups, tcgCards, missing, byFloor, all };
+  return { groups, tcgCards, missing, all };
 }
 
 /** A set name as two sources can agree on it: lower case, accents, punctuation and a leading "SV08:"-style code removed. */
@@ -116,4 +110,10 @@ export function ageMissing(state: Record<string, string>, site: string, read: re
     if (Date.parse(day) - Date.parse(state[k]) >= 2 * 86_400_000) stale++;
   }
   return stale;
+}
+
+/** Forget the days of sites the audit no longer checks for cards (a site that went sealed only), in place. */
+export function dropUncheckedSites(state: Record<string, string>, checked: readonly string[]): void {
+  const keep = new Set(checked);
+  for (const k of Object.keys(state)) if (!keep.has(k.slice(0, k.lastIndexOf("|")))) delete state[k];
 }

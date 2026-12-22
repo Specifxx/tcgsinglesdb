@@ -438,3 +438,11 @@ gzipped), and finds its card by exact id inside it. Never by title. Each item is
 that same printing from data/offers (the card page's rows), cheapest first, one per store, linked straight to the store
 (unpaid). An open route like the others: GET only, CORS-open, CDN a day. The bucket index is built once per instance from the
 games' search files.
+
+## 2026-12-22: The card coverage guard no longer checks Lorcana, Gundam and Cyberpunk Compare for cards
+
+Those three sites went sealed only on 18 Dec (owner), so the 21 Dec audit counted 2,792 of their cards as missing and would have
+opened the gaps issue and turned the ops monitor red the next day. `scripts/coverage.ts` compares cards only with sites that have
+card pages (OP Compare, MTG Compare); the US$1 floor code served only those three and is gone; `state.json` forgets sites no longer
+checked. Their sealed products are still checked daily by `scripts/sealed-coverage.ts`, and their games' cards here on this site.
+If one brings cards back, add it to `SISTER_OF` again.
