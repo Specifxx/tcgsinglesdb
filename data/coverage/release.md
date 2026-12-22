@@ -1,51 +1,44 @@
-# Card coverage (release, 2026-12-20 02:26 UTC)
+# Card coverage (release, 2026-12-22 03:44 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
 ## Against TCGplayer's catalogue
 
-| Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days | Left out by the US$1 floor |
-|---|---|---:|---:|---:|---:|---:|
-| TCG Prices | pokemon | 1751 | 28847 | 0 |  |  |
-| TCG Prices | magic | 21484 | 106744 | 0 |  |  |
-| MTG Compare | magic | 21484 | 106755 | 0 |  |  |
-| TCG Prices | yugioh | 499 | 46804 | 0 |  |  |
-| TCG Prices | one-piece | 1551 | 7649 | 0 |  |  |
-| OP Compare | one-piece | 1551 | 7658 | 0 |  |  |
-| TCG Prices | lorcana | 229 | 3802 | 0 |  |  |
-| Lorcana Compare | lorcana | 229 | 376 | 169 |  | 57 |
-| TCG Prices | riftbound | 36 | 1815 | 0 |  |  |
-| TCG Prices | pokemon-japan | 353 | 30676 | 0 |  |  |
-| TCG Prices | star-wars-unlimited | 6 | 9788 | 0 |  |  |
-| TCG Prices | gundam | 0 | 2035 | 0 |  |  |
-| Gundam Compare | gundam | 0 | 138 | 0 |  |  |
-| TCG Prices | flesh-and-blood | 170 | 10470 | 0 |  |  |
-| TCG Prices | digimon | 308 | 9677 | 0 |  |  |
-| TCG Prices | dragon-ball-fusion-world | 285 | 4541 | 0 |  |  |
-| TCG Prices | union-arena | 363 | 7610 | 0 |  |  |
-| TCG Prices | weiss-schwarz | 638 | 32504 | 0 |  |  |
-| TCG Prices | cardfight-vanguard | 416 | 27342 | 0 |  |  |
-| TCG Prices | sorcery | 0 | 3124 | 0 |  |  |
-| TCG Prices | grand-archive | 646 | 6066 | 0 |  |  |
-| TCG Prices | hololive | 0 | 2286 | 0 |  |  |
-| TCG Prices | godzilla | 286 | 1228 | 0 |  |  |
-| TCG Prices | cyberpunk | 0 | 537 | 0 |  |  |
-| Cyberpunk Compare | cyberpunk | 0 | 17 | 0 |  |  |
-| TCG Prices | final-fantasy | 113 | 5747 | 0 |  |  |
-| TCG Prices | dragon-ball-super-masters | 1592 | 11981 | 0 |  |  |
-| TCG Prices | shadowverse-evolve | 594 | 8014 | 0 |  |  |
-| TCG Prices | universus | 106 | 8557 | 0 |  |  |
-| TCG Prices | naruto | 0 | 3 | 0 |  |  |
-| TCG Prices | elestrals | 143 | 3316 | 0 |  |  |
-| TCG Prices | cookierun-braverse | 0 | 2287 | 0 |  |  |
-| TCG Prices | palworld | 96 | 744 | 0 |  |  |
-| TCG Prices | wixoss | 0 | 4448 | 0 |  |  |
-| TCG Prices | battle-spirits-saga | 0 | 1842 | 0 |  |  |
-| TCG Prices | alpha-clash | 0 | 2296 | 0 |  |  |
-
-### Lorcana Compare / lorcana: 169 missing
-
-- Disney Lorcana Promo Cards (2023-07-01): 3 of 229; e.g. 501773, 501777, 502012, 502013, 510149, 518411
+| Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days |
+|---|---|---:|---:|---:|---:|
+| TCG Prices | pokemon | 1937 | 28847 | 0 |  |
+| TCG Prices | magic | 26417 | 106744 | 0 |  |
+| MTG Compare | magic | 26417 | 106755 | 0 |  |
+| TCG Prices | yugioh | 386 | 46804 | 0 |  |
+| TCG Prices | one-piece | 88 | 7649 | 0 |  |
+| OP Compare | one-piece | 88 | 7658 | 0 |  |
+| TCG Prices | lorcana | 229 | 3802 | 0 |  |
+| TCG Prices | riftbound | 6 | 1815 | 0 |  |
+| TCG Prices | pokemon-japan | 353 | 30676 | 0 |  |
+| TCG Prices | star-wars-unlimited | 6 | 9788 | 0 |  |
+| TCG Prices | gundam | 0 | 2035 | 0 |  |
+| TCG Prices | flesh-and-blood | 28 | 10470 | 0 |  |
+| TCG Prices | digimon | 308 | 9677 | 0 |  |
+| TCG Prices | dragon-ball-fusion-world | 360 | 4616 | 0 |  |
+| TCG Prices | union-arena | 363 | 7610 | 0 |  |
+| TCG Prices | weiss-schwarz | 638 | 32504 | 0 |  |
+| TCG Prices | cardfight-vanguard | 416 | 27342 | 0 |  |
+| TCG Prices | sorcery | 0 | 3124 | 0 |  |
+| TCG Prices | grand-archive | 646 | 6066 | 0 |  |
+| TCG Prices | hololive | 0 | 2286 | 0 |  |
+| TCG Prices | godzilla | 286 | 1228 | 0 |  |
+| TCG Prices | cyberpunk | 0 | 537 | 0 |  |
+| TCG Prices | final-fantasy | 113 | 5747 | 0 |  |
+| TCG Prices | dragon-ball-super-masters | 1592 | 11981 | 0 |  |
+| TCG Prices | shadowverse-evolve | 0 | 8014 | 0 |  |
+| TCG Prices | universus | 106 | 8557 | 0 |  |
+| TCG Prices | naruto | 0 | 3 | 0 |  |
+| TCG Prices | elestrals | 135 | 3316 | 0 |  |
+| TCG Prices | cookierun-braverse | 0 | 2287 | 0 |  |
+| TCG Prices | palworld | 96 | 744 | 0 |  |
+| TCG Prices | wixoss | 0 | 4448 | 0 |  |
+| TCG Prices | battle-spirits-saga | 0 | 1842 | 0 |  |
+| TCG Prices | alpha-clash | 0 | 2296 | 0 |  |
 
 ## Groups skipped on purpose (tokens, art series, supplies)
 

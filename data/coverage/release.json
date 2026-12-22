@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-20T02:26:45.697Z",
+ "generatedAt": "2026-12-22T03:44:30.093Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 1751,
+   "tcg": 1937,
    "ours": 28847
   },
   "magic": {
-   "tcg": 21484,
+   "tcg": 26417,
    "ours": 106744,
    "sister": {
     "site": "MTG Compare",
@@ -15,11 +15,11 @@
    }
   },
   "yugioh": {
-   "tcg": 499,
+   "tcg": 386,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 1551,
+   "tcg": 88,
    "ours": 7649,
    "sister": {
     "site": "OP Compare",
@@ -28,14 +28,10 @@
   },
   "lorcana": {
    "tcg": 229,
-   "ours": 3802,
-   "sister": {
-    "site": "Lorcana Compare",
-    "cards": 376
-   }
+   "ours": 3802
   },
   "riftbound": {
-   "tcg": 36,
+   "tcg": 6,
    "ours": 1815
   },
   "pokemon-japan": {
@@ -48,14 +44,10 @@
   },
   "gundam": {
    "tcg": 0,
-   "ours": 2035,
-   "sister": {
-    "site": "Gundam Compare",
-    "cards": 138
-   }
+   "ours": 2035
   },
   "flesh-and-blood": {
-   "tcg": 170,
+   "tcg": 28,
    "ours": 10470
   },
   "digimon": {
@@ -63,8 +55,8 @@
    "ours": 9677
   },
   "dragon-ball-fusion-world": {
-   "tcg": 285,
-   "ours": 4541
+   "tcg": 360,
+   "ours": 4616
   },
   "union-arena": {
    "tcg": 363,
@@ -96,11 +88,7 @@
   },
   "cyberpunk": {
    "tcg": 0,
-   "ours": 537,
-   "sister": {
-    "site": "Cyberpunk Compare",
-    "cards": 17
-   }
+   "ours": 537
   },
   "final-fantasy": {
    "tcg": 113,
@@ -111,7 +99,7 @@
    "ours": 11981
   },
   "shadowverse-evolve": {
-   "tcg": 594,
+   "tcg": 0,
    "ours": 8014
   },
   "universus": {
@@ -123,7 +111,7 @@
    "ours": 3
   },
   "elestrals": {
-   "tcg": 143,
+   "tcg": 135,
    "ours": 3316
   },
   "cookierun-braverse": {
@@ -151,61 +139,55 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 1751,
+   "tcgCards": 1937,
    "ourCards": 28847,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 21484,
+   "tcgCards": 26417,
    "ourCards": 106744,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 21484,
+   "tcgCards": 26417,
    "ourCards": 106755,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 499,
+   "tcgCards": 386,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 1551,
+   "tcgCards": 88,
    "ourCards": 7649,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 1551,
+   "tcgCards": 88,
    "ourCards": 7658,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -215,97 +197,15 @@
    "ourCards": 3802,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
-  },
-  {
-   "site": "Lorcana Compare",
-   "game": "lorcana",
-   "tcgCards": 229,
-   "ourCards": 376,
-   "missing": 169,
-   "stale": 0,
-   "byFloor": 57,
-   "groups": [
-    {
-     "groupId": 23234,
-     "name": "Disney Lorcana Promo Cards",
-     "released": "2023-07-01",
-     "tcg": 229,
-     "ours": 3,
-     "missing": [
-      501773,
-      501777,
-      502012,
-      502013,
-      510149,
-      518411,
-      518412,
-      518413,
-      518895,
-      520857,
-      525093,
-      525095,
-      525096,
-      533447,
-      538247,
-      538249,
-      544498,
-      544501,
-      544502,
-      544503,
-      551693,
-      551695,
-      551699,
-      555689,
-      556435,
-      561210,
-      561999,
-      578236,
-      588076,
-      593834,
-      593837,
-      595438,
-      595439,
-      601112,
-      614149,
-      616373,
-      619355,
-      620274,
-      620276,
-      620277,
-      622945,
-      634260,
-      634261,
-      636354,
-      638040,
-      644838,
-      647091,
-      647598,
-      648264,
-      648265,
-      648450,
-      648600,
-      650177,
-      650187,
-      650189,
-      650195,
-      650204,
-      650207,
-      650208,
-      650209
-     ]
-    }
-   ]
   },
   {
    "site": "TCG Prices",
    "game": "riftbound",
-   "tcgCards": 36,
+   "tcgCards": 6,
    "ourCards": 1815,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -315,7 +215,6 @@
    "ourCards": 30676,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -325,7 +224,6 @@
    "ourCards": 9788,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -335,27 +233,15 @@
    "ourCards": 2035,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
-   "groups": []
-  },
-  {
-   "site": "Gundam Compare",
-   "game": "gundam",
-   "tcgCards": 0,
-   "ourCards": 138,
-   "missing": 0,
-   "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 170,
+   "tcgCards": 28,
    "ourCards": 10470,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -365,17 +251,15 @@
    "ourCards": 9677,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "dragon-ball-fusion-world",
-   "tcgCards": 285,
-   "ourCards": 4541,
+   "tcgCards": 360,
+   "ourCards": 4616,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -385,7 +269,6 @@
    "ourCards": 7610,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -395,7 +278,6 @@
    "ourCards": 32504,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -405,7 +287,6 @@
    "ourCards": 27342,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -415,7 +296,6 @@
    "ourCards": 3124,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -425,7 +305,6 @@
    "ourCards": 6066,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -435,7 +314,6 @@
    "ourCards": 2286,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -445,7 +323,6 @@
    "ourCards": 1228,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -455,17 +332,6 @@
    "ourCards": 537,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
-   "groups": []
-  },
-  {
-   "site": "Cyberpunk Compare",
-   "game": "cyberpunk",
-   "tcgCards": 0,
-   "ourCards": 17,
-   "missing": 0,
-   "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -475,7 +341,6 @@
    "ourCards": 5747,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -485,17 +350,15 @@
    "ourCards": 11981,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "shadowverse-evolve",
-   "tcgCards": 594,
+   "tcgCards": 0,
    "ourCards": 8014,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -505,7 +368,6 @@
    "ourCards": 8557,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -515,17 +377,15 @@
    "ourCards": 3,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
    "site": "TCG Prices",
    "game": "elestrals",
-   "tcgCards": 143,
+   "tcgCards": 135,
    "ourCards": 3316,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -535,7 +395,6 @@
    "ourCards": 2287,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -545,7 +404,6 @@
    "ourCards": 744,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -555,7 +413,6 @@
    "ourCards": 4448,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -565,7 +422,6 @@
    "ourCards": 1842,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   },
   {
@@ -575,7 +431,6 @@
    "ourCards": 2296,
    "missing": 0,
    "stale": 0,
-   "byFloor": 0,
    "groups": []
   }
  ],
