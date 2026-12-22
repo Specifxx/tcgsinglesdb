@@ -38,12 +38,15 @@ for (const [name, spec] of Object.entries(site.p)) {
     Object.assign(r, q);
     const W = VP[vp].viewport.width;
     await page.screenshot({ path: `${dir}/${name}-${vp}-full.jpg`, type: "jpeg", quality: 60, fullPage: true, scale: "css", clip: { x: 0, y: 0, width: W, height: Math.min(q.h, 7000) } });
+    r.clean = await page.evaluate(() => { const h = document.querySelector("h1"), b = document.querySelector("#best-phone"); return { h1: h && h.textContent.trim().slice(0, 80), h1bg: h && getComputedStyle(h).webkitTextFillColor + " " + getComputedStyle(h).color, best: b && b.innerText.slice(0, 200), links: b && [...b.querySelectorAll("a")].map((a) => a.textContent.trim().slice(0, 30) + " " + a.href.slice(0, 90) + " " + Math.round(a.getBoundingClientRect().y) + " h" + Math.round(a.getBoundingClientRect().height)) }; });
     if (name === "home") {
       if (vp === "m") {
         const btn = page.locator('header button[aria-expanded], header button[aria-haspopup], header button[aria-label*="menu" i], header summary').filter({ visible: true });
         r.headerButtons = await btn.evaluateAll((x) => x.map((e) => e.outerHTML.slice(0, 200)));
         const menu = page.locator('button[aria-label*="menu" i], nav button:has-text("Menu"), button:has-text("Menu")').filter({ visible: true }).first();
         if (await menu.count()) { await menu.click(); await page.waitForTimeout(900); await page.screenshot({ path: `${dir}/menu-${vp}-1.jpg`, type: "jpeg", quality: 75 });
+          r.groups = await page.evaluate(() => [...document.querySelectorAll("dialog[open] summary, dialog[open] button[aria-expanded]")].filter((e) => e.offsetWidth).map((e) => e.textContent.trim().slice(0, 30)));
+          const g = page.locator("dialog[open] summary, dialog[open] button[aria-expanded]").filter({ visible: true }).last(); if (await g.count()) { await g.click({ timeout: 3000 }).catch((e) => r.errors.push("group " + String(e).slice(0, 80))); await page.waitForTimeout(400); }
           await page.evaluate(() => { const e = [...document.querySelectorAll("dialog[open],dialog[open] *,[role=dialog],[role=dialog] *,header *,nav *")].filter((x) => x.scrollHeight > x.clientHeight + 60 && /auto|scroll/.test(getComputedStyle(x).overflowY)).sort((a, c) => c.clientHeight - a.clientHeight)[0]; if (e) e.scrollTop = 700; }); await page.waitForTimeout(300);
           await page.screenshot({ path: `${dir}/menu-${vp}-2.jpg`, type: "jpeg", quality: 75 }); }
       } else {
