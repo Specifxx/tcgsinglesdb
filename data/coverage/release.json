@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-22T04:21:47.938Z",
+ "generatedAt": "2026-12-23T03:41:17.163Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 1937,
+   "tcg": 4160,
    "ours": 28847
   },
   "magic": {
-   "tcg": 26417,
-   "ours": 106744,
+   "tcg": 41267,
+   "ours": 106754,
    "sister": {
     "site": "MTG Compare",
-    "cards": 106755
+    "cards": 106765
    }
   },
   "yugioh": {
-   "tcg": 386,
+   "tcg": 1674,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 88,
-   "ours": 7649,
+   "tcg": 92,
+   "ours": 7653,
    "sister": {
     "site": "OP Compare",
-    "cards": 7658
+    "cards": 7662
    }
   },
   "lorcana": {
-   "tcg": 229,
-   "ours": 3802
+   "tcg": 231,
+   "ours": 3804
   },
   "riftbound": {
    "tcg": 6,
@@ -39,7 +39,7 @@
    "ours": 30676
   },
   "star-wars-unlimited": {
-   "tcg": 6,
+   "tcg": 569,
    "ours": 9788
   },
   "gundam": {
@@ -67,7 +67,7 @@
    "ours": 32504
   },
   "cardfight-vanguard": {
-   "tcg": 416,
+   "tcg": 665,
    "ours": 27342
   },
   "sorcery": {
@@ -87,8 +87,8 @@
    "ours": 1228
   },
   "cyberpunk": {
-   "tcg": 0,
-   "ours": 537
+   "tcg": 39,
+   "ours": 554
   },
   "final-fantasy": {
    "tcg": 113,
@@ -139,7 +139,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 1937,
+   "tcgCards": 4160,
    "ourCards": 28847,
    "missing": 0,
    "stale": 0,
@@ -148,8 +148,8 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 26417,
-   "ourCards": 106744,
+   "tcgCards": 41267,
+   "ourCards": 106754,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -157,8 +157,8 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 26417,
-   "ourCards": 106755,
+   "tcgCards": 41267,
+   "ourCards": 106765,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -166,7 +166,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 386,
+   "tcgCards": 1674,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -175,8 +175,8 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 88,
-   "ourCards": 7649,
+   "tcgCards": 92,
+   "ourCards": 7653,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -184,8 +184,8 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 88,
-   "ourCards": 7658,
+   "tcgCards": 92,
+   "ourCards": 7662,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -193,8 +193,8 @@
   {
    "site": "TCG Prices",
    "game": "lorcana",
-   "tcgCards": 229,
-   "ourCards": 3802,
+   "tcgCards": 231,
+   "ourCards": 3804,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -220,7 +220,7 @@
   {
    "site": "TCG Prices",
    "game": "star-wars-unlimited",
-   "tcgCards": 6,
+   "tcgCards": 569,
    "ourCards": 9788,
    "missing": 0,
    "stale": 0,
@@ -283,7 +283,7 @@
   {
    "site": "TCG Prices",
    "game": "cardfight-vanguard",
-   "tcgCards": 416,
+   "tcgCards": 665,
    "ourCards": 27342,
    "missing": 0,
    "stale": 0,
@@ -328,8 +328,8 @@
   {
    "site": "TCG Prices",
    "game": "cyberpunk",
-   "tcgCards": 0,
-   "ourCards": 537,
+   "tcgCards": 39,
+   "ourCards": 554,
    "missing": 0,
    "stale": 0,
    "groups": []

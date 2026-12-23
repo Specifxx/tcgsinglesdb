@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T04:23:15.215Z",
+ "generatedAt": "2026-12-23T03:43:01.713Z",
  "sites": [
   {
    "site": "DexCompare",
-   "checked": 52,
+   "checked": 50,
    "missing": [
     {
      "id": 735047,
@@ -96,36 +96,6 @@
      "since": "2026-12-19"
     },
     {
-     "id": 737873,
-     "name": "Shrouded Fable Mini Tin Display Case",
-     "group": "SV: Shrouded Fable",
-     "groupId": 23529,
-     "published": "2024-08-02",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-11"
-    },
-    {
-     "id": 737883,
-     "name": "Blooming Waters Premium Collection Case",
-     "group": "SV: Scarlet & Violet 151",
-     "groupId": 23237,
-     "published": "2023-09-22",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-11"
-    },
-    {
-     "id": 737917,
-     "name": "Celebrations Pikachu V-Union Collection Case",
-     "group": "Celebrations",
-     "groupId": 2867,
-     "published": "2021-10-08",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-11"
-    },
-    {
      "id": 739089,
      "name": "Vivid Voltage Premium Checklane Blister [Chandelure Line]",
      "group": "SWSH04: Vivid Voltage",
@@ -150,7 +120,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Galarian Slowbro V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -160,7 +130,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Vaporeon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -170,7 +140,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Jolteon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -180,7 +150,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Lucario V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -190,7 +160,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Mew V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -200,7 +170,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Flareon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -210,7 +180,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Galarian Slowbro V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -220,7 +190,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Flareon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -230,7 +200,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Lucario V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -240,7 +210,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Jolteon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -250,7 +220,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Vaporeon V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -260,7 +230,7 @@
      "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Mew V Tin",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-10"
@@ -270,7 +240,7 @@
      "name": "Diamond & Pearl Collector's Box",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-16"
@@ -280,7 +250,7 @@
      "name": "Wonderful Waters Mini Tin Display Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -290,7 +260,7 @@
      "name": "Wonderful Waters Mini Tin Display",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -300,63 +270,13 @@
      "name": "Wonderful Waters Mini Tin [Set of 5]",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-21",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-20"
-    },
-    {
-     "id": 739415,
-     "name": "Wonderful Waters Mini Tin [Dragonair]",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-21",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-20"
-    },
-    {
-     "id": 739416,
-     "name": "Wonderful Waters Mini Tin [Slowbro]",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-21",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-20"
-    },
-    {
-     "id": 739417,
-     "name": "Wonderful Waters Mini Tin [Amaura]",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-21",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-20"
-    },
-    {
-     "id": 739419,
-     "name": "Wonderful Waters Mini Tin [Froakie]",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-21",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-20"
-    },
-    {
-     "id": 739420,
-     "name": "Wonderful Waters Mini Tin [Staryu]",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
     }
    ],
-   "culled": 0
+   "culled": 5
   },
   {
    "site": "MTG Compare",
@@ -487,7 +407,7 @@
      "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Doom Demands Everything Bundle",
      "group": "Secret Lair Drop Series",
      "groupId": 2576,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 1,
      "since": "2026-12-17"
@@ -497,7 +417,7 @@
      "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Power and Purpose Foil Bundle",
      "group": "Secret Lair Drop Series",
      "groupId": 2576,
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "usd": null,
      "category": 1,
      "since": "2026-12-17"
@@ -513,7 +433,7 @@
   },
   {
    "site": "OP Compare",
-   "checked": 23,
+   "checked": 22,
    "missing": [
     {
      "id": 735458,
@@ -521,7 +441,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 35.82,
+     "usd": 35.79,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -558,8 +478,18 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 205,
+   "checked": 208,
    "missing": [
+    {
+     "id": 739552,
+     "name": "Costco 30th Celebration Figure Collection [Set of 2]",
+     "group": "ME: 30th Celebration",
+     "groupId": 24722,
+     "published": "2026-09-16",
+     "usd": 93.75,
+     "category": 3,
+     "since": "2026-12-23"
+    },
     {
      "id": 723286,
      "name": "Marvel: Darkhold Destiny - Prerelease Pack",
@@ -596,7 +526,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 37.98,
+     "usd": 35.53,
      "category": 1,
      "since": "2026-11-24"
     },
@@ -606,7 +536,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 32.78,
+     "usd": 32.73,
      "category": 3,
      "since": "2026-11-24"
     },
@@ -619,16 +549,6 @@
      "usd": 19.02,
      "category": 3,
      "since": "2026-11-24"
-    },
-    {
-     "id": 710674,
-     "name": "Chromatic Ascension Booster Pack",
-     "group": "Chromatic Ascension",
-     "groupId": 24807,
-     "published": "2026-11-27",
-     "usd": 5.85,
-     "category": 27,
-     "since": "2026-11-25"
     }
    ],
    "culled": 0
