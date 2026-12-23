@@ -12,5 +12,5 @@ export const CHRISTMAS_FESTIVE_LAYER = true;
 export function christmasOn(now: Date = new Date()): boolean {
   if (!CHRISTMAS_FESTIVE_LAYER) return false;
   const md = (now.getUTCMonth() + 1) * 100 + now.getUTCDate();
-  return md >= 1101 && md <= 1226;
+  return md >= 1101 && md <= 1223; // owner, 2026-12-23: Boxing Day sales take over from Christmas Eve
 }
