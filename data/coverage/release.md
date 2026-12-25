@@ -1,4 +1,4 @@
-# Card coverage (release, 2026-12-24 03:44 UTC)
+# Card coverage (release, 2026-12-25 03:26 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,28 +6,28 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days |
 |---|---|---:|---:|---:|---:|
-| TCG Prices | pokemon | 8187 | 28848 | 0 |  |
-| TCG Prices | magic | 36462 | 106756 | 0 |  |
-| MTG Compare | magic | 36462 | 106767 | 0 |  |
-| TCG Prices | yugioh | 2599 | 46804 | 0 |  |
+| TCG Prices | pokemon | 8916 | 28848 | 0 |  |
+| TCG Prices | magic | 27348 | 106756 | 0 |  |
+| MTG Compare | magic | 27348 | 106767 | 0 |  |
+| TCG Prices | yugioh | 4064 | 46804 | 0 |  |
 | TCG Prices | one-piece | 1639 | 7655 | 0 |  |
 | OP Compare | one-piece | 1639 | 7664 | 0 |  |
-| TCG Prices | lorcana | 231 | 3804 | 0 |  |
-| TCG Prices | riftbound | 34 | 1815 | 0 |  |
+| TCG Prices | lorcana | 0 | 3804 | 0 |  |
+| TCG Prices | riftbound | 0 | 1815 | 0 |  |
 | TCG Prices | pokemon-japan | 353 | 30676 | 0 |  |
-| TCG Prices | star-wars-unlimited | 569 | 9788 | 0 |  |
+| TCG Prices | star-wars-unlimited | 6 | 9788 | 0 |  |
 | TCG Prices | gundam | 0 | 2035 | 0 |  |
 | TCG Prices | flesh-and-blood | 28 | 10470 | 0 |  |
-| TCG Prices | digimon | 747 | 9681 | 0 |  |
+| TCG Prices | digimon | 276 | 9681 | 0 |  |
 | TCG Prices | dragon-ball-fusion-world | 237 | 4616 | 0 |  |
-| TCG Prices | union-arena | 742 | 7610 | 0 |  |
-| TCG Prices | weiss-schwarz | 638 | 32504 | 0 |  |
-| TCG Prices | cardfight-vanguard | 665 | 27342 | 0 |  |
+| TCG Prices | union-arena | 363 | 7610 | 0 |  |
+| TCG Prices | weiss-schwarz | 316 | 32504 | 0 |  |
+| TCG Prices | cardfight-vanguard | 416 | 27342 | 0 |  |
 | TCG Prices | sorcery | 0 | 3124 | 0 |  |
 | TCG Prices | grand-archive | 646 | 6066 | 0 |  |
 | TCG Prices | hololive | 0 | 2286 | 0 |  |
-| TCG Prices | godzilla | 286 | 1228 | 0 |  |
-| TCG Prices | cyberpunk | 39 | 554 | 0 |  |
+| TCG Prices | godzilla | 193 | 1228 | 0 |  |
+| TCG Prices | cyberpunk | 0 | 554 | 0 |  |
 | TCG Prices | final-fantasy | 510 | 5747 | 0 |  |
 | TCG Prices | dragon-ball-super-masters | 1592 | 11981 | 0 |  |
 | TCG Prices | shadowverse-evolve | 0 | 8014 | 0 |  |
@@ -36,7 +36,7 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 | TCG Prices | elestrals | 135 | 3316 | 0 |  |
 | TCG Prices | cookierun-braverse | 0 | 2287 | 0 |  |
 | TCG Prices | palworld | 96 | 744 | 0 |  |
-| TCG Prices | wixoss | 222 | 4448 | 0 |  |
+| TCG Prices | wixoss | 0 | 4448 | 0 |  |
 | TCG Prices | battle-spirits-saga | 0 | 1842 | 0 |  |
 | TCG Prices | alpha-clash | 0 | 2296 | 0 |  |
 

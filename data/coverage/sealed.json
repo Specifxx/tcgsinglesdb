@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T03:46:32.849Z",
+ "generatedAt": "2026-12-25T03:28:30.739Z",
  "sites": [
   {
    "site": "DexCompare",
@@ -140,7 +140,7 @@
      "name": "Diamond & Pearl Collector's Box",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-23",
+     "published": "2026-12-24",
      "usd": null,
      "category": 3,
      "since": "2026-12-16"
@@ -150,7 +150,7 @@
      "name": "Wonderful Waters Mini Tin Display Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-23",
+     "published": "2026-12-24",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -160,7 +160,7 @@
      "name": "Wonderful Waters Mini Tin Display",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-23",
+     "published": "2026-12-24",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -170,7 +170,7 @@
      "name": "Wonderful Waters Mini Tin [Set of 5]",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-23",
+     "published": "2026-12-24",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -307,7 +307,7 @@
      "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Doom Demands Everything Bundle",
      "group": "Secret Lair Drop Series",
      "groupId": 2576,
-     "published": "2026-12-23",
+     "published": "2026-12-24",
      "usd": null,
      "category": 1,
      "since": "2026-12-17"
@@ -317,7 +317,7 @@
      "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Power and Purpose Foil Bundle",
      "group": "Secret Lair Drop Series",
      "groupId": 2576,
-     "published": "2026-12-23",
+     "published": "2026-12-24",
      "usd": null,
      "category": 1,
      "since": "2026-12-17"
@@ -341,7 +341,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 35.75,
+     "usd": 35.71,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -378,7 +378,7 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 212,
+   "checked": 216,
    "missing": [
     {
      "id": 739552,
@@ -386,7 +386,7 @@
      "group": "ME: 30th Celebration",
      "groupId": 24722,
      "published": "2026-09-16",
-     "usd": 95.87,
+     "usd": 92.87,
      "category": 3,
      "since": "2026-12-23"
     },
@@ -416,7 +416,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 57.24,
+     "usd": 56.9,
      "category": 3,
      "since": "2026-12-01"
     },
@@ -436,7 +436,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 32.65,
+     "usd": 32.47,
      "category": 3,
      "since": "2026-11-24"
     },
@@ -446,7 +446,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 18.98,
+     "usd": 18.92,
      "category": 3,
      "since": "2026-11-24"
     },
