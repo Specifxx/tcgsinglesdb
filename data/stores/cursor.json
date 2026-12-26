@@ -20,8 +20,8 @@
   "page": 1
  },
  "accidentallycoolgames": {
-  "h": 0,
-  "page": 61
+  "h": 1,
+  "page": 20
  },
  "awesomeccg": {
   "h": 0,
@@ -32,20 +32,20 @@
   "page": 1
  },
  "animeimports": {
-  "h": 1,
-  "page": 55
+  "h": 0,
+  "page": 1
  },
  "alchemistsrefuge": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "atlantiscomics": {
-  "h": 2,
+  "h": 0,
   "page": 1
  },
  "atomilicollectables": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "bluejayscauldron": {
   "h": 0,
@@ -53,19 +53,19 @@
  },
  "balancegamingfl": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "bentonville": {
-  "h": 1,
-  "page": 20
+  "h": 0,
+  "page": 1
  },
  "baxtersrealm": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "bardsandcards": {
   "h": 2,
-  "page": 7
+  "page": 67
  },
  "bytheboardgames": {
   "h": 0,
@@ -73,14 +73,14 @@
  },
  "blackvaultgaming": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "cardandcollectibleguys": {
   "h": 0,
   "page": 1
  },
  "boardwipe": {
-  "h": 5,
+  "h": 0,
   "page": 1
  },
  "cardboardfiat": {
@@ -88,8 +88,8 @@
   "page": 1
  },
  "brickandboardgames": {
-  "h": 1,
-  "page": 20
+  "h": 0,
+  "page": 1
  },
  "cardboyz": {
   "h": 0,
@@ -97,7 +97,7 @@
  },
  "bricksandheroes": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "cardfathertcg": {
   "h": 0,
@@ -105,7 +105,7 @@
  },
  "cardboardanddie": {
   "h": 0,
-  "page": 61
+  "page": 1
  },
  "cardpopusa": {
   "h": 0,
@@ -117,19 +117,19 @@
  },
  "burbankcards": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "cardshopnear": {
   "h": 0,
   "page": 1
  },
  "capefearcollectibles": {
-  "h": 1,
-  "page": 20
+  "h": 2,
+  "page": 17
  },
  "cardcavern": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "championtcg": {
   "h": 0,
@@ -164,12 +164,12 @@
   "page": 1
  },
  "cardhavengames": {
-  "h": 1,
-  "page": 50
+  "h": 0,
+  "page": 1
  },
  "castlegameshoppe": {
-  "h": 3,
-  "page": 58
+  "h": 4,
+  "page": 17
  },
  "collectivecubed": {
   "h": 0,
@@ -177,7 +177,7 @@
  },
  "constellationcollectivesac": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "digitalheroes": {
   "h": 0,
@@ -185,15 +185,15 @@
  },
  "cosmicgames": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "cosmicbham": {
-  "h": 1,
-  "page": 80
+  "h": 2,
+  "page": 39
  },
  "darkholdgames": {
-  "h": 1,
-  "page": 22
+  "h": 5,
+  "page": 8
  },
  "dxgamesllc": {
   "h": 0,
@@ -201,7 +201,7 @@
  },
  "dealsndragons": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "dinoscardsandcollectibles": {
   "h": 0,
@@ -212,7 +212,7 @@
   "page": 1
  },
  "dkscards": {
-  "h": 0,
+  "h": 4,
   "page": 1
  },
  "epictradingcollectibles": {
@@ -232,12 +232,12 @@
   "page": 1
  },
  "dublin": {
-  "h": 0,
+  "h": 4,
   "page": 1
  },
  "dragonegggames": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "evvgamingguild": {
   "h": 0,
@@ -256,8 +256,8 @@
   "page": 1
  },
  "epikcg": {
-  "h": 4,
-  "page": 77
+  "h": 5,
+  "page": 37
  },
  "foxfablehaven": {
   "h": 0,
@@ -268,24 +268,24 @@
   "page": 1
  },
  "flipsidegaming": {
-  "h": 1,
-  "page": 20
+  "h": 0,
+  "page": 1
  },
  "evanstongames": {
-  "h": 1,
-  "page": 20
+  "h": 0,
+  "page": 1
  },
  "eternalgameschesterfield": {
-  "h": 2,
-  "page": 7
+  "h": 0,
+  "page": 1
  },
  "gachaboba": {
   "h": 0,
   "page": 1
  },
  "five6gaming": {
-  "h": 3,
-  "page": 6
+  "h": 0,
+  "page": 1
  },
  "gamelandia": {
   "h": 0,
@@ -296,20 +296,20 @@
   "page": 1
  },
  "forgottenpathgames": {
-  "h": 1,
-  "page": 80
+  "h": 0,
+  "page": 1
  },
  "galacticgamez": {
   "h": 1,
-  "page": 20
- },
- "galaxygamesllc": {
-  "h": 1,
   "page": 80
  },
+ "galaxygamesllc": {
+  "h": 2,
+  "page": 39
+ },
  "gamecraftgamestore": {
-  "h": 0,
-  "page": 1
+  "h": 1,
+  "page": 14
  },
  "gamersgetawaykc": {
   "h": 0,
@@ -320,24 +320,24 @@
   "page": 1
  },
  "gamegridif": {
-  "h": 1,
-  "page": 32
+  "h": 2,
+  "page": 29
  },
  "gameostorus": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "gamespacefl": {
   "h": 0,
   "page": 1
  },
  "gamerealm": {
-  "h": 1,
-  "page": 80
+  "h": 2,
+  "page": 39
  },
  "gamersgauntlet": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "gatecitygames": {
   "h": 0,
@@ -352,8 +352,8 @@
   "page": 1
  },
  "gamersgrove": {
-  "h": 1,
-  "page": 80
+  "h": 2,
+  "page": 39
  },
  "ginzamkt": {
   "h": 0,
@@ -365,11 +365,11 @@
  },
  "gamersparadisela": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "gameskingstore": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "guubuu": {
   "h": 0,
@@ -388,8 +388,8 @@
   "page": 1
  },
  "gnomegames": {
-  "h": 1,
-  "page": 80
+  "h": 2,
+  "page": 39
  },
  "hobbyvault": {
   "h": 0,
@@ -408,12 +408,12 @@
   "page": 1
  },
  "gglegends": {
-  "h": 0,
-  "page": 61
+  "h": 1,
+  "page": 20
  },
  "graygauntletgames": {
-  "h": 3,
-  "page": 58
+  "h": 4,
+  "page": 17
  },
  "jarocards": {
   "h": 0,
@@ -428,16 +428,16 @@
   "page": 1
  },
  "grognardgames": {
-  "h": 1,
+  "h": 0,
   "page": 1
  },
  "hoarditall": {
-  "h": 0,
-  "page": 1
+  "h": 1,
+  "page": 15
  },
  "jandjgamingfactory": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "kollectiblekings": {
   "h": 0,
@@ -448,8 +448,8 @@
   "page": 1
  },
  "impactgamingcenter": {
-  "h": 2,
-  "page": 16
+  "h": 0,
+  "page": 1
  },
  "landfalloutpost": {
   "h": 0,
@@ -460,8 +460,8 @@
   "page": 1
  },
  "joshscards": {
-  "h": 5,
-  "page": 53
+  "h": 0,
+  "page": 1
  },
  "laytongaming": {
   "h": 0,
@@ -473,7 +473,7 @@
  },
  "journeysendgames": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "lingstergames": {
   "h": 0,
@@ -484,16 +484,16 @@
   "page": 1
  },
  "kngaming": {
-  "h": 3,
-  "page": 3
+  "h": 0,
+  "page": 1
  },
  "legendsfanshop": {
   "h": 0,
   "page": 1
  },
  "knightandday": {
-  "h": 0,
-  "page": 1
+  "h": 1,
+  "page": 20
  },
  "magessanctum": {
   "h": 0,
@@ -504,12 +504,12 @@
   "page": 1
  },
  "larrysgamestore": {
-  "h": 2,
-  "page": 19
+  "h": 0,
+  "page": 1
  },
  "levelupgamesmd": {
-  "h": 1,
-  "page": 37
+  "h": 2,
+  "page": 13
  },
  "manathril": {
   "h": 0,
@@ -520,12 +520,12 @@
   "page": 1
  },
  "madtownhobby": {
-  "h": 0,
-  "page": 1
+  "h": 1,
+  "page": 19
  },
  "lthobbies": {
-  "h": 1,
-  "page": 20
+  "h": 0,
+  "page": 1
  },
  "mainephasehobbies": {
   "h": 0,
@@ -540,12 +540,12 @@
   "page": 1
  },
  "magicandmonsters": {
-  "h": 1,
-  "page": 20
+  "h": 3,
+  "page": 1
  },
  "manyrealms": {
-  "h": 3,
-  "page": 23
+  "h": 0,
+  "page": 1
  },
  "mintedtcg": {
   "h": 0,
@@ -556,12 +556,12 @@
   "page": 1
  },
  "moonshotgamestore": {
-  "h": 1,
-  "page": 80
+  "h": 2,
+  "page": 39
  },
  "mindgamesandmagic": {
-  "h": 2,
-  "page": 17
+  "h": 0,
+  "page": 1
  },
  "mystictcg": {
   "h": 0,
@@ -581,11 +581,11 @@
  },
  "mothershipatx": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "motorcitygaming": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "northwestcardcompany": {
   "h": 0,
@@ -593,7 +593,7 @@
  },
  "moxiecardshop": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "mysterymtg": {
   "h": 0,
@@ -601,27 +601,27 @@
  },
  "mythicforgegames": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "nexustabletopgames": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "onestoptcg": {
   "h": 0,
   "page": 1
  },
  "nolatcg": {
-  "h": 1,
-  "page": 20
+  "h": 0,
+  "page": 1
  },
  "papajoeys": {
   "h": 0,
   "page": 1
  },
  "nutmeggames": {
-  "h": 0,
-  "page": 61
+  "h": 1,
+  "page": 20
  },
  "phantasma": {
   "h": 0,
@@ -633,7 +633,7 @@
  },
  "oldschoolgamesandcards": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "pcatoys": {
   "h": 0,
@@ -645,43 +645,43 @@
  },
  "patsgames": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "pokecollect": {
   "h": 0,
   "page": 1
  },
  "onboardgaming": {
-  "h": 0,
-  "page": 61
+  "h": 1,
+  "page": 20
  },
  "progressccg": {
   "h": 0,
   "page": 1
  },
  "phoenixcomicsandgames": {
-  "h": 1,
-  "page": 80
+  "h": 2,
+  "page": 57
  },
  "pokeboxusa": {
-  "h": 1,
-  "page": 20
+  "h": 3,
+  "page": 15
  },
  "pieceofthegame": {
-  "h": 2,
-  "page": 17
+  "h": 4,
+  "page": 6
  },
  "phatcatzgaming": {
-  "h": 1,
-  "page": 80
+  "h": 4,
+  "page": 3
  },
  "realgoodeal": {
   "h": 0,
   "page": 1
  },
  "pokemonplug": {
-  "h": 1,
-  "page": 20
+  "h": 2,
+  "page": 1
  },
  "reapergamestore": {
   "h": 0,
@@ -704,11 +704,11 @@
   "page": 1
  },
  "prosoulgames": {
-  "h": 1,
-  "page": 80
+  "h": 2,
+  "page": 39
  },
  "punkouter": {
-  "h": 0,
+  "h": 2,
   "page": 1
  },
  "skyboxct": {
@@ -720,12 +720,12 @@
   "page": 1
  },
  "redfoxgamingonline": {
-  "h": 0,
-  "page": 61
+  "h": 1,
+  "page": 20
  },
  "retrogamingofdenver": {
-  "h": 1,
-  "page": 59
+  "h": 2,
+  "page": 18
  },
  "spacecoast": {
   "h": 0,
@@ -749,27 +749,27 @@
  },
  "stevensongames": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "spankyscardshop": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "shufflenroll": {
-  "h": 1,
-  "page": 20
- },
- "superanimestore": {
   "h": 0,
   "page": 1
+ },
+ "superanimestore": {
+  "h": 3,
+  "page": 2
  },
  "tabletcg": {
   "h": 0,
   "page": 1
  },
  "sweetsandgeeks": {
-  "h": 0,
-  "page": 61
+  "h": 1,
+  "page": 44
  },
  "tcgom": {
   "h": 0,
@@ -800,8 +800,8 @@
   "page": 1
  },
  "stompinggroundstcg": {
-  "h": 1,
-  "page": 20
+  "h": 0,
+  "page": 1
  },
  "swordsandspoons": {
   "h": 0,
@@ -820,20 +820,20 @@
   "page": 1
  },
  "syndicategames": {
-  "h": 0,
+  "h": 2,
   "page": 1
  },
  "sydequest": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "thehubtcg": {
-  "h": 0,
-  "page": 61
+  "h": 1,
+  "page": 28
  },
  "thegamecornergames": {
   "h": 0,
-  "page": 1
+  "page": 61
  },
  "timetravelersonline": {
   "h": 0,
@@ -844,16 +844,16 @@
   "page": 1
  },
  "thesportsshaq": {
-  "h": 3,
-  "page": 3
+  "h": 0,
+  "page": 1
  },
  "topspot": {
   "h": 0,
   "page": 1
  },
  "thetrainercourt": {
-  "h": 0,
-  "page": 1
+  "h": 2,
+  "page": 15
  },
  "totalescapegames": {
   "h": 0,
@@ -868,8 +868,8 @@
   "page": 1
  },
  "thenerdmerchant": {
-  "h": 5,
-  "page": 2
+  "h": 0,
+  "page": 1
  },
  "tradingcardworld": {
   "h": 0,
@@ -880,8 +880,8 @@
   "page": 1
  },
  "tier1games": {
-  "h": 1,
-  "page": 20
+  "h": 0,
+  "page": 1
  },
  "troveofcollectibles": {
   "h": 0,
@@ -889,7 +889,7 @@
  },
  "thewarpgate": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "tothetable": {
   "h": 0,
@@ -920,36 +920,36 @@
   "page": 1
  },
  "vaultgamestore": {
-  "h": 2,
-  "page": 7
- },
- "triadgroup": {
   "h": 0,
   "page": 1
+ },
+ "triadgroup": {
+  "h": 1,
+  "page": 12
  },
  "us": {
   "h": 1,
-  "page": 20
+  "page": 80
  },
  "wulfgaming": {
-  "h": 1,
-  "page": 20
- },
- "wolfdentcg": {
-  "h": 1,
-  "page": 20
- },
- "zamliytcg": {
   "h": 0,
   "page": 1
  },
- "zcgamestcg": {
+ "wolfdentcg": {
   "h": 3,
-  "page": 19
+  "page": 14
+ },
+ "zamliytcg": {
+  "h": 0,
+  "page": 61
+ },
+ "zcgamestcg": {
+  "h": 0,
+  "page": 1
  },
  "zulusgames": {
-  "h": 1,
-  "page": 80
+  "h": 0,
+  "page": 1
  },
  "ajtradingbros": {
   "h": 0,
@@ -972,8 +972,8 @@
   "page": 1
  },
  "fabricatorsforge": {
-  "h": 1,
-  "page": 23
+  "h": 0,
+  "page": 1
  },
  "thekavecollectibles": {
   "h": 0,
@@ -984,7 +984,7 @@
   "page": 1
  },
  "paragoncity": {
-  "h": 5,
-  "page": 5
+  "h": 0,
+  "page": 1
  }
 }
