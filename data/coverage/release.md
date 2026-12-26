@@ -1,4 +1,4 @@
-# Card coverage (release, 2026-12-25 03:26 UTC)
+# Card coverage (release, 2026-12-26 03:26 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,12 +6,12 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days |
 |---|---|---:|---:|---:|---:|
-| TCG Prices | pokemon | 8916 | 28848 | 0 |  |
-| TCG Prices | magic | 27348 | 106756 | 0 |  |
-| MTG Compare | magic | 27348 | 106767 | 0 |  |
-| TCG Prices | yugioh | 4064 | 46804 | 0 |  |
-| TCG Prices | one-piece | 1639 | 7655 | 0 |  |
-| OP Compare | one-piece | 1639 | 7664 | 0 |  |
+| TCG Prices | pokemon | 3526 | 28848 | 0 |  |
+| TCG Prices | magic | 27725 | 106756 | 0 |  |
+| MTG Compare | magic | 27725 | 106767 | 0 |  |
+| TCG Prices | yugioh | 3961 | 46804 | 0 |  |
+| TCG Prices | one-piece | 93 | 7655 | 0 |  |
+| OP Compare | one-piece | 93 | 7664 | 0 |  |
 | TCG Prices | lorcana | 0 | 3804 | 0 |  |
 | TCG Prices | riftbound | 0 | 1815 | 0 |  |
 | TCG Prices | pokemon-japan | 353 | 30676 | 0 |  |
@@ -28,7 +28,7 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 | TCG Prices | hololive | 0 | 2286 | 0 |  |
 | TCG Prices | godzilla | 193 | 1228 | 0 |  |
 | TCG Prices | cyberpunk | 0 | 554 | 0 |  |
-| TCG Prices | final-fantasy | 510 | 5747 | 0 |  |
+| TCG Prices | final-fantasy | 113 | 5747 | 0 |  |
 | TCG Prices | dragon-ball-super-masters | 1592 | 11981 | 0 |  |
 | TCG Prices | shadowverse-evolve | 0 | 8014 | 0 |  |
 | TCG Prices | universus | 106 | 8557 | 0 |  |

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-25T03:26:45.245Z",
+ "generatedAt": "2026-12-26T03:26:14.808Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 8916,
+   "tcg": 3526,
    "ours": 28848
   },
   "magic": {
-   "tcg": 27348,
+   "tcg": 27725,
    "ours": 106756,
    "sister": {
     "site": "MTG Compare",
@@ -15,11 +15,11 @@
    }
   },
   "yugioh": {
-   "tcg": 4064,
+   "tcg": 3961,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 1639,
+   "tcg": 93,
    "ours": 7655,
    "sister": {
     "site": "OP Compare",
@@ -91,7 +91,7 @@
    "ours": 554
   },
   "final-fantasy": {
-   "tcg": 510,
+   "tcg": 113,
    "ours": 5747
   },
   "dragon-ball-super-masters": {
@@ -139,7 +139,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 8916,
+   "tcgCards": 3526,
    "ourCards": 28848,
    "missing": 0,
    "stale": 0,
@@ -148,7 +148,7 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 27348,
+   "tcgCards": 27725,
    "ourCards": 106756,
    "missing": 0,
    "stale": 0,
@@ -157,7 +157,7 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 27348,
+   "tcgCards": 27725,
    "ourCards": 106767,
    "missing": 0,
    "stale": 0,
@@ -166,7 +166,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 4064,
+   "tcgCards": 3961,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -175,7 +175,7 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 1639,
+   "tcgCards": 93,
    "ourCards": 7655,
    "missing": 0,
    "stale": 0,
@@ -184,7 +184,7 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 1639,
+   "tcgCards": 93,
    "ourCards": 7664,
    "missing": 0,
    "stale": 0,
@@ -337,7 +337,7 @@
   {
    "site": "TCG Prices",
    "game": "final-fantasy",
-   "tcgCards": 510,
+   "tcgCards": 113,
    "ourCards": 5747,
    "missing": 0,
    "stale": 0,

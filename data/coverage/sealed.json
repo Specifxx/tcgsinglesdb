@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T03:28:30.739Z",
+ "generatedAt": "2026-12-26T03:27:52.947Z",
  "sites": [
   {
    "site": "DexCompare",
@@ -18,16 +18,6 @@
     {
      "id": 735053,
      "name": "Flowing Fists Half Booster Box",
-     "group": "ME07: Flowing Fists",
-     "groupId": 24955,
-     "published": "2027-02-06",
-     "usd": null,
-     "category": 3,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 735056,
-     "name": "Flowing Fists Sleeved Booster Pack Art Bundle [Set of 4]",
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
@@ -140,7 +130,7 @@
      "name": "Diamond & Pearl Collector's Box",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-24",
+     "published": "2026-12-25",
      "usd": null,
      "category": 3,
      "since": "2026-12-16"
@@ -150,7 +140,7 @@
      "name": "Wonderful Waters Mini Tin Display Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-24",
+     "published": "2026-12-25",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -160,7 +150,7 @@
      "name": "Wonderful Waters Mini Tin Display",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-24",
+     "published": "2026-12-25",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -170,7 +160,7 @@
      "name": "Wonderful Waters Mini Tin [Set of 5]",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-24",
+     "published": "2026-12-25",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -303,21 +293,11 @@
      "since": "2026-12-17"
     },
     {
-     "id": 739027,
-     "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Doom Demands Everything Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-24",
-     "usd": null,
-     "category": 1,
-     "since": "2026-12-17"
-    },
-    {
      "id": 739028,
      "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Power and Purpose Foil Bundle",
      "group": "Secret Lair Drop Series",
      "groupId": 2576,
-     "published": "2026-12-24",
+     "published": "2026-12-25",
      "usd": null,
      "category": 1,
      "since": "2026-12-17"
@@ -341,7 +321,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 35.71,
+     "usd": 35.49,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -378,15 +358,25 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 216,
+   "checked": 219,
    "missing": [
+    {
+     "id": 739027,
+     "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Doom Demands Everything Bundle",
+     "group": "Secret Lair Drop Series",
+     "groupId": 2576,
+     "published": "2026-12-25",
+     "usd": 374.69,
+     "category": 1,
+     "since": "2026-12-26"
+    },
     {
      "id": 739552,
      "name": "Costco 30th Celebration Figure Collection [Set of 2]",
      "group": "ME: 30th Celebration",
      "groupId": 24722,
      "published": "2026-09-16",
-     "usd": 92.87,
+     "usd": 95.88,
      "category": 3,
      "since": "2026-12-23"
     },
@@ -406,7 +396,7 @@
      "group": "Marvel: Darkhold Destiny",
      "groupId": 24909,
      "published": "2027-04-09",
-     "usd": 59.89,
+     "usd": 59.64,
      "category": 1,
      "since": "2026-12-10"
     },
@@ -416,7 +406,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 56.9,
+     "usd": 56.82,
      "category": 3,
      "since": "2026-12-01"
     },
@@ -426,7 +416,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 34.08,
+     "usd": 34.47,
      "category": 1,
      "since": "2026-11-24"
     },
@@ -446,7 +436,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 18.92,
+     "usd": 18.93,
      "category": 3,
      "since": "2026-11-24"
     },
