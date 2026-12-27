@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-26T03:26:14.808Z",
+ "generatedAt": "2026-12-27T02:54:26.545Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 3526,
+   "tcg": 989,
    "ours": 28848
   },
   "magic": {
-   "tcg": 27725,
+   "tcg": 17505,
    "ours": 106756,
    "sister": {
     "site": "MTG Compare",
@@ -15,7 +15,7 @@
    }
   },
   "yugioh": {
-   "tcg": 3961,
+   "tcg": 262,
    "ours": 46804
   },
   "one-piece": {
@@ -139,7 +139,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 3526,
+   "tcgCards": 989,
    "ourCards": 28848,
    "missing": 0,
    "stale": 0,
@@ -148,7 +148,7 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 27725,
+   "tcgCards": 17505,
    "ourCards": 106756,
    "missing": 0,
    "stale": 0,
@@ -157,7 +157,7 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 27725,
+   "tcgCards": 17505,
    "ourCards": 106767,
    "missing": 0,
    "stale": 0,
@@ -166,7 +166,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 3961,
+   "tcgCards": 262,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,

@@ -1,4 +1,4 @@
-# Card coverage (release, 2026-12-26 03:26 UTC)
+# Card coverage (release, 2026-12-27 02:54 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,10 +6,10 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days |
 |---|---|---:|---:|---:|---:|
-| TCG Prices | pokemon | 3526 | 28848 | 0 |  |
-| TCG Prices | magic | 27725 | 106756 | 0 |  |
-| MTG Compare | magic | 27725 | 106767 | 0 |  |
-| TCG Prices | yugioh | 3961 | 46804 | 0 |  |
+| TCG Prices | pokemon | 989 | 28848 | 0 |  |
+| TCG Prices | magic | 17505 | 106756 | 0 |  |
+| MTG Compare | magic | 17505 | 106767 | 0 |  |
+| TCG Prices | yugioh | 262 | 46804 | 0 |  |
 | TCG Prices | one-piece | 93 | 7655 | 0 |  |
 | OP Compare | one-piece | 93 | 7664 | 0 |  |
 | TCG Prices | lorcana | 0 | 3804 | 0 |  |
