@@ -462,3 +462,13 @@ convert to any money as none will be buying at this time", "We want to leverage 
 - Copy says only what is true: Boxing Day sales, our own prices today, TCGplayer's standing offer. No invented discount.
 - Undo: `if (d >= 24 && d <= 26)` back to `d === 26`, `OFFER_BAR_PHASES` back to the three sale days, the Christmas window back to
   26 December. Pinned by `tests/offer-calendar.test.ts` and the season tests.
+
+## 2026-12-28: The hold on new card pages for Google moves from 15 January to 1 March 2027
+
+The owner picked this from the daily ideas ("All"). The hold of 8 December ended by itself on 15 January; from then on the daily import would have
+released 250 more cards a day per game to Google again.
+
+- **Why not yet:** Google has left this site out since 26 November and none of the network's dropped sites has stayed back. Our own audit
+  (27 December) says not to add pages while that lasts, and its next reads are on 10 and 24 January.
+- **What changes:** `INDEX_HOLD_UNTIL` only. Cards already released stay released; every card page stays live for visitors and other engines.
+- **Before 1 March:** read how many released cards Google holds. Extend the hold if it is still a small share.

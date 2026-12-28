@@ -17,8 +17,10 @@ export const INDEX_GROWTH = 250;
  * The 9 Dec tripwire (2026-12-08): every game had far under 30% of its released cards in Google's index (Search Console:
  * 237 indexed of ~39k known on 29 Nov; 0 clicks on singles pages 30 Nov-6 Dec), so no game releases more cards until this
  * day. Cards already released stay released. A game's first 1,000 are still released (a new game is not held).
+ * Moved from 15 Jan to 1 Mar 2027 (DECISIONS.md, 2026-12-28): Google still leaves these pages out, and the reads that say whether
+ * that has changed are on 10 and 24 January. Read them again before this day: the hold ends by itself.
  */
-export const INDEX_HOLD_UNTIL = "2027-01-15";
+export const INDEX_HOLD_UNTIL = "2027-03-01";
 export const indexHeld = (day: string) => day < INDEX_HOLD_UNTIL;
 
 /** TCGplayer's market price in US cents per printing as TCGplayer names it ("Normal", "Holofoil", "1st Edition"…). */
