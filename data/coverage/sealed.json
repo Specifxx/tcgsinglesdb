@@ -1,20 +1,10 @@
 {
- "generatedAt": "2026-12-28T03:49:26.928Z",
+ "generatedAt": "2026-12-29T05:02:05.333Z",
  "sites": [
   {
    "site": "DexCompare",
    "checked": 42,
    "missing": [
-    {
-     "id": 735052,
-     "name": "Flowing Fists Elite Trainer Box Case",
-     "group": "ME07: Flowing Fists",
-     "groupId": 24955,
-     "published": "2027-02-06",
-     "usd": null,
-     "category": 3,
-     "since": "2026-11-24"
-    },
     {
      "id": 735053,
      "name": "Flowing Fists Half Booster Box",
@@ -28,26 +18,6 @@
     {
      "id": 735059,
      "name": "Flowing Fists 3-Pack Blister Case",
-     "group": "ME07: Flowing Fists",
-     "groupId": 24955,
-     "published": "2027-02-06",
-     "usd": null,
-     "category": 3,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 735064,
-     "name": "Flowing Fists Premium Checklane Blister [Armarouge Line] (Target Exclusive)",
-     "group": "ME07: Flowing Fists",
-     "groupId": 24955,
-     "published": "2027-02-06",
-     "usd": null,
-     "category": 3,
-     "since": "2026-11-24"
-    },
-    {
-     "id": 735065,
-     "name": "Flowing Fists Premium Checklane Blister [Silvally Line] (Target Exclusive)",
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
@@ -130,7 +100,7 @@
      "name": "Diamond & Pearl Collector's Box",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-27",
+     "published": "2026-12-28",
      "usd": null,
      "category": 3,
      "since": "2026-12-16"
@@ -140,7 +110,7 @@
      "name": "Wonderful Waters Mini Tin Display Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-27",
+     "published": "2026-12-28",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -150,7 +120,7 @@
      "name": "Wonderful Waters Mini Tin Display",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-27",
+     "published": "2026-12-28",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -160,13 +130,13 @@
      "name": "Wonderful Waters Mini Tin [Set of 5]",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-27",
+     "published": "2026-12-28",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
     }
    ],
-   "culled": 5
+   "culled": 0
   },
   {
    "site": "MTG Compare",
@@ -301,7 +271,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 35.72,
+     "usd": 35.88,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -338,15 +308,15 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 178,
+   "checked": 181,
    "missing": [
     {
      "id": 739027,
      "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Doom Demands Everything Bundle",
      "group": "Secret Lair Drop Series",
      "groupId": 2576,
-     "published": "2026-12-27",
-     "usd": 374.85,
+     "published": "2026-12-28",
+     "usd": 377.56,
      "category": 1,
      "since": "2026-12-26"
     },
@@ -355,7 +325,7 @@
      "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Power and Purpose Foil Bundle",
      "group": "Secret Lair Drop Series",
      "groupId": 2576,
-     "published": "2026-12-27",
+     "published": "2026-12-28",
      "usd": 229.69,
      "category": 1,
      "since": "2026-12-27"
@@ -396,7 +366,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 56.82,
+     "usd": 56.74,
      "category": 3,
      "since": "2026-12-01"
     },
@@ -406,7 +376,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 38.79,
+     "usd": 40.12,
      "category": 1,
      "since": "2026-11-24"
     },
@@ -416,7 +386,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 32.37,
+     "usd": 32.32,
      "category": 3,
      "since": "2026-11-24"
     },
@@ -426,7 +396,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 18.87,
+     "usd": 18.85,
      "category": 3,
      "since": "2026-11-24"
     },

@@ -1,4 +1,4 @@
-# Card coverage (release, 2026-12-27 02:54 UTC)
+# Card coverage (release, 2026-12-29 05:00 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,22 +6,22 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days |
 |---|---|---:|---:|---:|---:|
-| TCG Prices | pokemon | 989 | 28848 | 0 |  |
-| TCG Prices | magic | 17505 | 106756 | 0 |  |
-| MTG Compare | magic | 17505 | 106767 | 0 |  |
-| TCG Prices | yugioh | 262 | 46804 | 0 |  |
-| TCG Prices | one-piece | 93 | 7655 | 0 |  |
-| OP Compare | one-piece | 93 | 7664 | 0 |  |
+| TCG Prices | pokemon | 2718 | 28848 | 0 |  |
+| TCG Prices | magic | 22020 | 106756 | 0 |  |
+| MTG Compare | magic | 22020 | 106767 | 0 |  |
+| TCG Prices | yugioh | 420 | 46804 | 0 |  |
+| TCG Prices | one-piece | 98 | 7660 | 0 |  |
+| OP Compare | one-piece | 98 | 7669 | 0 |  |
 | TCG Prices | lorcana | 0 | 3804 | 0 |  |
-| TCG Prices | riftbound | 0 | 1815 | 0 |  |
+| TCG Prices | riftbound | 774 | 1818 | 0 |  |
 | TCG Prices | pokemon-japan | 353 | 30676 | 0 |  |
 | TCG Prices | star-wars-unlimited | 6 | 9788 | 0 |  |
 | TCG Prices | gundam | 0 | 2035 | 0 |  |
-| TCG Prices | flesh-and-blood | 28 | 10470 | 0 |  |
-| TCG Prices | digimon | 276 | 9681 | 0 |  |
+| TCG Prices | flesh-and-blood | 109 | 10470 | 0 |  |
+| TCG Prices | digimon | 773 | 9690 | 0 |  |
 | TCG Prices | dragon-ball-fusion-world | 237 | 4616 | 0 |  |
 | TCG Prices | union-arena | 363 | 7610 | 0 |  |
-| TCG Prices | weiss-schwarz | 316 | 32504 | 0 |  |
+| TCG Prices | weiss-schwarz | 1104 | 32529 | 0 |  |
 | TCG Prices | cardfight-vanguard | 416 | 27342 | 0 |  |
 | TCG Prices | sorcery | 0 | 3124 | 0 |  |
 | TCG Prices | grand-archive | 646 | 6066 | 0 |  |

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-27T02:54:26.545Z",
+ "generatedAt": "2026-12-29T05:00:37.784Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 989,
+   "tcg": 2718,
    "ours": 28848
   },
   "magic": {
-   "tcg": 17505,
+   "tcg": 22020,
    "ours": 106756,
    "sister": {
     "site": "MTG Compare",
@@ -15,15 +15,15 @@
    }
   },
   "yugioh": {
-   "tcg": 262,
+   "tcg": 420,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 93,
-   "ours": 7655,
+   "tcg": 98,
+   "ours": 7660,
    "sister": {
     "site": "OP Compare",
-    "cards": 7664
+    "cards": 7669
    }
   },
   "lorcana": {
@@ -31,8 +31,8 @@
    "ours": 3804
   },
   "riftbound": {
-   "tcg": 0,
-   "ours": 1815
+   "tcg": 774,
+   "ours": 1818
   },
   "pokemon-japan": {
    "tcg": 353,
@@ -47,12 +47,12 @@
    "ours": 2035
   },
   "flesh-and-blood": {
-   "tcg": 28,
+   "tcg": 109,
    "ours": 10470
   },
   "digimon": {
-   "tcg": 276,
-   "ours": 9681
+   "tcg": 773,
+   "ours": 9690
   },
   "dragon-ball-fusion-world": {
    "tcg": 237,
@@ -63,8 +63,8 @@
    "ours": 7610
   },
   "weiss-schwarz": {
-   "tcg": 316,
-   "ours": 32504
+   "tcg": 1104,
+   "ours": 32529
   },
   "cardfight-vanguard": {
    "tcg": 416,
@@ -139,7 +139,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 989,
+   "tcgCards": 2718,
    "ourCards": 28848,
    "missing": 0,
    "stale": 0,
@@ -148,7 +148,7 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 17505,
+   "tcgCards": 22020,
    "ourCards": 106756,
    "missing": 0,
    "stale": 0,
@@ -157,7 +157,7 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 17505,
+   "tcgCards": 22020,
    "ourCards": 106767,
    "missing": 0,
    "stale": 0,
@@ -166,7 +166,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 262,
+   "tcgCards": 420,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -175,8 +175,8 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 93,
-   "ourCards": 7655,
+   "tcgCards": 98,
+   "ourCards": 7660,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -184,8 +184,8 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 93,
-   "ourCards": 7664,
+   "tcgCards": 98,
+   "ourCards": 7669,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -202,8 +202,8 @@
   {
    "site": "TCG Prices",
    "game": "riftbound",
-   "tcgCards": 0,
-   "ourCards": 1815,
+   "tcgCards": 774,
+   "ourCards": 1818,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -238,7 +238,7 @@
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 28,
+   "tcgCards": 109,
    "ourCards": 10470,
    "missing": 0,
    "stale": 0,
@@ -247,8 +247,8 @@
   {
    "site": "TCG Prices",
    "game": "digimon",
-   "tcgCards": 276,
-   "ourCards": 9681,
+   "tcgCards": 773,
+   "ourCards": 9690,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -274,8 +274,8 @@
   {
    "site": "TCG Prices",
    "game": "weiss-schwarz",
-   "tcgCards": 316,
-   "ourCards": 32504,
+   "tcgCards": 1104,
+   "ourCards": 32529,
    "missing": 0,
    "stale": 0,
    "groups": []
