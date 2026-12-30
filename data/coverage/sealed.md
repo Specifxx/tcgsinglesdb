@@ -1,19 +1,19 @@
-# Sealed coverage (2026-12-29 05:02 UTC)
+# Sealed coverage (2026-12-30 03:49 UTC)
 
-Sealed products TCGplayer added lately (a group published in the last 45 or next 120 days, or a product id from 738946, the newest id of 14 days ago) that a site's public data does not name. Report only: the site's own focus rules decide what keeps a page, so each line is a lead, and a product missing for under two days is still the import's to pick up. TCG Prices is checked from US$5 (its focus floor).
+Sealed products TCGplayer added lately (a group published in the last 45 or next 120 days, or a product id from 739054, the newest id of 14 days ago) that a site's public data does not name. Report only: the site's own focus rules decide what keeps a page, so each line is a lead, and a product missing for under two days is still the import's to pick up. TCG Prices is checked from US$5 (its focus floor).
 
 | Site | Recent sealed products | Missing | Missing 2+ days | Culled by the site's focus |
 |---|---:|---:|---:|---:|
-| DexCompare | 42 | 13 | 13 | 0 |
-| MTG Compare | 56 | 11 | 11 | 0 |
+| DexCompare | 40 | 12 | 12 | 0 |
+| MTG Compare | 55 | 13 | 11 | 0 |
 | YGO Compare | 8 | 0 | 0 | 0 |
-| OP Compare | 21 | 2 | 2 | 0 |
+| OP Compare | 20 | 2 | 2 | 0 |
 | Lorcana Compare | 7 | 0 | 0 | 0 |
 | Gundam Compare | 4 | 0 | 0 | 0 |
 | Cyberpunk Compare | 0 | 0 | 0 | 0 |
-| TCG Prices | 181 | 10 | 10 | 0 |
+| TCG Prices | 180 | 8 | 8 | 0 |
 
-## DexCompare: 13 missing
+## DexCompare: 12 missing
 
 - 735053 Flowing Fists Half Booster Box (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
 - 735059 Flowing Fists 3-Pack Blister Case (ME07: Flowing Fists, 2027-02-06) no price; missing since 2026-11-24
@@ -24,12 +24,11 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 - 739090 Vivid Voltage Premium Checklane Blister [Luxray Line] (SWSH04: Vivid Voltage, 2020-11-13) no price; missing since 2026-12-17
 - 739644 HeartGold & SoulSilver Ho-oh Poster Pack Box (HeartGold SoulSilver, 2010-02-10) no price; missing since 2026-12-24
 - 739645 HeartGold & SoulSilver Lugia Poster Pack Box (HeartGold SoulSilver, 2010-02-10) no price; missing since 2026-12-24
-- 739020 Diamond & Pearl Collector's Box (Miscellaneous Cards & Products, 2026-12-28) no price; missing since 2026-12-16
-- 739412 Wonderful Waters Mini Tin Display Case (Miscellaneous Cards & Products, 2026-12-28) no price; missing since 2026-12-20
-- 739413 Wonderful Waters Mini Tin Display (Miscellaneous Cards & Products, 2026-12-28) no price; missing since 2026-12-20
-- 739414 Wonderful Waters Mini Tin [Set of 5] (Miscellaneous Cards & Products, 2026-12-28) no price; missing since 2026-12-20
+- 739412 Wonderful Waters Mini Tin Display Case (Miscellaneous Cards & Products, 2026-12-29) no price; missing since 2026-12-20
+- 739413 Wonderful Waters Mini Tin Display (Miscellaneous Cards & Products, 2026-12-29) no price; missing since 2026-12-20
+- 739414 Wonderful Waters Mini Tin [Set of 5] (Miscellaneous Cards & Products, 2026-12-29) no price; missing since 2026-12-20
 
-## MTG Compare: 11 missing
+## MTG Compare: 13 missing
 
 - 723267 Marvel: Darkhold Destiny - Collector Booster Display Case (Marvel: Darkhold Destiny, 2027-04-09) no price; missing since 2026-12-10
 - 723268 Marvel: Darkhold Destiny - Collector Booster Display Master Case (Marvel: Darkhold Destiny, 2027-04-09) no price; missing since 2026-12-10
@@ -42,21 +41,21 @@ Sealed products TCGplayer added lately (a group published in the last 45 or next
 - 733558 Nauctis: The Sunken Realm - Prerelease Pack Case (Nauctis: The Sunken Realm, 2027-02-05) no price; missing since 2026-11-24
 - 733580 Nauctis: The Sunken Realm - Draft Night Case (Nauctis: The Sunken Realm, 2027-02-05) no price; missing since 2026-12-17
 - 739088 Marvel Super Heroes - Assemble & Play Box (Marvel Super Heroes, 2026-06-26) no price; missing since 2026-12-17
+- 739900 Core Set 2021 - Collector Booster Display Case (Core Set 2021, 2020-07-03) no price; missing since 2026-12-30
+- 739899 Secret Lair Ultimate Bonus Card Pack (Secret Lair Drop Series, 2026-12-29) no price; missing since 2026-12-30
 
 ## OP Compare: 2 missing
 
-- 735458 The Dominance of God Sleeved Booster Pack Art Bundle [Set of 4] (OP18: The Dominance of God, 2026-11-20) US$35.88; missing since 2026-11-27
+- 735458 The Dominance of God Sleeved Booster Pack Art Bundle [Set of 4] (OP18: The Dominance of God, 2026-11-20) US$35.87; missing since 2026-11-27
 - 736732 Come In, World Sleeved Booster Pack Art Bundle [Set of 4] (OP19: Come In, World, 2027-03-05) no price; missing since 2026-12-05
 
-## TCG Prices: 10 missing
+## TCG Prices: 8 missing
 
-- 739027 Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Doom Demands Everything Bundle (Secret Lair Drop Series, 2026-12-28) US$377.56; missing since 2026-12-26
-- 739028 Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Power and Purpose Foil Bundle (Secret Lair Drop Series, 2026-12-28) US$229.69; missing since 2026-12-27
-- 739552 Costco 30th Celebration Figure Collection [Set of 2] (ME: 30th Celebration, 2026-09-16) US$101.58; missing since 2026-12-23
+- 739552 Costco 30th Celebration Figure Collection [Set of 2] (ME: 30th Celebration, 2026-09-16) US$103.24; missing since 2026-12-23
 - 723265 Marvel: Darkhold Destiny - Collector Booster (Marvel: Darkhold Destiny, 2027-04-09) US$60.00; missing since 2026-12-10
 - 723286 Marvel: Darkhold Destiny - Prerelease Pack (Marvel: Darkhold Destiny, 2027-04-09) US$59.64; missing since 2026-12-10
-- 735069 Flowing Fists Build & Battle Box (ME07: Flowing Fists, 2027-02-06) US$56.74; missing since 2026-12-01
-- 733557 Nauctis: The Sunken Realm - Prerelease Pack (Nauctis: The Sunken Realm, 2027-02-05) US$40.12; missing since 2026-11-24
+- 735069 Flowing Fists Build & Battle Box (ME07: Flowing Fists, 2027-02-06) US$56.67; missing since 2026-12-01
+- 733557 Nauctis: The Sunken Realm - Prerelease Pack (Nauctis: The Sunken Realm, 2027-02-05) US$40.66; missing since 2026-11-24
 - 735058 Flowing Fists 3-Pack Blister [Wimpod] (ME07: Flowing Fists, 2027-02-06) US$32.32; missing since 2026-11-24
 - 735060 Flowing Fists Single Pack Blister [Tynamo] (ME07: Flowing Fists, 2027-02-06) US$18.85; missing since 2026-11-24
 - 735047 Flowing Fists Sleeved Booster Pack (ME07: Flowing Fists, 2027-02-06) US$18.40; missing since 2026-12-24

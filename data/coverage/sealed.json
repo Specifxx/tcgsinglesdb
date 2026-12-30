@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29T05:02:05.333Z",
+ "generatedAt": "2026-12-30T03:49:10.226Z",
  "sites": [
   {
    "site": "DexCompare",
-   "checked": 42,
+   "checked": 40,
    "missing": [
     {
      "id": 735053,
@@ -96,21 +96,11 @@
      "since": "2026-12-24"
     },
     {
-     "id": 739020,
-     "name": "Diamond & Pearl Collector's Box",
-     "group": "Miscellaneous Cards & Products",
-     "groupId": 2374,
-     "published": "2026-12-28",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-16"
-    },
-    {
      "id": 739412,
      "name": "Wonderful Waters Mini Tin Display Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-28",
+     "published": "2026-12-29",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -120,7 +110,7 @@
      "name": "Wonderful Waters Mini Tin Display",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-28",
+     "published": "2026-12-29",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -130,7 +120,7 @@
      "name": "Wonderful Waters Mini Tin [Set of 5]",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-28",
+     "published": "2026-12-29",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -140,7 +130,7 @@
   },
   {
    "site": "MTG Compare",
-   "checked": 56,
+   "checked": 55,
    "missing": [
     {
      "id": 723267,
@@ -251,6 +241,26 @@
      "usd": null,
      "category": 1,
      "since": "2026-12-17"
+    },
+    {
+     "id": 739900,
+     "name": "Core Set 2021 - Collector Booster Display Case",
+     "group": "Core Set 2021",
+     "groupId": 2653,
+     "published": "2020-07-03",
+     "usd": null,
+     "category": 1,
+     "since": "2026-12-30"
+    },
+    {
+     "id": 739899,
+     "name": "Secret Lair Ultimate Bonus Card Pack",
+     "group": "Secret Lair Drop Series",
+     "groupId": 2576,
+     "published": "2026-12-29",
+     "usd": null,
+     "category": 1,
+     "since": "2026-12-30"
     }
    ],
    "culled": 0
@@ -263,7 +273,7 @@
   },
   {
    "site": "OP Compare",
-   "checked": 21,
+   "checked": 20,
    "missing": [
     {
      "id": 735458,
@@ -271,7 +281,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 35.88,
+     "usd": 35.87,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -308,35 +318,15 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 181,
+   "checked": 180,
    "missing": [
-    {
-     "id": 739027,
-     "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Doom Demands Everything Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-28",
-     "usd": 377.56,
-     "category": 1,
-     "since": "2026-12-26"
-    },
-    {
-     "id": 739028,
-     "name": "Secret Lair Drop: Secret Lair x Marvel: Doomsdrop Power and Purpose Foil Bundle",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-28",
-     "usd": 229.69,
-     "category": 1,
-     "since": "2026-12-27"
-    },
     {
      "id": 739552,
      "name": "Costco 30th Celebration Figure Collection [Set of 2]",
      "group": "ME: 30th Celebration",
      "groupId": 24722,
      "published": "2026-09-16",
-     "usd": 101.58,
+     "usd": 103.24,
      "category": 3,
      "since": "2026-12-23"
     },
@@ -366,7 +356,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 56.74,
+     "usd": 56.67,
      "category": 3,
      "since": "2026-12-01"
     },
@@ -376,7 +366,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 40.12,
+     "usd": 40.66,
      "category": 1,
      "since": "2026-11-24"
     },

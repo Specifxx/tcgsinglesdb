@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-29T05:00:37.784Z",
+ "generatedAt": "2026-12-30T03:47:33.085Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 2718,
+   "tcg": 7789,
    "ours": 28848
   },
   "magic": {
-   "tcg": 22020,
-   "ours": 106756,
+   "tcg": 24106,
+   "ours": 106763,
    "sister": {
     "site": "MTG Compare",
-    "cards": 106767
+    "cards": 106774
    }
   },
   "yugioh": {
-   "tcg": 420,
+   "tcg": 860,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 98,
-   "ours": 7660,
+   "tcg": 99,
+   "ours": 7661,
    "sister": {
     "site": "OP Compare",
-    "cards": 7669
+    "cards": 7670
    }
   },
   "lorcana": {
@@ -31,12 +31,12 @@
    "ours": 3804
   },
   "riftbound": {
-   "tcg": 774,
-   "ours": 1818
+   "tcg": 775,
+   "ours": 1819
   },
   "pokemon-japan": {
-   "tcg": 353,
-   "ours": 30676
+   "tcg": 739,
+   "ours": 30673
   },
   "star-wars-unlimited": {
    "tcg": 6,
@@ -51,8 +51,8 @@
    "ours": 10470
   },
   "digimon": {
-   "tcg": 773,
-   "ours": 9690
+   "tcg": 866,
+   "ours": 9765
   },
   "dragon-ball-fusion-world": {
    "tcg": 237,
@@ -63,8 +63,8 @@
    "ours": 7610
   },
   "weiss-schwarz": {
-   "tcg": 1104,
-   "ours": 32529
+   "tcg": 1772,
+   "ours": 32582
   },
   "cardfight-vanguard": {
    "tcg": 416,
@@ -75,7 +75,7 @@
    "ours": 3124
   },
   "grand-archive": {
-   "tcg": 646,
+   "tcg": 680,
    "ours": 6066
   },
   "hololive": {
@@ -119,7 +119,7 @@
    "ours": 2287
   },
   "palworld": {
-   "tcg": 96,
+   "tcg": 420,
    "ours": 744
   },
   "wixoss": {
@@ -139,7 +139,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 2718,
+   "tcgCards": 7789,
    "ourCards": 28848,
    "missing": 0,
    "stale": 0,
@@ -148,8 +148,8 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 22020,
-   "ourCards": 106756,
+   "tcgCards": 24106,
+   "ourCards": 106763,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -157,8 +157,8 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 22020,
-   "ourCards": 106767,
+   "tcgCards": 24106,
+   "ourCards": 106774,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -166,7 +166,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 420,
+   "tcgCards": 860,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -175,8 +175,8 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 98,
-   "ourCards": 7660,
+   "tcgCards": 99,
+   "ourCards": 7661,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -184,8 +184,8 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 98,
-   "ourCards": 7669,
+   "tcgCards": 99,
+   "ourCards": 7670,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -202,8 +202,8 @@
   {
    "site": "TCG Prices",
    "game": "riftbound",
-   "tcgCards": 774,
-   "ourCards": 1818,
+   "tcgCards": 775,
+   "ourCards": 1819,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -211,8 +211,8 @@
   {
    "site": "TCG Prices",
    "game": "pokemon-japan",
-   "tcgCards": 353,
-   "ourCards": 30676,
+   "tcgCards": 739,
+   "ourCards": 30673,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -247,8 +247,8 @@
   {
    "site": "TCG Prices",
    "game": "digimon",
-   "tcgCards": 773,
-   "ourCards": 9690,
+   "tcgCards": 866,
+   "ourCards": 9765,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -274,8 +274,8 @@
   {
    "site": "TCG Prices",
    "game": "weiss-schwarz",
-   "tcgCards": 1104,
-   "ourCards": 32529,
+   "tcgCards": 1772,
+   "ourCards": 32582,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -301,7 +301,7 @@
   {
    "site": "TCG Prices",
    "game": "grand-archive",
-   "tcgCards": 646,
+   "tcgCards": 680,
    "ourCards": 6066,
    "missing": 0,
    "stale": 0,
@@ -400,7 +400,7 @@
   {
    "site": "TCG Prices",
    "game": "palworld",
-   "tcgCards": 96,
+   "tcgCards": 420,
    "ourCards": 744,
    "missing": 0,
    "stale": 0,
