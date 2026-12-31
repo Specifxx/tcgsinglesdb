@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-30T03:47:33.085Z",
+ "generatedAt": "2026-12-31T03:55:56.218Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 7789,
+   "tcg": 7001,
    "ours": 28848
   },
   "magic": {
-   "tcg": 24106,
+   "tcg": 22536,
    "ours": 106763,
    "sister": {
     "site": "MTG Compare",
@@ -15,15 +15,15 @@
    }
   },
   "yugioh": {
-   "tcg": 860,
+   "tcg": 1208,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 99,
-   "ours": 7661,
+   "tcg": 100,
+   "ours": 7662,
    "sister": {
     "site": "OP Compare",
-    "cards": 7670
+    "cards": 7671
    }
   },
   "lorcana": {
@@ -31,12 +31,12 @@
    "ours": 3804
   },
   "riftbound": {
-   "tcg": 775,
-   "ours": 1819
+   "tcg": 502,
+   "ours": 1823
   },
   "pokemon-japan": {
-   "tcg": 739,
-   "ours": 30673
+   "tcg": 740,
+   "ours": 30674
   },
   "star-wars-unlimited": {
    "tcg": 6,
@@ -47,12 +47,12 @@
    "ours": 2035
   },
   "flesh-and-blood": {
-   "tcg": 109,
+   "tcg": 1623,
    "ours": 10470
   },
   "digimon": {
-   "tcg": 866,
-   "ours": 9765
+   "tcg": 361,
+   "ours": 9767
   },
   "dragon-ball-fusion-world": {
    "tcg": 237,
@@ -63,7 +63,7 @@
    "ours": 7610
   },
   "weiss-schwarz": {
-   "tcg": 1772,
+   "tcg": 984,
    "ours": 32582
   },
   "cardfight-vanguard": {
@@ -75,7 +75,7 @@
    "ours": 3124
   },
   "grand-archive": {
-   "tcg": 680,
+   "tcg": 743,
    "ours": 6066
   },
   "hololive": {
@@ -83,7 +83,7 @@
    "ours": 2286
   },
   "godzilla": {
-   "tcg": 193,
+   "tcg": 216,
    "ours": 1228
   },
   "cyberpunk": {
@@ -119,7 +119,7 @@
    "ours": 2287
   },
   "palworld": {
-   "tcg": 420,
+   "tcg": 585,
    "ours": 744
   },
   "wixoss": {
@@ -139,7 +139,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 7789,
+   "tcgCards": 7001,
    "ourCards": 28848,
    "missing": 0,
    "stale": 0,
@@ -148,7 +148,7 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 24106,
+   "tcgCards": 22536,
    "ourCards": 106763,
    "missing": 0,
    "stale": 0,
@@ -157,7 +157,7 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 24106,
+   "tcgCards": 22536,
    "ourCards": 106774,
    "missing": 0,
    "stale": 0,
@@ -166,7 +166,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 860,
+   "tcgCards": 1208,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -175,8 +175,8 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 99,
-   "ourCards": 7661,
+   "tcgCards": 100,
+   "ourCards": 7662,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -184,8 +184,8 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 99,
-   "ourCards": 7670,
+   "tcgCards": 100,
+   "ourCards": 7671,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -202,8 +202,8 @@
   {
    "site": "TCG Prices",
    "game": "riftbound",
-   "tcgCards": 775,
-   "ourCards": 1819,
+   "tcgCards": 502,
+   "ourCards": 1823,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -211,8 +211,8 @@
   {
    "site": "TCG Prices",
    "game": "pokemon-japan",
-   "tcgCards": 739,
-   "ourCards": 30673,
+   "tcgCards": 740,
+   "ourCards": 30674,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -238,7 +238,7 @@
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 109,
+   "tcgCards": 1623,
    "ourCards": 10470,
    "missing": 0,
    "stale": 0,
@@ -247,8 +247,8 @@
   {
    "site": "TCG Prices",
    "game": "digimon",
-   "tcgCards": 866,
-   "ourCards": 9765,
+   "tcgCards": 361,
+   "ourCards": 9767,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -274,7 +274,7 @@
   {
    "site": "TCG Prices",
    "game": "weiss-schwarz",
-   "tcgCards": 1772,
+   "tcgCards": 984,
    "ourCards": 32582,
    "missing": 0,
    "stale": 0,
@@ -301,7 +301,7 @@
   {
    "site": "TCG Prices",
    "game": "grand-archive",
-   "tcgCards": 680,
+   "tcgCards": 743,
    "ourCards": 6066,
    "missing": 0,
    "stale": 0,
@@ -319,7 +319,7 @@
   {
    "site": "TCG Prices",
    "game": "godzilla",
-   "tcgCards": 193,
+   "tcgCards": 216,
    "ourCards": 1228,
    "missing": 0,
    "stale": 0,
@@ -400,7 +400,7 @@
   {
    "site": "TCG Prices",
    "game": "palworld",
-   "tcgCards": 420,
+   "tcgCards": 585,
    "ourCards": 744,
    "missing": 0,
    "stale": 0,

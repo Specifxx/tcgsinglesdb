@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T03:49:10.226Z",
+ "generatedAt": "2026-12-31T03:57:30.519Z",
  "sites": [
   {
    "site": "DexCompare",
@@ -46,6 +46,16 @@
      "since": "2026-12-19"
     },
     {
+     "id": 740066,
+     "name": "Prismatic Evolutions Booster Bundle Case",
+     "group": "SV: Prismatic Evolutions",
+     "groupId": 23821,
+     "published": "2025-01-17",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-31"
+    },
+    {
      "id": 739642,
      "name": "Shrouded Fable Booster Bundle (Retail)",
      "group": "SV: Shrouded Fable",
@@ -54,26 +64,6 @@
      "usd": null,
      "category": 3,
      "since": "2026-12-24"
-    },
-    {
-     "id": 739089,
-     "name": "Vivid Voltage Premium Checklane Blister [Chandelure Line]",
-     "group": "SWSH04: Vivid Voltage",
-     "groupId": 2701,
-     "published": "2020-11-13",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-17"
-    },
-    {
-     "id": 739090,
-     "name": "Vivid Voltage Premium Checklane Blister [Luxray Line]",
-     "group": "SWSH04: Vivid Voltage",
-     "groupId": 2701,
-     "published": "2020-11-13",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-17"
     },
     {
      "id": 739644,
@@ -100,7 +90,7 @@
      "name": "Wonderful Waters Mini Tin Display Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-29",
+     "published": "2026-12-30",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -110,7 +100,7 @@
      "name": "Wonderful Waters Mini Tin Display",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-29",
+     "published": "2026-12-30",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -120,17 +110,37 @@
      "name": "Wonderful Waters Mini Tin [Set of 5]",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-29",
+     "published": "2026-12-30",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
+    },
+    {
+     "id": 740070,
+     "name": "Pokemon Stacking Tins: Mega Evolution Display",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-30",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-31"
+    },
+    {
+     "id": 740071,
+     "name": "Pokemon Stacking Tins: Mega Evolution [Set of 3]",
+     "group": "Miscellaneous Cards & Products",
+     "groupId": 2374,
+     "published": "2026-12-30",
+     "usd": null,
+     "category": 3,
+     "since": "2026-12-31"
     }
    ],
    "culled": 0
   },
   {
    "site": "MTG Compare",
-   "checked": 55,
+   "checked": 54,
    "missing": [
     {
      "id": 723267,
@@ -233,16 +243,6 @@
      "since": "2026-12-17"
     },
     {
-     "id": 739088,
-     "name": "Marvel Super Heroes - Assemble & Play Box",
-     "group": "Marvel Super Heroes",
-     "groupId": 24553,
-     "published": "2026-06-26",
-     "usd": null,
-     "category": 1,
-     "since": "2026-12-17"
-    },
-    {
      "id": 739900,
      "name": "Core Set 2021 - Collector Booster Display Case",
      "group": "Core Set 2021",
@@ -251,23 +251,13 @@
      "usd": null,
      "category": 1,
      "since": "2026-12-30"
-    },
-    {
-     "id": 739899,
-     "name": "Secret Lair Ultimate Bonus Card Pack",
-     "group": "Secret Lair Drop Series",
-     "groupId": 2576,
-     "published": "2026-12-29",
-     "usd": null,
-     "category": 1,
-     "since": "2026-12-30"
     }
    ],
-   "culled": 0
+   "culled": 1
   },
   {
    "site": "YGO Compare",
-   "checked": 8,
+   "checked": 10,
    "missing": [],
    "culled": 0
   },
@@ -318,7 +308,7 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 180,
+   "checked": 182,
    "missing": [
     {
      "id": 739552,
@@ -326,7 +316,7 @@
      "group": "ME: 30th Celebration",
      "groupId": 24722,
      "published": "2026-09-16",
-     "usd": 103.24,
+     "usd": 105.51,
      "category": 3,
      "since": "2026-12-23"
     },
@@ -346,7 +336,7 @@
      "group": "Marvel: Darkhold Destiny",
      "groupId": 24909,
      "published": "2027-04-09",
-     "usd": 59.64,
+     "usd": 59.41,
      "category": 1,
      "since": "2026-12-10"
     },
@@ -356,7 +346,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 56.67,
+     "usd": 56.6,
      "category": 3,
      "since": "2026-12-01"
     },
@@ -366,7 +356,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 40.66,
+     "usd": 40.69,
      "category": 1,
      "since": "2026-11-24"
     },
@@ -376,7 +366,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 32.32,
+     "usd": 31.86,
      "category": 3,
      "since": "2026-11-24"
     },
@@ -386,7 +376,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 18.85,
+     "usd": 18.7,
      "category": 3,
      "since": "2026-11-24"
     },
