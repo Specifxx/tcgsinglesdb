@@ -1,9 +1,9 @@
 {
- "generatedAt": "2027-01-01T04:07:51.735Z",
+ "generatedAt": "2027-01-02T03:45:10.172Z",
  "sites": [
   {
    "site": "DexCompare",
-   "checked": 40,
+   "checked": 39,
    "missing": [
     {
      "id": 735053,
@@ -34,16 +34,6 @@
      "usd": null,
      "category": 3,
      "since": "2026-11-24"
-    },
-    {
-     "id": 739399,
-     "name": "Pitch Black Fun Pack",
-     "group": "ME05: Pitch Black",
-     "groupId": 24688,
-     "published": "2026-07-17",
-     "usd": null,
-     "category": 3,
-     "since": "2026-12-19"
     },
     {
      "id": 740066,
@@ -90,7 +80,7 @@
      "name": "Wonderful Waters Mini Tin Display Case",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-31",
+     "published": "2027-01-01",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -100,7 +90,7 @@
      "name": "Wonderful Waters Mini Tin Display",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-31",
+     "published": "2027-01-01",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -110,7 +100,7 @@
      "name": "Wonderful Waters Mini Tin [Set of 5]",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-31",
+     "published": "2027-01-01",
      "usd": null,
      "category": 3,
      "since": "2026-12-20"
@@ -120,7 +110,7 @@
      "name": "Pokemon Stacking Tins: Mega Evolution Display",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-31",
+     "published": "2027-01-01",
      "usd": null,
      "category": 3,
      "since": "2026-12-31"
@@ -130,7 +120,7 @@
      "name": "Pokemon Stacking Tins: Mega Evolution [Set of 3]",
      "group": "Miscellaneous Cards & Products",
      "groupId": 2374,
-     "published": "2026-12-31",
+     "published": "2027-01-01",
      "usd": null,
      "category": 3,
      "since": "2026-12-31"
@@ -271,7 +261,7 @@
      "group": "OP18: The Dominance of God",
      "groupId": 24833,
      "published": "2026-11-20",
-     "usd": 35.87,
+     "usd": 35.99,
      "category": 68,
      "since": "2026-11-27"
     },
@@ -308,7 +298,7 @@
   },
   {
    "site": "TCG Prices",
-   "checked": 181,
+   "checked": 183,
    "missing": [
     {
      "id": 739552,
@@ -316,7 +306,7 @@
      "group": "ME: 30th Celebration",
      "groupId": 24722,
      "published": "2026-09-16",
-     "usd": 107.49,
+     "usd": 108.65,
      "category": 3,
      "since": "2026-12-23"
     },
@@ -346,7 +336,7 @@
      "group": "ME07: Flowing Fists",
      "groupId": 24955,
      "published": "2027-02-06",
-     "usd": 56.6,
+     "usd": 56.41,
      "category": 3,
      "since": "2026-12-01"
     },
@@ -356,7 +346,7 @@
      "group": "Nauctis: The Sunken Realm",
      "groupId": 24947,
      "published": "2027-02-05",
-     "usd": 40.69,
+     "usd": 39.82,
      "category": 1,
      "since": "2026-11-24"
     },

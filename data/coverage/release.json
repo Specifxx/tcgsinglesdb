@@ -1,13 +1,13 @@
 {
- "generatedAt": "2027-01-01T04:06:23.570Z",
+ "generatedAt": "2027-01-02T03:43:47.178Z",
  "mode": "release",
  "counts": {
   "pokemon": {
-   "tcg": 2543,
+   "tcg": 2003,
    "ours": 28848
   },
   "magic": {
-   "tcg": 27779,
+   "tcg": 20695,
    "ours": 106763,
    "sister": {
     "site": "MTG Compare",
@@ -15,15 +15,15 @@
    }
   },
   "yugioh": {
-   "tcg": 1767,
+   "tcg": 1556,
    "ours": 46804
   },
   "one-piece": {
-   "tcg": 100,
-   "ours": 7662,
+   "tcg": 101,
+   "ours": 7663,
    "sister": {
     "site": "OP Compare",
-    "cards": 7671
+    "cards": 7672
    }
   },
   "lorcana": {
@@ -47,11 +47,11 @@
    "ours": 2035
   },
   "flesh-and-blood": {
-   "tcg": 1398,
+   "tcg": 109,
    "ours": 10470
   },
   "digimon": {
-   "tcg": 222,
+   "tcg": 137,
    "ours": 9767
   },
   "dragon-ball-fusion-world": {
@@ -75,7 +75,7 @@
    "ours": 3124
   },
   "grand-archive": {
-   "tcg": 729,
+   "tcg": 921,
    "ours": 6066
   },
   "hololive": {
@@ -87,7 +87,7 @@
    "ours": 1228
   },
   "cyberpunk": {
-   "tcg": 3,
+   "tcg": 0,
    "ours": 557
   },
   "final-fantasy": {
@@ -139,7 +139,7 @@
   {
    "site": "TCG Prices",
    "game": "pokemon",
-   "tcgCards": 2543,
+   "tcgCards": 2003,
    "ourCards": 28848,
    "missing": 0,
    "stale": 0,
@@ -148,7 +148,7 @@
   {
    "site": "TCG Prices",
    "game": "magic",
-   "tcgCards": 27779,
+   "tcgCards": 20695,
    "ourCards": 106763,
    "missing": 0,
    "stale": 0,
@@ -157,7 +157,7 @@
   {
    "site": "MTG Compare",
    "game": "magic",
-   "tcgCards": 27779,
+   "tcgCards": 20695,
    "ourCards": 106774,
    "missing": 0,
    "stale": 0,
@@ -166,7 +166,7 @@
   {
    "site": "TCG Prices",
    "game": "yugioh",
-   "tcgCards": 1767,
+   "tcgCards": 1556,
    "ourCards": 46804,
    "missing": 0,
    "stale": 0,
@@ -175,8 +175,8 @@
   {
    "site": "TCG Prices",
    "game": "one-piece",
-   "tcgCards": 100,
-   "ourCards": 7662,
+   "tcgCards": 101,
+   "ourCards": 7663,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -184,8 +184,8 @@
   {
    "site": "OP Compare",
    "game": "one-piece",
-   "tcgCards": 100,
-   "ourCards": 7671,
+   "tcgCards": 101,
+   "ourCards": 7672,
    "missing": 0,
    "stale": 0,
    "groups": []
@@ -238,7 +238,7 @@
   {
    "site": "TCG Prices",
    "game": "flesh-and-blood",
-   "tcgCards": 1398,
+   "tcgCards": 109,
    "ourCards": 10470,
    "missing": 0,
    "stale": 0,
@@ -247,7 +247,7 @@
   {
    "site": "TCG Prices",
    "game": "digimon",
-   "tcgCards": 222,
+   "tcgCards": 137,
    "ourCards": 9767,
    "missing": 0,
    "stale": 0,
@@ -301,7 +301,7 @@
   {
    "site": "TCG Prices",
    "game": "grand-archive",
-   "tcgCards": 729,
+   "tcgCards": 921,
    "ourCards": 6066,
    "missing": 0,
    "stale": 0,
@@ -328,7 +328,7 @@
   {
    "site": "TCG Prices",
    "game": "cyberpunk",
-   "tcgCards": 3,
+   "tcgCards": 0,
    "ourCards": 557,
    "missing": 0,
    "stale": 0,

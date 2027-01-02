@@ -1,4 +1,4 @@
-# Card coverage (release, 2027-01-01 04:06 UTC)
+# Card coverage (release, 2027-01-02 03:43 UTC)
 
 A card TCGplayer added since a site's last import shows as missing for a day; only one missing two days or more is a gap.
 
@@ -6,28 +6,28 @@ A card TCGplayer added since a site's last import shows as missing for a day; on
 
 | Site | Game | TCGplayer cards | Our cards | Missing | Missing 2+ days |
 |---|---|---:|---:|---:|---:|
-| TCG Prices | pokemon | 2543 | 28848 | 0 |  |
-| TCG Prices | magic | 27779 | 106763 | 0 |  |
-| MTG Compare | magic | 27779 | 106774 | 0 |  |
-| TCG Prices | yugioh | 1767 | 46804 | 0 |  |
-| TCG Prices | one-piece | 100 | 7662 | 0 |  |
-| OP Compare | one-piece | 100 | 7671 | 0 |  |
+| TCG Prices | pokemon | 2003 | 28848 | 0 |  |
+| TCG Prices | magic | 20695 | 106763 | 0 |  |
+| MTG Compare | magic | 20695 | 106774 | 0 |  |
+| TCG Prices | yugioh | 1556 | 46804 | 0 |  |
+| TCG Prices | one-piece | 101 | 7663 | 0 |  |
+| OP Compare | one-piece | 101 | 7672 | 0 |  |
 | TCG Prices | lorcana | 0 | 3804 | 0 |  |
 | TCG Prices | riftbound | 0 | 1823 | 0 |  |
 | TCG Prices | pokemon-japan | 353 | 30674 | 0 |  |
 | TCG Prices | star-wars-unlimited | 6 | 9788 | 0 |  |
 | TCG Prices | gundam | 0 | 2035 | 0 |  |
-| TCG Prices | flesh-and-blood | 1398 | 10470 | 0 |  |
-| TCG Prices | digimon | 222 | 9767 | 0 |  |
+| TCG Prices | flesh-and-blood | 109 | 10470 | 0 |  |
+| TCG Prices | digimon | 137 | 9767 | 0 |  |
 | TCG Prices | dragon-ball-fusion-world | 75 | 4616 | 0 |  |
 | TCG Prices | union-arena | 0 | 7610 | 0 |  |
 | TCG Prices | weiss-schwarz | 328 | 32582 | 0 |  |
 | TCG Prices | cardfight-vanguard | 0 | 27342 | 0 |  |
 | TCG Prices | sorcery | 0 | 3124 | 0 |  |
-| TCG Prices | grand-archive | 729 | 6066 | 0 |  |
+| TCG Prices | grand-archive | 921 | 6066 | 0 |  |
 | TCG Prices | hololive | 0 | 2286 | 0 |  |
 | TCG Prices | godzilla | 193 | 1228 | 0 |  |
-| TCG Prices | cyberpunk | 3 | 557 | 0 |  |
+| TCG Prices | cyberpunk | 0 | 557 | 0 |  |
 | TCG Prices | final-fantasy | 767 | 5747 | 0 |  |
 | TCG Prices | dragon-ball-super-masters | 1592 | 11981 | 0 |  |
 | TCG Prices | shadowverse-evolve | 0 | 8014 | 0 |  |
