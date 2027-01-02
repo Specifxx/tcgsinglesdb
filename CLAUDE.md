@@ -67,8 +67,8 @@ matched to Magic cards ONLY by id, Card Kingdom's `scryfall_id` → Scryfall's b
 
 ## Money
 
-"Check on eBay" first (a tagged search, campaign 5339155912, customid prefix `tcgsdb`; no eBay price claimed: at most our labelled estimate, the cheapest printing's TCGplayer market price, owner 2026-11-29), TCGplayer second,
-straight to the Impact deep link (owner, 2026-12-08: conversion for real people first; `/out/tcgplayer` stays for cached pages). This site has NO eBay keyset and must never be given one or pointed
+TCGplayer first, eBay second, Amazon third (owner, 2027-01-02). "Check on eBay" (a tagged search, campaign 5339155912, customid prefix `tcgsdb`; no eBay price claimed: at most our labelled estimate, the cheapest printing's TCGplayer market price, owner 2026-11-29),
+TCGplayer straight to the Impact deep link (owner, 2026-12-08: conversion for real people first; `/out/tcgplayer` stays for cached pages). This site has NO eBay keyset and must never be given one or pointed
 at a sister's. No banner ads, no pop-ups, no interstitials.
 
 ## Names and art
@@ -79,6 +79,13 @@ characters as decoration, and keep `SITE.disclaimer` in the footer, `/about` and
 ## The site watches itself
 
 `ops-monitor.yml` runs `scripts/ops-monitor.ts` every six hours. A new scheduled job, external source or limit gets a check there.
+
+## Three rows first, one button (owner, 2027-01-02)
+
+"CAN WE MAKE THE BUTTON THE SAME - View Deal ... ALL OTHER VIEW DEALS SHOULD BE GREY - BUT THE EBAY AND TCG PLAYER AND AMAZON ONES ARE GREEN"; "EVEN IF THERE ISNT A
+PRICE - THE TOP THREE ROWS SHOULD BE 1. TCGPLAYER, 2. EBAY, 3. AMAZON - AND IF THERE IS NO PRICE JUST MAKE THE BUTTON SAY "CHECK ON XXX"". Every price table opens with
+those three rows, always. A price: "View deal". None: a tagged search with "Check on TCGplayer / eBay / Amazon" and no number. Those three buttons are green, every other
+store's is grey (`lib/buy-button.ts`). Never an eBay or Amazon price here. `tests/three-rows.test.ts`.
 
 ## Checks
 

@@ -1,7 +1,7 @@
 "use client";
 // Two Vercel Web Analytics events, ported from TCG Prices (DECISIONS.md, 2026-11-18):
 //   ai_referral: a visit from ChatGPT, Perplexity, Claude, Gemini, Copilot and the like, once per session (lib/ai-referral.ts);
-//   buy_click: a click on a paid row (eBay, TCGplayer or Fetch TCG), with the game (the plan keeps two properties per event).
+//   buy_click: a click on a paid row (TCGplayer, eBay, Amazon or Fetch TCG), with the game (the plan keeps two properties per event).
 //   share_visit: a visit a shared link (utm_source=share, ShareButton) brought, once per session (2026-11-18).
 // Nothing is stored beyond sessionStorage; no address or text is read.
 import { useEffect } from "react";
@@ -40,13 +40,15 @@ export function Trackers() {
       const a = (e.target as Element | null)?.closest?.("a");
       if (!a) return;
       const href = a.getAttribute("href") || "";
-      const network = href.startsWith("/singles/out/tcgplayer")
+      const network = href.startsWith("/singles/out/tcgplayer") || href.startsWith("https://partner.tcgplayer.com/")
         ? "tcgplayer"
         : /(^|\.)ebay\.[a-z.]+\//.test(href.replace(/^https?:\/\//, ""))
           ? "ebay"
           : /^https:\/\/www\.fetchtcg\.com\//.test(href)
             ? "fetchtcg"
-            : null;
+            : /^https:\/\/www\.amazon\.com\//.test(href)
+              ? "amazon"
+              : null;
       if (!network) return;
       track("buy_click", {
         network,

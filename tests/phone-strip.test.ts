@@ -31,8 +31,8 @@ test("never Amazon, never a price", () => {
   assert.doesNotMatch(src, /\$\{?usd|\bprice=/);
 });
 
-test("the phone strip's eBay button is the ordinary button, not the brand-gradient one (owner, 2026-12-05)", () => {
+test("the phone strip's buttons are the green buy button, TCGplayer first, never the brand-gradient one (owner, 2027-01-02)", () => {
   const src = readFileSync(new URL("../src/components/PhoneStrip.tsx", import.meta.url), "utf8");
   assert.doesNotMatch(src, /btn primary strip-b/);
-  assert.match(src, /className="btn strip-b" href=\{links\.ebay\}/);
+  assert.match(src, /className="btn btn-buy strip-b" href=\{links\.tcgplayer\}[\s\S]*className="btn btn-buy strip-b" href=\{links\.ebay\}/);
 });

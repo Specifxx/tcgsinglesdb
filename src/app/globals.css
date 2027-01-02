@@ -55,6 +55,9 @@ table.list th{color:var(--mute);font-weight:600;font-size:.8rem}
 table.list td.r,table.list th.r{text-align:right;font-variant-numeric:tabular-nums}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:12px;font-weight:700;border:1px solid var(--line);background:var(--card);white-space:nowrap;transition:border-color .15s,transform .15s,box-shadow .15s}
 .btn:hover{text-decoration:none;border-color:var(--brand)}
+/* TCGplayer, eBay and Amazon green, every other store grey (owner, 2027-01-02) */
+.btn.btn-buy{background:#15803d;border-color:#15803d;color:#fff}.btn.btn-buy:hover{background:#166534;border-color:#166534}
+.btn.btn-store{background:var(--raised);color:var(--ink)}
 .btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-color:transparent;box-shadow:0 4px 14px rgb(91 75 232/.35)}
 .btn.primary:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgb(91 75 232/.45)}
 .cardgrid{display:grid;gap:24px}
