@@ -472,3 +472,13 @@ released 250 more cards a day per game to Google again.
   (27 December) says not to add pages while that lasts, and its next reads are on 10 and 24 January.
 - **What changes:** `INDEX_HOLD_UNTIL` only. Cards already released stay released; every card page stays live for visitors and other engines.
 - **Before 1 March:** read how many released cards Google holds. Extend the hold if it is still a small share.
+
+## 2027-01-02: TCGplayer, eBay and Amazon always open the price rows; one "View deal" button
+
+Bill, 2 January 2027: "EVEN IF THERE ISNT A PRICE - THE TOP THREE ROWS SHOULD BE 1. TCGPLAYER, 2. EBAY, 3. AMAZON - AND IF THERE IS NO PRICE JUST MAKE THE BUTTON SAY
+"CHECK ON XXX"", "ALL OTHER VIEW DEALS SHOULD BE GREY - BUT THE EBAY AND TCG PLAYER AND AMAZON ONES ARE GREEN", on all our sites.
+
+- The three rows are always drawn, in that order, each a tagged link; with no price the button says where it goes and no number is shown.
+- TCGplayer moved above eBay, also in the phone strip. The click counter now sees the direct TCGplayer links (it only knew the old hop, so those clicks went uncounted) and Amazon.
+- Amazon is a tagged search with no price of its own, and the footer now carries Amazon's own disclosure line, which its terms ask for.
+- One button, two colours, same words: `lib/buy-button.ts`, pinned by `tests/three-rows.test.ts`.

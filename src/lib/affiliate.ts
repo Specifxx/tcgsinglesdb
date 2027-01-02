@@ -7,7 +7,7 @@ export const EBAY_CAMPAIGN_ID = "5339155912";
 export const TCGPLAYER_IMPACT_LINK = process.env.NEXT_PUBLIC_TCGPLAYER_IMPACT_LINK || "https://partner.tcgplayer.com/c/7385758/1780961/21018";
 export const OUT_TCGPLAYER_PATH = "/singles/out/tcgplayer"; // the basePath (lib/base.ts): a plain <a href>, so it carries it
 export const REL_SPONSORED = "sponsored nofollow noopener";
-export const AFFILIATE_NOTE = "Paid links: we may earn a commission when you buy through eBay or TCGplayer. It never changes a price shown here.";
+export const AFFILIATE_NOTE = "Paid links: we may earn a commission when you buy through TCGplayer, eBay or Amazon. As an Amazon Associate we earn from qualifying purchases. It never changes a price shown here.";
 
 export type Placement = "card-ebay" | "card-tcgplayer" | "tile-ebay" | "set-ebay" | "graded" | "dock-ebay" | "dock-tcgplayer";
 
@@ -61,4 +61,10 @@ export function fetchSearchUrl(fetchGameId: string, cardName: string, gameSlug: 
   u.searchParams.set("utm_medium", "referral");
   u.searchParams.set("utm_campaign", `${SITE.tag}-${gameSlug}-card-fetch`.toLowerCase().replace(/[^a-z0-9_-]+/g, "-"));
   return u.toString();
+}
+
+/** Amazon (owner, 2027-01-02: TCGplayer, eBay and Amazon open every price table, with or without a price): a tagged amazon.com search, never a price. */
+export const AMAZON_US_TAG = "riftcompare-20";
+export function amazonSearchUrl(query: string): string {
+  return `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${AMAZON_US_TAG}`;
 }

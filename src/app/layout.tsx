@@ -73,8 +73,8 @@ export default function RootLayout({
             </nav>
             <p>
               Prices are TCGplayer market prices in US dollars, updated once a
-              day. We may earn a commission when you buy through eBay or
-              TCGplayer links.
+              day. We may earn a commission when you buy through TCGplayer,
+              eBay or Amazon links. As an Amazon Associate we earn from qualifying purchases.
             </p>
             <p>{SITE.disclaimer}</p>
           </div>

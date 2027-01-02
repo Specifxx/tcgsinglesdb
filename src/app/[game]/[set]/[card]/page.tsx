@@ -4,7 +4,8 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { CardTiles } from "@/components/CardTiles";
 import { PriceHistory } from "@/components/PriceHistory";
 import { historyLines } from "@/lib/history-chart";
-import { AFFILIATE_NOTE, GRADED_TEST_GAMES, REL_SPONSORED, ebayCardSearchUrl, fetchSearchUrl, storeProductUrl, tcgplayerOutUrl } from "@/lib/affiliate";
+import { AFFILIATE_NOTE, GRADED_TEST_GAMES, REL_SPONSORED, amazonSearchUrl, ebayCardSearchUrl, fetchSearchUrl, storeProductUrl, tcgplayerOutUrl } from "@/lib/affiliate";
+import { DEAL_LABEL, checkButtonLabel } from "@/lib/buy-button";
 import { FetchSearchRow } from "@/components/FetchSearchRow";
 import { cardIndexable, cardLinkRel, cardStats, cardTitle, cardValue, dayIndex, dayOfIndex, reprintsOf, setRank, tcgplayerCardUrl, type CardRow, type CardSet } from "@/lib/cards";
 import { cardInsights } from "@/lib/insights";
@@ -64,6 +65,7 @@ export default async function CardPage({ params }: { params: { game: string; set
   const through = day ? dayIndex(day) : 0;
   const chart = day ? historyLines(pts, lows, 1, through) != null : false;
   const ebay = ebayCardSearchUrl(`${g.short} ${c.n} ${set.name}${c.no ? ` ${c.no}` : ""}`, "card-ebay");
+  const amazon = amazonSearchUrl(`${g.short} ${c.n} ${set.name}`);
   const psa10 = GRADED_TEST_GAMES.has(g.slug) ? ebayCardSearchUrl(`${g.short} ${c.n} ${set.name}${c.no ? ` ${c.no}` : ""} PSA 10`, "graded") : null;
   const tcg = tcgplayerOutUrl(tcgplayerCardUrl(c.id), "card-tcgplayer");
   // Store rows: independent US stores that list this card Near Mint and in stock, cheapest first (scripts/stores.ts). Unpaid.
@@ -173,6 +175,18 @@ export default async function CardPage({ params }: { params: { game: string; set
           )}
 
           <ul className="rows">
+            {/* TCGplayer, eBay and Amazon always, in that order (owner, 2027-01-02); a tagged search where there is no price. */}
+            <li className="card">
+              <span>
+                <b>TCGplayer</b>
+                <span className="small" style={{ display: "block" }}>
+                  {value != null ? `Market price ${usd(value)}` : "See today's listings"}
+                </span>
+              </span>
+              <a className="btn btn-buy" href={tcg} rel={REL_SPONSORED} target="_blank">
+                {value != null ? DEAL_LABEL : checkButtonLabel("tcgplayer")} ↗
+              </a>
+            </li>
             <li className="card">
               <span>
                 <b>eBay</b>
@@ -188,8 +202,19 @@ export default async function CardPage({ params }: { params: { game: string; set
                   )}
                 </span>
               </span>
-              <a className="btn" href={ebay} rel={REL_SPONSORED} target="_blank">
-                Check on eBay ↗
+              <a className="btn btn-buy" href={ebay} rel={REL_SPONSORED} target="_blank">
+                {checkButtonLabel("ebay")} ↗
+              </a>
+            </li>
+            <li className="card">
+              <span>
+                <b>Amazon</b>
+                <span className="small" style={{ display: "block" }}>
+                  Search listings for this card
+                </span>
+              </span>
+              <a className="btn btn-buy" href={amazon} rel={REL_SPONSORED} target="_blank" data-kind="amazon">
+                {checkButtonLabel("amazon")} ↗
               </a>
             </li>
             {psa10 && (
@@ -205,17 +230,6 @@ export default async function CardPage({ params }: { params: { game: string; set
                 </a>
               </li>
             )}
-            <li className="card">
-              <span>
-                <b>TCGplayer</b>
-                <span className="small" style={{ display: "block" }}>
-                  {value != null ? `Market price ${usd(value)}` : "See listings"}
-                </span>
-              </span>
-              <a className="btn" href={tcg} rel={REL_SPONSORED} target="_blank">
-                View on TCGplayer ↗
-              </a>
-            </li>
             {/* Fetch TCG, Australian and New Zealand visitors only (the browser decides): a tagged search of Fetch's catalogue, no price. */}
             {g.fetchTcg && <FetchSearchRow href={fetchSearchUrl(g.fetchTcg, c.n, g.slug)} />}
             {storeRows.map(([key, printing, cents, , productPath, seen]) => (
@@ -226,8 +240,8 @@ export default async function CardPage({ params }: { params: { game: string; set
                     {usd(cents)} · Near Mint{rows.length > 1 ? ` · ${printing}` : ""} · in stock, checked {shortDate(seen)}
                   </span>
                 </span>
-                <a className="btn" href={storeProductUrl(names[key].base, productPath)} rel="nofollow noopener" target="_blank">
-                  View at store ↗
+                <a className="btn btn-store" href={storeProductUrl(names[key].base, productPath)} rel="nofollow noopener" target="_blank">
+                  {DEAL_LABEL} ↗
                 </a>
               </li>
             ))}
